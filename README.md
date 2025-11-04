@@ -405,7 +405,7 @@ These are the main knobs, organized by role.
 * **Winner**: Acquisition events tend to dominate retrieval, so Fear returns.
 * With `ctx_overlap=0.3`, context provides moderate discriminative power.
 
-### MS effect
+### MS effect (Todo: Write description based on events log dataframe to make sure it's working as expected/intended)
 
 
 ###  ⚠️ Spontaneous Recovery  (Not Yet tested)
@@ -415,7 +415,6 @@ Not explicitly implemented as a rule. The new consolidation/reset and silence re
 ### ⚠️ Reinstatement (Not Yet Implemented)
 US-alone trials can now leverage linking and the US vote, but we do not yet include a dedicated reinstatement protocol that biases retrieval to the original CS→US memory.
 [Placeholder: add a minimal schedule and settings once finalized]
-
 
 
 
@@ -433,23 +432,6 @@ US-alone trials can now leverage linking and the US vote, but we do not yet incl
   * `us_vote`, `no_us_vote`, expected US, No‑US bump, and rebound state
   * plasticity `phi`, `cons_budget`, `permanent` flags, and which events consolidated or were removed at that step
 
----
-
-## Notes and limitations
-
-* Time cells do not wrap. Ensure `n_time` is larger than the total number of planned steps.
-* Consolidation and reset are coarse: permanence is a threshold on a budget, and non-permanent events are deleted after a fixed age. This is a simple proxy (for now) for longer-term consolidation.
-* "No‑US Option 3" uses a simple vote-based expectation and a geometric rebound. This is a compact heuristic rather than a detailed circuit model.
-
----
-
-## Short glossary
-
-* **Tag**: decaying salience used to pick events for rehearsal. Grows with above-threshold activation.
-* **Link**: Hebbian association between events formed by *simultaneous within-step* co-activation or by *sequential* rehearsal. 
-* **φ (phi)**: an event's plasticity. High when newly recruited, decreases with use, recovers with disuse. Scales learning updates.
-* **Permanent event**: an event whose consolidation budget crossed the threshold. Not removed by the virgin reset policy.
-* **Virgin reset**: non-permanent events older than `virgin_reset_time` are removed, freeing representational space.
 
 ---
 
