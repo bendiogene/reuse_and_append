@@ -52,6 +52,7 @@ class Event:
     id: int
     neurons: Set[int]
     born: int
+    born_phase: int = 0  # Which behavioral phase was this event created in?
     w_fear: float = 0.0
     w_no: float = 0.0
     win_count: int = 0
@@ -61,6 +62,10 @@ class Event:
     phi: float = 1.0                  # [0, 1], higher = more plastic
     cons_budget: float = 0.0          # accumulated |eta * a * phi|
     permanent: bool = False           # True once consolidated (never reset)
+
+    # Lability (reconsolidation) state
+    labile: bool = False              # True if currently in labile state
+    lability_step: int = -1           # Step when lability was last triggered
 
 @dataclass
 class StepSpec:
@@ -75,13 +80,13 @@ class RAM_Hebb_V16_Tape:
                 # Feature spaces
                 n_cs=16,  k_cs=2,
                 n_ctx=64, k_ctx=16,
-                n_time=100000, k_time=16,
+                n_time=100000, k_time=8,
                 n_sil=16,  k_sil=4,
                 n_us=24,   k_us=6,
                 ctx_overlap=0.30,
 
                 # Retrieval normalization
-                norm_mode="softmax", beta=2.0, div_sigma=0.3,
+                norm_mode="softmax", beta=5.0, div_sigma=0.3,
 
                 # Links & tags
                 link_alpha=0.08, link_gamma=1.0, coact_thresh=0.12,
@@ -89,23 +94,25 @@ class RAM_Hebb_V16_Tape:
                 tag_update_thresh=0.05,
 
                 # Learning
-                eta_ext=0.25, eta_imag=0.08, wmax=2.5,
+                eta_ext=0.3, eta_imag=0.08, wmax=2.5,
+                w_fear_max=3.0, w_no_max=3.0,  # individual weight caps (high default to preserve existing behavior)
 
                 # Outcomes
-                b_F=0.15, b_N=0.30, g=0.8, w_USF=2.5,
+                b_F=0.15, b_N=0.25, g=0.8, w_USF=2.5,
+                mutual_inhibition=True,  # If False, skip Wilson-Cowan iterations (raw scores)
 
                 # Allocation
                 tau_merge=0.80,               # reuse if max coverage >= tau_merge (cue-centric novelty threshold)
                 allocate_on_silence=True,     # still unified
 
                 # Rehearsal (simple)
-                rehearsal_sample_frac=0.15,
+                rehearsal_sample_frac=0.25,
                 max_rehearsal_streak=10,
 
                 #  overlap modes & weights
                 overlap_mode="simple",        # "simple" | "weighted" | "content_only" | "twostage"
                 w_cs=2.0, w_ctx=1.5, w_time=0.3, w_us=2.0,  # used if overlap_mode="weighted"
-                temporal_weight=0.5,          # used if overlap_mode="twostage"
+                temporal_weight=0.05,         # used if overlap_mode="twostage"
 
                 # Misc
                 renorm_after_link=True,
@@ -114,9 +121,9 @@ class RAM_Hebb_V16_Tape:
                 #  No‑US toggles and params
                 noUS_features=False,                   # master toggle for explicit No‑US feature channel
                 n_nous=24, k_nous=6,                   # size and sparsity for the No‑US channel
-                noUS_in_overlap_weight=1.5,            # weight for No‑US in weighted overlap
+                noUS_in_overlap_weight=3.5,            # weight for No‑US in weighted overlap
                 noUS_drive_to_NoFear=False,            # add δN when No‑US is detected
-                w_NoUS_to_N=0.07,                      # magnitude of δN
+                w_NoUS_to_N=0.65,                      # magnitude of δN
                 noUS_on_external=True,                 # apply No‑US mechanisms on external steps
                 noUS_on_silence=False,                 # apply No‑US δN during silence based on internal retrieval
                 us_expect_margin=0.0,                  # >0 requires US vote to exceed No‑US vote by this margin
@@ -131,7 +138,13 @@ class RAM_Hebb_V16_Tape:
                 # --- NEW: Consolidate & reset ---
                 consolidate_and_reset=False,
                 min_consolidation_budget=1.0, # sum of weight changes until considered consolidated
-                virgin_reset_time=20          # after 20 steps without being consolidated; reset.
+                virgin_reset_time=20,         # after 20 steps without being consolidated; reset.
+
+                # --- NEW: Retrieval-induced lability (reconsolidation) ---
+                lability_enabled=False,       # Master toggle for retrieval-induced lability
+                lability_threshold=0.15,      # Min activation to trigger lability
+                lability_strength=0.5,        # How much phi is restored (0-1 scale)
+                lability_decay=0.1            # Per-step decay back to phi_min
                 ):
 
         #  store No‑US config early
@@ -210,7 +223,9 @@ class RAM_Hebb_V16_Tape:
 
         # Learning / outcome
         self.eta_ext = eta_ext; self.eta_imag = eta_imag; self.wmax = wmax
+        self.w_fear_max = w_fear_max; self.w_no_max = w_no_max
         self.b_F = b_F; self.b_N = b_N; self.g = g; self.w_USF = w_USF
+        self.mutual_inhibition = bool(mutual_inhibition)
 
         # Allocation
         self.tau_merge = tau_merge
@@ -235,6 +250,7 @@ class RAM_Hebb_V16_Tape:
         self.events: List[Event] = []; self.next_eid = 0
         self.logs: List[Dict] = []
         self.global_step: int = 0
+        self.current_phase: int = 0  # Tracks current behavioral phase (increments on silence transitions)
         self.previous_rehearsal_id: Optional[int] = None  # For sequential co-activation
 
         #  state for sustained conditional No‑US bump & expectation tracking
@@ -255,6 +271,12 @@ class RAM_Hebb_V16_Tape:
         self.consolidate_and_reset = bool(consolidate_and_reset)
         self.min_consolidation_budget = float(min_consolidation_budget)
         self.virgin_reset_time = int(virgin_reset_time)
+
+        # --- NEW: Lability (reconsolidation) config ---
+        self.lability_enabled = bool(lability_enabled)
+        self.lability_threshold = float(lability_threshold)
+        self.lability_strength = float(lability_strength)
+        self.lability_decay = float(lability_decay)
 
     # ---------------- Cue builders ----------------
 
@@ -538,7 +560,7 @@ class RAM_Hebb_V16_Tape:
         Returns (event, allocated, best_coverage_score)
         """
         if len(self.events) == 0:
-            new_ev = Event(self.next_eid, set(cue), born_idx)
+            new_ev = Event(self.next_eid, set(cue), born_idx, born_phase=self.current_phase)
             # init plasticity & consolidation
             new_ev.phi = self.phi_init
             new_ev.cons_budget = 0.0
@@ -557,7 +579,7 @@ class RAM_Hebb_V16_Tape:
             return best_ev, False, best_cov
         else:
             # Cue contains substantial novel features → allocate new memory
-            new_ev = Event(self.next_eid, set(cue), born_idx)
+            new_ev = Event(self.next_eid, set(cue), born_idx, born_phase=self.current_phase)
             # init plasticity & consolidation
             new_ev.phi = self.phi_init
             new_ev.cons_budget = 0.0
@@ -643,10 +665,18 @@ class RAM_Hebb_V16_Tape:
 
         EF = sum(act_dict[eid] * next(e for e in self.events if e.id == eid).w_fear for eid in act_dict)
         EN = sum(act_dict[eid] * next(e for e in self.events if e.id == eid).w_no   for eid in act_dict)
-        F, N = 0.0, 0.0
-        for _ in range(T_iter):
-            F = max(0.0, I_F + EF - self.g * N)
-            N = max(0.0, I_N + EN - self.g * F)
+
+        if self.mutual_inhibition:
+            # Wilson-Cowan dynamics: Fear and No-Fear compete via mutual inhibition
+            F, N = 0.0, 0.0
+            for _ in range(T_iter):
+                F = max(0.0, I_F + EF - self.g * N)
+                N = max(0.0, I_N + EN - self.g * F)
+        else:
+            # No mutual inhibition: raw scores without competition
+            F = max(0.0, I_F + EF)
+            N = max(0.0, I_N + EN)
+
         return F, N, dict(I_F=I_F, I_N=I_N, I_N_base=I_N_base, I_N_noUS=(I_N - I_N_base),
                         sum_EF=EF, sum_EN=EN)
 
@@ -673,20 +703,73 @@ class RAM_Hebb_V16_Tape:
             else:
                 ev.w_no += delta
 
+            # clip individual weights first
+            ev.w_fear = min(ev.w_fear, self.w_fear_max)
+            ev.w_no = min(ev.w_no, self.w_no_max)
+
             # clip by total channel sum
             total = ev.w_fear + ev.w_no
             if total > self.wmax:
                 ev.w_fear = ev.w_fear * self.wmax / total
                 ev.w_no   = ev.w_no   * self.wmax / total
 
-            # consolidation bookkeeping
-            if self.consolidate_and_reset:
+            # consolidation bookkeeping (freeze once permanent)
+            if self.consolidate_and_reset and not ev.permanent:
                 ev.cons_budget += raw_budget_inc
 
             # recency
             ev.last_active_step = self.global_step
 
     # ---------------- Plasticity & consolidation helpers (NEW) ----------------
+
+    def _apply_lability(self, act_dict: Dict[int, float]):
+        """
+        Retrieval-induced lability for permanent events from previous phases.
+
+        Based on reconsolidation theory: when a consolidated memory is strongly
+        reactivated, it temporarily becomes labile (modifiable) before re-stabilizing.
+
+        Any strong retrieval of a consolidated memory can trigger lability,
+        whether during external trials (CS-only or CS+US) or internal replay
+        (silence/dreams). The key constraint is PHASE-BASED ELIGIBILITY:
+
+        - Events can only become labile if born in a PREVIOUS phase
+        - This ensures memories being actively encoded (current phase) cannot
+          become labile within that same phase
+        - Reconsolidation affects PAST memories, not memories currently being formed
+
+        This allows the Monfils-Schiller mechanism to work:
+        - E0 is strongly retrieved during extinction (via links or direct)
+        - Strong retrieval triggers lability → E0's phi increases
+        - E0 can now learn (w_fear decreases) during extinction
+        - After the lability window, E0 re-consolidates with updated weights
+        """
+        if not self.lability_enabled:
+            return
+
+        for ev in self.events:
+            if not ev.permanent:
+                continue  # Only affects consolidated events
+
+            # PHASE-BASED ELIGIBILITY: Skip events born in current or later phase
+            # This prevents E1 (extinction event) from becoming labile during extinction
+            if ev.born_phase >= self.current_phase:
+                continue  # Born in current phase - not eligible for lability
+
+            a = act_dict.get(ev.id, 0.0)
+
+            if a >= self.lability_threshold:
+                # Strong retrieval triggers lability
+                # Graded boost: higher activation = more lability
+                boost = self.lability_strength * a * (self.phi_init - self.phi_min)
+                ev.phi = min(1.0, ev.phi + boost)
+                ev.labile = True
+                ev.lability_step = self.global_step
+            elif ev.labile:
+                # Decay back toward phi_min if labile but not strongly retrieved
+                ev.phi = max(self.phi_min, ev.phi - self.lability_decay)
+                if ev.phi <= self.phi_min + 1e-6:
+                    ev.labile = False  # Window closed
 
     def _update_plasticities(self, act_dict: Dict[int, float]):
         """
@@ -695,12 +778,13 @@ class RAM_Hebb_V16_Tape:
 
         METAPLASTIC PROTECTION: Permanent (consolidated) events have their phi frozen
         at phi_min - they become "stubborn" and resist any further modification.
-        This is a modeling trick for memories that are "never" forgotten.
+        Unless lability is enabled, in which case permanent events are handled
+        by _apply_lability() instead.
         """
         for ev in self.events:
-            # # Skip permanent events - their plasticity is frozen at phi_min
-            # if ev.permanent:
-            #     continue
+            # When lability is enabled, permanent events are handled separately
+            if self.lability_enabled and ev.permanent:
+                continue
 
             a = act_dict.get(ev.id, 0.0)
 
@@ -832,7 +916,12 @@ class RAM_Hebb_V16_Tape:
 
         act_linked, link_bonus = self.augment_with_links(act_base)
         self.update_tags(act_linked)
-        self.form_links_from_coactivity(act_linked)
+
+        # Only form co-activity links during external trials OR active rehearsal
+        # This ensures max_rehearsal_streak limits ALL link formation during silence
+        # (Sequential links below are already gated by rehearsal_target_id)
+        if not is_silence or rehearsal_target_id is not None:
+            self.form_links_from_coactivity(act_linked)
 
         # > NEW: Form sequential links during rehearsal
         if is_silence and rehearsal_target_id is not None:
@@ -876,11 +965,21 @@ class RAM_Hebb_V16_Tape:
                 if no_us_vote_post > us_vote_post:
                     noUS_bump += self.w_NoUS_to_N
 
+        # --- Apply lability BEFORE learning (so boosted phi is used) ---
+        # Phase-based eligibility ensures only past events can become labile
+        # Only apply during external trials or active rehearsal
+        if not is_silence or rehearsal_target_id is not None:
+            self._apply_lability(act_linked)
+
         # Outcomes & learning
         eta = self.eta_imag if is_silence else self.eta_ext
         F, N, breakdown = self.settle_outcomes(act_linked, us_present, noUS_bump_to_N=noUS_bump)
         outcome = "Fear" if F > N else "No-Fear"
-        self.hebbian_update(act_linked, outcome, eta)
+
+        # Only learn during external trials or active rehearsal
+        # Non-rehearsal silence is "quiet" - no learning, just time advancing
+        if not is_silence or rehearsal_target_id is not None:
+            self.hebbian_update(act_linked, outcome, eta)
 
         # --- NEW: evolve φ and apply consolidation/reset policy ---
         self._update_plasticities(act_linked)
@@ -954,6 +1053,14 @@ class RAM_Hebb_V16_Tape:
             permanent={e.id: e.permanent for e in self.events},
             consolidated_now=consolidated_now,
             removed_now=removed_now,
+
+            # Lability (reconsolidation) diagnostics
+            labile={e.id: e.labile for e in self.events} if self.lability_enabled else {},
+            lability_step={e.id: e.lability_step for e in self.events if e.labile} if self.lability_enabled else {},
+
+            # Phase-based lability eligibility diagnostics
+            current_phase=self.current_phase,
+            born_phase={e.id: e.born_phase for e in self.events},
         ))
 
     # ---------------- Run schedule ----------------
@@ -961,6 +1068,7 @@ class RAM_Hebb_V16_Tape:
     def run_schedule(self, steps: List['StepSpec']):
         self.logs.clear()
         self.global_step = 0
+        self.current_phase = 0  # Reset phase counter at start
 
         in_silence = False
         silence_core: Set[int] = set()
@@ -969,9 +1077,12 @@ class RAM_Hebb_V16_Tape:
         for s in steps:
             if s.role == "Silence":
                 if not in_silence:
+                    # Transition: External → Silence = new phase
+                    self.current_phase += 1
                     silence_core = set(np.random.choice(list(self.sil_pool), self.k_sil, replace=False).tolist()) if self.k_sil > 0 else set()
                     streak = 0
                     in_silence = True
+                    self.nous_bump_armed = False  # Reset inhibitory rebound state on entering silence
 
                     # Select pool of events to rehearse during this silence period
                     self.rehearsal_pool = self.select_rehearsal_pool(self.rehearsal_pool_size)
@@ -996,6 +1107,8 @@ class RAM_Hebb_V16_Tape:
 
             else:  # External
                 if in_silence:
+                    # Transition: Silence → External = new phase
+                    self.current_phase += 1
                     in_silence = False
                     # Reset sequential linking when exiting silence
                     self.previous_rehearsal_id = None
@@ -1012,11 +1125,13 @@ class RAM_Hebb_V16_Tape:
     # ---------------- Convenience ----------------
 
     def events_df(self):
-        return pd.DataFrame([dict(E=e.id, born=e.born, size=len(e.neurons),
+        return pd.DataFrame([dict(E=e.id, born=e.born, born_phase=e.born_phase, size=len(e.neurons),
                                 w_fear=round(e.w_fear,3), w_no=round(e.w_no,3),
                                 phi=round(e.phi,3),
                                 cons_budget=round(e.cons_budget,3),
                                 permanent=e.permanent,
+                                labile=e.labile,
+                                lability_step=e.lability_step,
                                 win_count=e.win_count, last_active=e.last_active_step)
                             for e in self.events]).sort_values("E").reset_index(drop=True)
 
@@ -1060,16 +1175,44 @@ def build_schedule_monfils(delay_steps=15) -> List[StepSpec]:
     # simulate one day of silence
     for _ in range(20):
         steps.append(StepSpec(role="Silence", tag="Silence"))
-    # day 2: single CS
+    # day 2: single CS presentation (3 time units)
     steps.append(StepSpec(role="External", tag="Retrieval A \n (CS-only)", cs=True, ctx_label="A", us_present=False))
     steps.append(StepSpec(role="External", tag="Retrieval A \n (CS-only)", cs=True, ctx_label="A", us_present=False))
     steps.append(StepSpec(role="External", tag="Retrieval A \n (CS-only)", cs=True, ctx_label="A", us_present=False))
+    for _ in range(delay_steps):
+        steps.append(StepSpec(role="Silence", tag="Silence"))
+    # Extinction in  B
+    for _ in range(12):
+        steps.append(StepSpec(role="External", tag="Extinction B \n (CS-only)", cs=True, ctx_label="B", us_present=False))
+    # Silence before renewal (consistent with standard schedule)
+    for _ in range(20):
+        steps.append(StepSpec(role="Silence", tag="Silence"))
+    steps.append(StepSpec(role="External", tag="Renewal A \n(CS-only)", cs=True, ctx_label="A", us_present=False))
+    steps.append(StepSpec(role="External", tag="Renewal A \n(CS-only)", cs=True, ctx_label="A", us_present=False))
+    return steps
+
+def build_schedule_monfils_morecorrect(delay_steps=15) -> List[StepSpec]:
+    steps: List[StepSpec] = []
+    # Day 1: Acquisition
+    for _ in range(8):
+        steps.append(StepSpec(role="External", tag="Acquisition A \n(CS+US)", cs=True, ctx_label="A", us_present=True))
+    # simulate one day of silence
+    for _ in range(20):
+        steps.append(StepSpec(role="Silence", tag="Silence"))
+    # day 2: single CS presentation (3 time units)
+    steps.append(StepSpec(role="External", tag="Retrieval B \n (CS-only)", cs=True, ctx_label="B", us_present=False))
+    steps.append(StepSpec(role="External", tag="Retrieval B \n (CS-only)", cs=True, ctx_label="B", us_present=False))
+    steps.append(StepSpec(role="External", tag="Retrieval B \n (CS-only)", cs=True, ctx_label="B", us_present=False))
 
     for _ in range(delay_steps):
         steps.append(StepSpec(role="Silence", tag="Silence"))
     # Extinction in  B
     for _ in range(12):
         steps.append(StepSpec(role="External", tag="Extinction B \n (CS-only)", cs=True, ctx_label="B", us_present=False))
+    # Silence before renewal (consistent with standard schedule)
+    for _ in range(20):
+        steps.append(StepSpec(role="Silence", tag="Silence"))
     steps.append(StepSpec(role="External", tag="Renewal A \n(CS-only)", cs=True, ctx_label="A", us_present=False))
     steps.append(StepSpec(role="External", tag="Renewal A \n(CS-only)", cs=True, ctx_label="A", us_present=False))
     return steps
+

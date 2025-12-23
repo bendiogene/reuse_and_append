@@ -132,7 +132,19 @@ def plot_ram_v16_results(logs_df, title):
     ax1.set_xlabel('Trial', fontsize=12, fontweight='bold')
     ax1.set_ylabel('Outcome Activity (Fear/No-Fear)', fontsize=12, fontweight='bold', color='black')
     ax1.tick_params(axis='y', labelcolor='black')
-    ax1.set_ylim(-0.1, max(logs_df['F'].max(), logs_df['N'].max()) * 1.15)
+
+    # Adaptive y-axis scaling:
+    # - With mutual inhibition (typical): values stay ~0-1, use 1.15 baseline
+    # - Without mutual inhibition: values can be larger, expand to fit
+    f_max = logs_df['F'].max()
+    n_max = logs_df['N'].max()
+    data_max = max(f_max, n_max)
+    if data_max <= 1.0:
+        y_upper = 1.15  # Standard scale for inhibited values
+    else:
+        y_upper = data_max * 1.15  # Expand for raw/large values
+    ax1.set_ylim(-0.1, y_upper)
+
     ax1.grid(True, alpha=0.3, linestyle='--')
     
     # Secondary axis: Event overlaps (DASHED LINES for overlaps)
