@@ -1,4 +1,6 @@
-# Reuse-and-Append Memory (RAM): A mechanistic interpretation of Latent Cause theory
+# Reuse-and-Append Memory (RAM): A mechanistic account of Latent Cause theory
+
+![RAM Model Overview](paper_figure_1.png)
 
 ## Core Principles:
 
@@ -120,11 +122,11 @@ Each trial produces a **unique sparse pattern** because time cells shift every s
   ]
   This is a simple Hebbian rule gated by `coact_thresh`.
 
-* **Sequential links in silence**: when the rehearsal mechanism activates event A then event B on consecutive silence steps, a symmetric link strengthens proportionally to the current activation of B:
+* **Sequential links in silence**: when the rehearsal mechanism activates event A then event B on consecutive silence steps, a bidirectional link strengthens:
   [
-  \Delta L_{BA} = \text{link_alpha} \cdot a_B
+  \Delta L_{BA} = \Delta L_{AB} = \text{link_alpha} \cdot a_B
   ]
-  This is also a simple Hebbian rule.
+  This extends "neurons that fire together wire together" to sequential activation: concepts activated close in time (not just simultaneously) also form associations. Since the model uses discrete time steps where events can't persist across steps, sequential linking during rehearsal captures temporal contiguity that would naturally occur in continuous-time neural dynamics.
 
 During retrieval, link-derived bonuses are added and, if `renorm_after_link=True`, the activations are renormalized.
 
@@ -141,7 +143,11 @@ EF = Σ_e   a_e * w_fear[e]
 EN = Σ_e   a_e * w_no[e]
 ```
 
-Weights are clipped so that `w_fear[e] + w_no[e] ≤ wmax`.
+**Weight clipping** (two-tier):
+1. **Individual caps**: `w_fear[e] ≤ w_fear_max` and `w_no[e] ≤ w_no_max` (defaults: 3.0)
+2. **Total cap**: `w_fear[e] + w_no[e] ≤ wmax`. When exceeded, both weights are scaled proportionally (preserving their ratio).
+
+Individual caps prevent unbounded accumulation in either channel. Lower `w_fear_max` values (e.g., 1.6) constrain maximum fear expression, preventing overly anxious or overgeneralized fear responses.
 
 We **do not** connect for now features directly to outcomes. Only **event** neurons connect to outcome ensembles (can be explored in future work).
 
@@ -209,6 +215,7 @@ This is separate from retrieval, which uses **memory-centric overlap** in `get_a
 **Consolidate and reset** (only if `consolidate_and_reset=True`):
 
 * Events whose consolidation budget reaches `min_consolidation_budget` become `permanent=True`
+* **Metaplastic protection**: When an event becomes permanent, its plasticity φ is frozen at `phi_min`. This makes consolidated memories resistant to further modification - they become "stubborn" and learn very slowly even when reactivated.
 * Non-permanent events are **removed** if their age exceeds `virgin_reset_time` steps since birth
 
   * Removal deletes their neurons as a bound unit, their tags, and all links. This implements a simple "re-virginize by deletion" policy for representations that did not consolidate
@@ -217,15 +224,42 @@ This is separate from retrieval, which uses **memory-centric overlap** in `get_a
 
 ---
 
+### 8. Retrieval-induced lability (reconsolidation)
+
+When `lability_enabled=True`, consolidated (permanent) memories can temporarily become labile when strongly reactivated, allowing them to be modified before re-stabilizing. This implements reconsolidation theory.
+
+**Parameters**:
+
+| Parameter | Default | Description |
+|-----------|---------|-------------|
+| `lability_enabled` | False | Master toggle for retrieval-induced lability |
+| `lability_threshold` | 0.15 | Minimum activation to trigger lability |
+| `lability_strength` | 0.5 | How much φ is restored on strong retrieval (0-1 scale) |
+| `lability_decay` | 0.1 | Per-step decay of φ back toward phi_min after lability |
+
+**Phase-based eligibility**: Events can only become labile if born in a **previous phase** (`born_phase < current_phase`). Phases increment on External↔Silence transitions. This ensures memories currently being encoded cannot become labile during their own formation—only past memories from previous behavioral episodes can undergo reconsolidation.
+
+**Mechanism**:
+* If a permanent event's activation ≥ `lability_threshold`, its φ is boosted (graded by activation strength) and it becomes labile
+* While labile, φ decays back toward `phi_min` each step when not strongly retrieved
+* When φ reaches `phi_min`, the lability window closes
+
+**Interaction with learning**: For lability to affect learning, `novelty_modulated=True` is required. When enabled, the boosted φ allows consolidated events to learn during reactivation.
+
+**Biological interpretation**: Reconsolidation theory proposes that retrieved memories enter a labile state requiring re-stabilization. The phase constraint ensures this applies only to past memories, not memories being actively formed.
+
+---
+
 ### Silence, rehearsal, tags, and links
 
 Silence periods let the model **rehearse** selected events and form links.
 
-* At the start of a silence block, a **silence core** is sampled from the Silence pool.
-* A **rehearsal pool** of up to `rehearsal_pool_size` events is chosen:
+* At the start of each silence block, a **fresh silence core** is randomly sampled from the Silence pool. Each silence block gets its own unique core. This serves two purposes: (1) prevents silence steps from becoming too repetitive across blocks, and (2) ensures silence representations are distinct from "live" stimulus representations.
+* A **rehearsal pool** of up to `rehearsal_pool_size` events is chosen using a preference hierarchy:
 
-  * Prefer top events by **tag** value (if any tags exist)
-  * Otherwise prefer most recent events by `last_active_step`
+  1. **Tagged events** (primary): If any events have non-zero tags, select top-k by tag value
+  2. **Recent events** (fallback): If no tags exist, select events with highest `last_active_step`
+  3. **Empty pool** (edge case): If no events have been active, no rehearsal occurs
 * On each silence step (up to `max_rehearsal_streak`), we cycle through the pool and optionally inject a **subset** of the target event's neurons into the cue. The subset size is `rehearsal_sample_frac × |event|`. This is meant to capture memory reconstruction vividness (how much of the original memory is brought back).
 * **Sequential links** are formed between consecutive rehearsal targets.
 * **Co-activation links** are formed within a step when activations exceed `coact_thresh`.
@@ -271,6 +305,19 @@ We always include an **innate** US to Fear drive via `w_USF * 1[US]`. In additio
 * No‑US markers participate in overlap (weight set by `noUS_in_overlap_weight`)
 * Interpretation: Creates explicit No-US memories that compete with US-predicting memories
 
+**Biological rationale for US omission detection (Option 2)**:
+
+1. **Top-down prediction**: When CS reactivates acquisition memories, a top-down signal (e.g., hippocampus to cortical areas) attempts to reconstruct the US representation
+2. **Bottom-up mismatch**: Simultaneously, the current sensory input contains no US features - creating a prediction error
+3. **Inhibitory rebound**: The mismatch between predicted US (top-down) and absent US (bottom-up) causes No-US neurons to rebound above baseline through release from inhibition
+4. **No-US memory formation**: This rebound activates No-US marker features, creating explicit "CS without US" memories that now compete with the original "CS with US" memories
+
+**Implementation details**:
+
+* **Newborn exclusion**: Events allocated on the current step are excluded from expectation voting. This prevents newly created events from immediately affecting the US expectation that triggered their creation.
+* **Neutral events**: Events containing neither US nor No-US features do not vote - they are neutral.
+* **Expectation formula**: `expected_us = (us_vote - no_us_vote) > us_expect_margin` (strict inequality - ties favor "no expectation")
+
 **Where δN is applied**
 
 * By default, δN is applied on external steps (`noUS_on_external=True`)
@@ -278,7 +325,7 @@ We always include an **innate** US to Fear drive via `w_USF * 1[US]`. In additio
 
 **Amplitudes**
 
-* Class default `w_NoUS_to_N=0.07`. Demo options commonly use `0.65` to make the effect visible in short runs
+* Class default `w_NoUS_to_N=0.65`
 
 ---
 
@@ -353,6 +400,7 @@ These are the main knobs, organized by role.
 * `link_alpha`, `link_gamma`: link growth and retrieval gain multiplier
 * `coact_thresh`: minimum activation to consider co-activation
 * `tag_gain`, `tag_decay`, `tag_update_thresh`: govern tag growth and decay
+* `renorm_after_link`: if True (default), activations are renormalized after adding link bonuses
 
 **Learning**
 
@@ -405,7 +453,35 @@ These are the main knobs, organized by role.
 * **Winner**: Acquisition events tend to dominate retrieval, so Fear returns.
 * With `ctx_overlap=0.3`, context provides moderate discriminative power.
 
-### MS effect (Todo: Write description based on events log dataframe to make sure it's working as expected/intended)
+### Experimental Schedules
+
+Three schedules are provided for testing different phenomena.
+
+**Reproducibility note**: The notebook uses schedule-specific random seeds (STANDARD=101, MONFILS=301) so that different No-US options (0, 1, 2) see the **same** random feature pools (CS, context, US) for a given schedule. This ensures fair comparison across options by eliminating random pool variation as a confound.
+
+**STANDARD** (`build_schedule_standard()`):
+- Acquisition A (8 trials, CS+US) → Silence (20 time units) → Extinction B (12 trials, CS-only) → Silence (20 time units) → Renewal A (3 trials, CS-only)
+- Demonstrates: Acquisition, extinction, and context-dependent renewal
+
+**NOSILENCE** (`build_schedule_standard_nosilence()`):
+- Same phases as STANDARD but without silence periods
+- Purpose: Demonstrates that silence/consolidation is necessary for proper memory formation and retrieval dynamics
+
+**MONFILS** (`build_schedule_monfils(delay_steps=...)`):
+- Configurable delay between retrieval and extinction (default experiments use `delay_steps=40`)
+- See Monfils-Schiller effect below
+
+### Monfils-Schiller (MS) Effect (Reconsolidation Update)
+
+The MONFILS schedule implements the reconsolidation-update paradigm:
+
+* **Protocol**: Acquisition (8 trials) → Day gap (silence) → Retrieval (3 time units = single CS presentation) → Delay (40 time units) → Extinction → Renewal test
+* **Mechanism**: The brief retrieval trial reactivates the original fear memory, making it labile. The subsequent delay allows memory destabilization. Extinction training during this window updates the original memory rather than creating a competing one.
+* **Key RAM dynamics**:
+  - During retrieval: US is expected (from acquisition memory) but absent → triggers No-US detection → creates No-US memory that competes with US-predicting memory
+  - The delay allows consolidation of the No-US association with the original event
+  - At renewal test: Both US and No-US memories are retrieved, but No-US associations have been strengthened
+* **Result**: Unlike standard extinction (which shows renewal), the MS protocol can reduce renewal by updating the original memory trace
 
 
 ###  ⚠️ Spontaneous Recovery  (Not Yet tested)
@@ -416,13 +492,45 @@ Not explicitly implemented as a rule. The new consolidation/reset and silence re
 US-alone trials can now leverage linking and the US vote, but we do not yet include a dedicated reinstatement protocol that biases retrieval to the original CS→US memory.
 [Placeholder: add a minimal schedule and settings once finalized]
 
+---
 
+## Experimental Findings Summary
+
+### Parameter Sensitivity (Standard Schedule)
+
+The following parameters are critical for reproducing acquisition, extinction, and renewal:
+
+| Parameter | Required | Notes |
+|-----------|----------|-------|
+| `beta` | ≥ 6.0 | Sharp winner-takes-all competition needed for renewal |
+| `ctx_overlap` | ≤ 0.3 | Context distinctiveness required for renewal |
+| `consolidate_and_reset` | True | Prevents extinction event proliferation |
+| `overlap_mode` | twostage | Most robust with default weights |
+| `temporal_weight` | ≤ 0.05 | High values disrupt cross-temporal retrieval |
+
+**Robust parameters**: `w_NoUS_to_N` and `g` (mutual inhibition) work across wide ranges.
+
+**Key finding**: Without consolidation, extinction produces multiple events that collectively overwhelm the acquisition memory. However, higher beta values (≥10-20) can rescue renewal without consolidation by making competition sharper.
+
+### Monfils-Schiller Timing Effect
+
+The model shows timing-dependent renewal outcomes when a retrieval trial precedes extinction:
+- **Short delay (d≈10)**: No-Fear at renewal
+- **Long delay (d≈30+)**: Fear at renewal
+
+**Mechanism**: The effect operates through **link-mediated co-retrieval**, not direct reconsolidation of E0. During retrieval, a new event E1 is created and forms links to E0. If E1 consolidates before extinction (short delay), these links persist. At renewal, links pull E1 into retrieval alongside E0, and E1's extinction-learned w_no dominates. At longer delays, E1 fails to consolidate before extinction, links are lost, and E0 is retrieved alone.
+
+**Counterfactual analysis**: E0's learning during retrieval and extinction helps but is not necessary—the link-mediated recruitment of E1 is sufficient for the timing effect.
+
+**Ablation**: Setting `link_alpha=0` eliminates the Monfils-Schiller effect entirely (all delays show Fear). Fear caps (`w_fear_max=1.6`) prevent unbounded fear accumulation during rehearsal.
+
+For detailed parameter sensitivity analysis (delay × rehearsal × consolidation grids, context overlap effects, counterfactual experiments), see `MonfilsSchiller_mechanism_illustrated.ipynb` and `MonfilsSchiller_mechanism_illustrated_capped_fear.ipynb`.
 
 ---
 
 ## Inspecting model state
 
-* `model.events_df()` gives a table of events with `w_fear`, `w_no`, `phi`, `cons_budget`, `permanent`, and recency metrics.
+* `model.events_df()` gives a table of events with `w_fear`, `w_no`, `phi`, `cons_budget`, `permanent`, `labile`, `lability_step`, `born_phase`, and recency metrics.
 * `model.logs` (list of dicts) records per-step diagnostics including:
 
   * overlaps, activations before and after links, link bonuses
@@ -431,6 +539,8 @@ US-alone trials can now leverage linking and the US vote, but we do not yet incl
   * current tags, top events, count of events, allocation decisions
   * `us_vote`, `no_us_vote`, expected US, No‑US bump, and rebound state
   * plasticity `phi`, `cons_budget`, `permanent` flags, and which events consolidated or were removed at that step
+  * lability state: `labile`, `lability_step` (when `lability_enabled=True`)
+  * phase tracking: `current_phase`, `born_phase` (for phase-based lability eligibility)
 
 
 ---
