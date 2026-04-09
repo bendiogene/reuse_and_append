@@ -1,15 +1,29 @@
-# Reuse-and-Append Memory (RAM): A mechanistic account of Latent Causes
+# Reuse-and-Append Memory (RAM): A mechanistic account of Latent Cause theory
+
 ![RAM Model Overview](paper_figure_1.png)
 
 ## Core Principles:
-
-The RAM principle posits:
 
 1. **Neural Reuse**: Familiar features activate existing (lower-plasticity) neurons
 2. **Novel Recruitment**: Novel aspects recruit more virgin (higher-plasticity) neurons in a graded, continuous fashion
 3. **Episodic Uniqueness**: Time cells and context ensure each experience is unique: "we never swim in the same river twice"
 4. **Sparse Binding**: Events form through conjunctive binding of co-active features
 5. **Pattern Completion**: Partial cues trigger retrieval of the most related past event memories
+
+---
+
+## Code Structure
+
+| File | Description |
+|------|-------------|
+| `RAM_novelty_SR_newborn_schedule_real.py` | **Main model**: `RAM_Hebb_V16_Tape` class, realistic schedule builders, `evaluate_all_real()`, all config functions. |
+| `plot_helper.py` | `plot_ram_v16_results()`: Fear/No-Fear dynamics visualization. |
+| `plot_realistic_schedules.ipynb` | **Paper figures**: 5 schedules with paper-ready plots and event lifecycle analysis. |
+| `Standard_schedules.ipynb` | **Standard schedule analysis**: acquisition, extinction, renewal, SR dynamics. |
+| `Monfils_B.ipynb` | **Monfils-Schiller mechanism**: bridge event lifecycle, link ablation, counterfactual analysis. |
+| `paper_tables.ipynb` | **Paper tables**: LaTeX tables for sensitivity, ablation, and results. |
+| `dashboard.ipynb` | **Dashboard**: interactive parameter exploration. |
+| `RAM_v1/` | Archive: prior model version (`RAM_novelty_SR_newborn.py`) + old notebooks + compressed-schedule tests. |
 
 ---
 
@@ -32,15 +46,15 @@ US:      [idx_us_start,  idx_us_start  + n_us)
 No-US:   [idx_nous_start,idx_nous_start+ n_nous)  # disjoint from US
 ```
 
-Typical schedule configuration (see `_common_kwargs_for_schedule`) uses:
+Typical feature pool sizes (see `real_base_config()`):
 
 ```python
-n_cs=16,  k_cs=2
-n_ctx=64, k_ctx=16
-n_time large (e.g., 100000), k_time=8
-n_us=24,  k_us=6
-n_sil=16, k_sil=4
-n_nous=24, k_nous=6
+n_cs=256,  k_cs=32
+n_ctx=256, k_ctx=32
+n_time=100000, k_time=40
+n_us=256,  k_us=32
+n_sil=256, k_sil=32
+n_nous=256, k_nous=32
 ```
 
 **Time cells are now provided by a global non-wrapping `TimeTape`**:
@@ -142,11 +156,7 @@ EF = Σ_e   a_e * w_fear[e]
 EN = Σ_e   a_e * w_no[e]
 ```
 
-**Weight clipping** (two-tier):
-1. **Individual caps**: `w_fear[e] ≤ w_fear_max` and `w_no[e] ≤ w_no_max` (defaults: 3.0)
-2. **Total cap**: `w_fear[e] + w_no[e] ≤ wmax`. When exceeded, both weights are scaled proportionally (preserving their ratio).
-
-Individual caps prevent unbounded accumulation in either channel. Lower `w_fear_max` values (e.g., 1.6) constrain maximum fear expression, preventing overly anxious or overgeneralized fear responses.
+**Weight clipping**: `w_fear[e] ≤ w_fear_max` and `w_no[e] ≤ w_no_max`. In the current config, all caps are equal: `w_fear_max = w_no_max = w_cs_fear_max = 1.0`. This eliminates asymmetry between pathways; the balance between Fear and NoFear is controlled by weight decay (see below) rather than cap tuning.
 
 We **do not** connect for now features directly to outcomes. Only **event** neurons connect to outcome ensembles (can be explored in future work).
 
@@ -249,6 +259,37 @@ When `lability_enabled=True`, consolidated (permanent) memories can temporarily 
 
 ---
 
+### 9. CS Pathway (Direct Thalamo-Amygdala Route)
+
+A direct CS→Fear / CS→NoFear pathway operates independently of event memories, corresponding to the thalamo-amygdala route (LeDoux). Controlled by `cs_pathway_enabled=True`.
+
+* The CS pathway has its own weights (`w_cs_fear`, `w_cs_no`), plasticity, and consolidation.
+* **Frozen after consolidation** (`cs_phi_min=0`): During acquisition, the CS pathway learns `w_cs_fear` with full plasticity. After consolidation, CS plasticity drops to zero; the CS pathway never changes again.
+* Biology: Thalamic fear synapses resist extinction. Sleep promotes consolidation, not lability.
+* **Essential for robust SR_long**: Without the CS pathway, spontaneous recovery of fear is fragile (see ablation results below).
+
+Both `w_cs_fear` and `w_cs_no` are capped at `w_cs_fear_max=1.0` (symmetric with event-level caps).
+
+---
+
+### 10. Weight Decay (Episodic Forgetting)
+
+Consolidated event weights decay slowly during silence, modeling synaptic turnover over weeks:
+
+```python
+for ev in self.events:
+    if ev.permanent:
+        rate = w_decay_rate_us if has_US_neurons else w_decay_rate
+        ev.w_fear *= (1 - rate)
+        ev.w_no   *= (1 - rate)
+```
+
+* `w_decay_rate=0.003`: Per-step decay for consolidated non-US events.
+* `w_decay_rate_us=0.0`: US-bearing (traumatic) memories don't decay.
+* **This is the asymmetric lever for SR**: At short delay (5 steps), extinction weights retain ~98.5%. At long delay (1500 steps), they decay to ~1.1%, and the frozen CS fear dominates → spontaneous recovery.
+
+---
+
 ### Silence, rehearsal, tags, and links
 
 Silence periods let the model **rehearse** selected events and form links.
@@ -263,6 +304,8 @@ Silence periods let the model **rehearse** selected events and form links.
 * **Sequential links** are formed between consecutive rehearsal targets.
 * **Co-activation links** are formed within a step when activations exceed `coact_thresh`.
 
+**Silence-only links**: In the current model, inter-event links form **only during offline rehearsal** (silence steps with active replay), never during external trials. Biology: inter-event linking maps to offline replay-based co-allocation processes, and extinction actively suppresses fear engram reactivation during trials. This dramatically improved robustness: beta works across {1-12}, n_ext=100 is safe, and link_alpha is safe across its entire range.
+
 **Tags and what do they measure**
 
 Tags are a scalar salience measure per event that supports rehearsal selection. They are **not** used directly in retrieval competition.
@@ -275,6 +318,8 @@ Tags are a scalar salience measure per event that supports rehearsal selection. 
 ---
 
 ### Handling the US and the **three No‑US options**
+
+> **Option 2 is used in the current model.** Options 0 and 1 are historical explorations kept for reference.
 
 We always include an **innate** US to Fear drive via `w_USF * 1[US]`. In addition, the model can represent and use **No‑US** information in three ways. These options are controlled by `option_kwargs(option_id)`:
 
@@ -320,11 +365,11 @@ We always include an **innate** US to Fear drive via `w_USF * 1[US]`. In additio
 **Where δN is applied**
 
 * By default, δN is applied on external steps (`noUS_on_external=True`)
-* The code also supports applying δN during silence(`noUS_on_silence=True`, off by default) (but not sure yet it)
+* The code also supports applying δN during silence (`noUS_on_silence=True`, off by default)
 
 **Amplitudes**
 
-* Class default `w_NoUS_to_N=0.65`
+* `w_NoUS_to_N=2.0` in the paper config (class default is 0.65; `real_base_config()` overrides to 2.0)
 
 ---
 
@@ -332,7 +377,7 @@ We always include an **innate** US to Fear drive via `w_USF * 1[US]`. In additio
 
 The model uses **two distinct similarity metrics** for different purposes:
 
-#### 1. OVERLAP (memory-centric) — for RETRIEVAL / pattern completion
+#### 1. OVERLAP (memory-centric), for RETRIEVAL / pattern completion
 **Question**: "How much of this stored memory is activated by the cue?"
 
 **Formula**: `overlap = |cue ∩ memory| / |memory|`
@@ -341,7 +386,7 @@ The model uses **two distinct similarity metrics** for different purposes:
 
 **Intuition**: Pattern completion naturally asks how much of a stored memory is being triggered.
 
-#### 2. COVERAGE (cue-centric) — for ALLOCATION / novelty detection
+#### 2. COVERAGE (cue-centric), for ALLOCATION / novelty detection
 **Question**: "How much of this new experience is explained by existing memories?"
 
 **Formula**: `coverage = |cue ∩ memory| / |cue|`
@@ -372,9 +417,9 @@ Both metrics respect the chosen `overlap_mode` (simple/weighted/content_only/two
 
 ---
 
-### Parameters used in `_common_kwargs_for_schedule`
+### Parameters
 
-These are the main knobs, organized by role.
+The canonical config function is `real_base_config(**overrides)` in `RAM_novelty_SR_newborn_schedule_real.py`. Main knobs organized by role:
 
 **Allocation and overlap**
 
@@ -390,7 +435,7 @@ These are the main knobs, organized by role.
 
 **Rehearsal**
 
-* `rehearsal_sample_frac`: how much of a target event is injected during silence rehearsal
+* `rehearsal_sample_frac`: how much of a target event's child neurons is injected during silence rehearsal: this somewhat mimics vividness of retrieved memories
 * `max_rehearsal_streak`: number of silence steps that may include rehearsal in a block
 * `rehearsal_pool_size`: fixed at 3 in the class
 
@@ -398,13 +443,24 @@ These are the main knobs, organized by role.
 
 * `link_alpha`, `link_gamma`: link growth and retrieval gain multiplier
 * `coact_thresh`: minimum activation to consider co-activation
-* `tag_gain`, `tag_decay`, `tag_update_thresh`: govern tag growth and decay
-* `renorm_after_link`: if True (default), activations are renormalized after adding link bonuses
+* `tag_gain`, `tag_decay`, `tag_update_thresh`: govern tag growth and decay (fixed throughout and not swiped in the paper)
+* `renorm_after_link`: True by default; activations are renormalized after adding link bonuses
 
 **Learning**
 
 * `eta_ext`, `eta_imag`: learning rates for external vs silence
-* `wmax`: cap for `w_fear + w_no` per event
+* `w_fear_max`, `w_no_max`: individual weight caps (default: 1.0)
+
+**CS Pathway**
+
+* `cs_pathway_enabled`: enable direct CS→outcome pathway (default: True)
+* `cs_phi_min`: CS plasticity floor after consolidation (default: 0 = frozen)
+* `w_cs_fear_max`: cap for CS pathway weights (default: 1.0, equal to event caps)
+
+**Weight Decay**
+
+* `w_decay_rate`: per-step decay for consolidated non-US events (default: 0.003)
+* `w_decay_rate_us`: per-step decay for US-bearing events (default: 0.0 = no decay) but tested up to 0.003
 
 **Outcomes**
 
@@ -414,11 +470,11 @@ These are the main knobs, organized by role.
 
 **Novelty modulation (graded virginity)**
 
-* `novelty_modulated`: enable `φ` scaling of learning
+* `novelty_modulated`: True by default: enables `φ` scaling of learning
 * `phi_init`, `phi_min`: initialization and lower bound for plasticity
 * `phi_decay_use`: use-dependent multiplicative decay per step scaled by activation
-* `phi_recovery`: additive recovery per inactive step
-* `phi_recovery_act_thresh`: what counts as inactive for recovery
+* `phi_recovery`: additive recovery per inactive step # Not really played with for this version
+* `phi_recovery_act_thresh`: what counts as inactive for recovery  # Not really played with for this version
 
 **Consolidation and reset**
 
@@ -438,92 +494,73 @@ These are the main knobs, organized by role.
 
 ---
 
-## Classical Phenomena spontaneously Emerge under certain conditions
+## Target Phenomena
 
-### Extinction (Context B)
+The model is evaluated on 7 phenomena grouped into 5 tests (3 individual + SR experiment + Monfils-Schiller experiment). Each experiment passes only if both its short and long delay conditions pass.
 
-* **Mechanism**: New events bound to `CS + CtxB + time` acquire No‑Fear weights during extinction.
-* **No overwrite**: Original `E_acq (CS + CtxA + early time)` remains intact.
-* **Result**: Competing memories coexist, with retrieval governed by cue overlap, links, and learned weights.
+**Core 5:**
 
-### Renewal (Return to Context A)
+| # | Phenomenon | Expected | Mechanism |
+|---|-----------|----------|-----------|
+| 0 | **Acquisition** | Fear | CS+US → E0 learns w_fear, CS pathway learns w_cs_fear |
+| 1 | **Extinction** | NoFear | CS-only in ctx B → NoUS detection → new events learn w_no |
+| 2 | **Renewal** | Fear | Back to ctx A → E0 full context match, frozen CS fear bias |
+| 3 | **SR short** (5 steps) | NoFear | Extinction weights fresh (~98.5% remaining) |
+| 4 | **SR long** (1500 steps) | Fear | Extinction weights decayed (~1.1%), CS fear dominates |
 
-* **Mechanism**: `CS + CtxA` cues overlap more with acquisition events than with B-extinction events.
-* **Winner**: Acquisition events tend to dominate retrieval, so Fear returns.
-* With `ctx_overlap=0.3`, context provides moderate discriminative power.
+**Monfils-Schiller** (retrieval in ctx B, original Monfils 2009 protocol):
 
-### Experimental Schedules
+| # | Phenomenon | Expected | Mechanism |
+|---|-----------|----------|-----------|
+| 5 | **MF_short** (delay=10) | NoFear | Bridge event E1 survives; links mediate E2 (NoUS carrier) activation at renewal |
+| 6 | **MF_long** (delay=50) | Fear | Bridge dies (age > virgin_reset_time=20); no link relay |
 
-Three schedules are provided for testing different phenomena.
+### Experimental Schedules (Realistic)
 
-**Reproducibility note**: The notebook uses schedule-specific random seeds (STANDARD=101, MONFILS=301) so that different No-US options (0, 1, 2) see the **same** random feature pools (CS, context, US) for a given schedule. This ensures fair comparison across options by eliminating random pool variation as a confound.
+All schedules use overnight gaps (`overnight_gap=100` steps) between experimental phases.
 
-**STANDARD** (`build_schedule_standard()`):
-- Acquisition A (8 trials, CS+US) → Silence (20 time units) → Extinction B (12 trials, CS-only) → Silence (20 time units) → Renewal A (3 trials, CS-only)
-- Demonstrates: Acquisition, extinction, and context-dependent renewal
+| Schedule | Protocol | Function |
+|----------|----------|----------|
+| **Standard** | Acq(A) → Night1 → Ext(B) → Night2 → Renewal(A) | `build_schedule_standard_real()` |
+| **SR** | Standard + long silence delay before test | `build_schedule_sr_real(sr_delay=...)` |
+| **Monfils-Schiller** | Acq(A) → Night → Retrieval(**B**) → delay → Ext(B) → Night → Renewal(A) | `build_schedule_original_monfils_real(delay_steps=...)` |
 
-**NOSILENCE** (`build_schedule_standard_nosilence()`):
-- Same phases as STANDARD but without silence periods
-- Purpose: Demonstrates that silence/consolidation is necessary for proper memory formation and retrieval dynamics
+### Spontaneous Recovery
 
-**MONFILS** (`build_schedule_monfils(delay_steps=...)`):
-- Configurable delay between retrieval and extinction (default experiments use `delay_steps=40`)
-- See Monfils-Schiller effect below
+SR emerges naturally from weight decay; no special rule needed.
 
-### Monfils-Schiller (MS) Effect (Reconsolidation Update)
+* **SR short** (delay=5 steps): Extinction weights retain `(1-0.003)^5 ≈ 98.5%` → full strength → NoFear wins over frozen CS fear.
+* **SR long** (delay=1500 steps): Extinction weights retain `(1-0.003)^1500 ≈ 1.1%` → nearly zero → CS fear dominates → Fear.
 
-The MONFILS schedule implements the reconsolidation-update paradigm:
+### Monfils-Schiller Effect (Retrieval in Context B)
 
-* **Protocol**: Acquisition (8 trials) → Day gap (silence) → Retrieval (3 time units = single CS presentation) → Delay (40 time units) → Extinction → Renewal test
-* **Mechanism**: The brief retrieval trial reactivates the original fear memory, making it labile. The subsequent delay allows memory destabilization. Extinction training during this window updates the original memory rather than creating a competing one.
-* **Key RAM dynamics**:
-  - During retrieval: US is expected (from acquisition memory) but absent → triggers No-US detection → creates No-US memory that competes with US-predicting memory
-  - The delay allows consolidation of the No-US association with the original event
-  - At renewal test: Both US and No-US memories are retrieved, but No-US associations have been strengthened
-* **Result**: Unlike standard extinction (which shows renewal), the MS protocol can reduce renewal by updating the original memory trace
+The original Monfils 2009 protocol: retrieval in context B.
 
+* **Event roles**: E1 (born at retrieval trial 1) is a **neutral bridge** with no NoUS features and a mild fear bias. E2 (born at retrieval trial 2) is the **NoUS carrier**, born with NoUS features, learns w_no=1.0.
+* **Short delay** (10 steps < `virgin_reset_time=20`): E1 survives → links form between E1↔E2 during offline rehearsal → at renewal in ctx A, E1 relays activation to E2, whose NoUS markers trigger the NoUS bump → NoFear.
+* **Long delay** (50 steps > `virgin_reset_time=20`): E1 garbage-collected → no link relay → Fear.
+* **Links are essential**: Without links (`link_alpha=0`), E2 has negligible activation at renewal → no Monfils-Schiller effect. The protocol is inherently fragile, a prediction consistent with the mixed replication record in the literature.
+* **Binary threshold at la~0.275**: Below this, E2's linked activation is insufficient; above, the NoUS bump fires. At `link_alpha=0.30`, all 7/7 phenomena pass (5/5 grouped).
 
-###  ⚠️ Spontaneous Recovery  (Not Yet tested)
-Not explicitly implemented as a rule. The new consolidation/reset and silence rehearsal may create recovery-like effects under some regimes, but there is no dedicated bias toward older events yet.
-[Placeholder: add a concrete recipe if we standardize settings that robustly show SR]
-
-### ⚠️ Reinstatement (Not Yet Tested or Implemented)
-US-alone trials can now leverage linking and the US vote, but we do not yet include a dedicated reinstatement protocol that biases retrieval to the original CS→US memory.
-[Placeholder: add a minimal schedule and settings once finalized]
 
 ---
 
-## Experimental Findings Summary
+## Default paper Config
 
-### Parameter Sensitivity (Standard Schedule)
+```python
 
-The following parameters were critical for reproducing acquisition, extinction, and renewal:
-
-| Parameter | Required | Notes |
-|-----------|----------|-------|
-| `beta` | ≥ 6.0 | Sharp winner-takes-all competition needed for renewal |
-| `ctx_overlap` | ≤ 0.3 | Context distinctiveness required for renewal |
-| `consolidate_and_reset` | True | Prevents extinction event proliferation |
-| `overlap_mode` | twostage | Most robust with default weights |
-| `temporal_weight` | ≤ 0.05 | High values bias models towards recent memories |
-
-**Robust parameters**: `w_NoUS_to_N` and `g` (mutual inhibition) work across wide ranges.
-
-**Key finding**: Without consolidation, extinction produces multiple events that collectively overwhelm the acquisition memory. However, higher beta values (≥10-20) can rescue renewal without consolidation by making competition sharper.
-
-### Monfils-Schiller Timing Effect
-
-The model shows timing-dependent renewal outcomes when a retrieval trial precedes extinction:
-- **Short delay (d≈10)**: No-Fear at renewal
-- **Long delay (d≈30+)**: Fear at renewal
-
-**Mechanism**: The effect operates through **link-mediated co-retrieval**, not direct reconsolidation of E0. During retrieval, a new event E1 is created and forms links to E0. If E1 consolidates before extinction (short delay), these links persist. At renewal, links pull E1 into retrieval alongside E0, and E1's extinction-learned w_no dominates. At longer delays, E1 fails to consolidate before extinction, links are lost, and E0 is retrieved alone.
-
-**Counterfactual analysis**: E0's learning during retrieval and extinction helps but is not necessary—the link-mediated recruitment of E1 is sufficient for the timing effect.
-
-**Ablation**: Setting `link_alpha=0` eliminates the Monfils-Schiller effect entirely (all delays show Fear). Fear caps (`w_fear_max=1.6`) prevent unbounded fear accumulation during rehearsal.
-
-For detailed parameter sensitivity analysis (delay × rehearsal × consolidation grids, context overlap effects, counterfactual experiments), see `MonfilsSchiller_mechanism_illustrated.ipynb` and `MonfilsSchiller_mechanism_illustrated_capped_fear.ipynb`.
+cfg = real_base_config(
+    beta=1, link_alpha=0.30,
+    k_time=40, w_time=0.3,
+    tau_merge=0.80,
+    b_N=0.20, g=1.0,
+    w_decay_rate=0.003, w_decay_rate_us=0.0,
+    cs_pathway_enabled=True,
+    cs_phi_min=0,
+    w_cs_fear_max=1.0, w_fear_max=1.0, w_no_max=1.0,
+)
+# Eval: n_ext=50, sr_long_delay=1500, consolidation_silence=100
+```
 
 ---
 
@@ -560,20 +597,28 @@ acts, link_bonus = augment_with_links(acts_base)
 # 4) Outcome competition and No‑US handling
 us_vote, no_us_vote, expected_us = compute_votes(acts)
 delta_N = compute_noUS_bump(expected_us, us_present, options)
-F, N = settle_outcomes(acts, us_present, delta_N)
+EF, EN = compute_event_drives(acts)         # Σ a_e * w_fear[e], Σ a_e * w_no[e]
+cs_F, cs_N = cs_pathway_drives()             # direct CS→Fear, CS→NoFear (frozen after consolidation)
+F, N = settle_outcomes(EF + cs_F, EN + cs_N, us_present, delta_N)
 
 # 5) Learning with graded virginity
 hebbian_update(acts, outcome=("Fear" if F > N else "No-Fear"), eta)
+cs_pathway_learn(outcome, phi_cs)            # CS pathway learning (phi_cs=0 after consolidation → no update)
 
 # 6) Plasticity update and consolidation/reset
 update_phi(acts)
 consolidate_and_maybe_remove_old_events()
 
-# 7) Tags and links
-update_tags(acts)
-form_links_from_coactivity(acts)
-maybe_form_sequential_link_in_silence()
+# 7) Weight decay during silence
+if is_silence:
+    decay_consolidated_weights(w_decay_rate, w_decay_rate_us)
 
-# 8) Logging
+# 8) Tags and links (links form only during silence)
+update_tags(acts)
+if is_silence:
+    form_links_from_coactivity(acts)
+    maybe_form_sequential_link_in_silence()
+
+# 9) Logging
 ```
 

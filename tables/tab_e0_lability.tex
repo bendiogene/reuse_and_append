@@ -1,0 +1,27 @@
+\begin{table}[t]
+\centering
+\caption{Effect of reconsolidation (lability ON) on the fear memory $E_0$ and the CS pathway
+during extinction ($n_{\mathrm{ext}} = 50$, lability threshold $= 0.15$).
+The CS pathway is fully neutralized at every $\beta$ ($w_{\mathrm{cs,no}} = 1.0$),
+since $\mathrm{cs\_activation} = 1.0$ always crosses the lability threshold.
+With the CS fear bias removed, Renewal depends solely on $E_0$'s event-level fear.
+At $\beta \leq 4$, the softmax is too flat for $E_0$ to dominate retrieval at Renewal;
+But starting from $\beta \geq 5$, $E_0$'s activation advantage is sufficient.
+$E_0$'s direct modification during extinction (threshold crossing at $\beta \leq 2$)
+is a secondary effect that worsens the Renewal deficit.}
+\label{tab:e0:lability}
+\begin{tabular}{rcrrcrc}
+\toprule
+$\beta$ & $E_0$ act.\ range & Trials $\geq 0.15$ & $w_{\mathrm{no}}(E_0)$ & $w_{\mathrm{cs,no}}$ & Renewal margin & Pass \\
+\midrule
+1 & $[0.214,\; 0.352]$ & 50/50 & $1.000$ & $1.000$ & $-2.033$ & 3/5 \\
+2 & $[0.129,\; 0.228]$ & 24/50 & $0.837$ & $1.000$ & $-2.034$ & 3/5 \\
+3 & $[0.074,\; 0.138]$ & 0/50 & $0.068$ & $1.000$ & $-0.286$ & 3/5 \\
+4 & $[0.042,\; 0.080]$ & 0/50 & $0.042$ & $1.000$ & $-0.075$ & 3/5 \\
+5 & $[0.023,\; 0.045]$ & 0/50 & $0.025$ & $1.000$ & $+0.079$ & 5/5 \\
+6 & $[0.013,\; 0.028]$ & 0/50 & $0.015$ & $1.000$ & $+0.213$ & 5/5 \\
+8 & $[0.004,\; 0.011]$ & 0/50 & $0.005$ & $1.000$ & $+0.380$ & 5/5 \\
+12 & $[0.000,\; 0.002]$ & 0/50 & $0.001$ & $1.000$ & $+0.633$ & 5/5 \\
+\bottomrule
+\end{tabular}
+\end{table}
