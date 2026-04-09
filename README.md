@@ -1,5 +1,4 @@
-# Reuse-and-Append Memory (RAM): A mechanistic account of Latent Cause theory
-
+# Reuse-and-Append Memory (RAM): A mechanistic account of Latent Causes
 ![RAM Model Overview](paper_figure_1.png)
 
 ## Core Principles:
