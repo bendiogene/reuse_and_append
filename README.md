@@ -226,7 +226,7 @@ This is separate from retrieval, which uses **memory-centric overlap** in `get_a
 
 ### 8. Retrieval-induced lability (reconsolidation)
 
-When `lability_enabled=True`, consolidated (permanent) memories can temporarily become labile when strongly reactivated, allowing them to be modified before re-stabilizing. This implements reconsolidation theory.
+When `lability_enabled=True`, consolidated (permanent) memories can temporarily become labile when strongly reactivated, allowing them to be modified before re-stabilizing. This implements reconsolidation.
 
 **Parameters**:
 
@@ -237,16 +237,16 @@ When `lability_enabled=True`, consolidated (permanent) memories can temporarily 
 | `lability_strength` | 0.5 | How much φ is restored on strong retrieval (0-1 scale) |
 | `lability_decay` | 0.1 | Per-step decay of φ back toward phi_min after lability |
 
-**Phase-based eligibility**: Events can only become labile if born in a **previous phase** (`born_phase < current_phase`). Phases increment on External↔Silence transitions. This ensures memories currently being encoded cannot become labile during their own formation—only past memories from previous behavioral episodes can undergo reconsolidation.
+**Phase-based eligibility**: Events can only become labile if born in a **previous phase** (`born_phase < current_phase`). Phases increment on External↔Silence transitions. This ensures memories currently being encoded cannot become labile during their own formation (only past memories from previous behavioral episodes can undergo reconsolidation).
 
 **Mechanism**:
-* If a permanent event's activation ≥ `lability_threshold`, its φ is boosted (graded by activation strength) and it becomes labile
+* If a permanent event's activation ≥ `lability_threshold`, its φ is boosted (graded by activation strength) and it becomes, as a consequence, labile
 * While labile, φ decays back toward `phi_min` each step when not strongly retrieved
 * When φ reaches `phi_min`, the lability window closes
 
 **Interaction with learning**: For lability to affect learning, `novelty_modulated=True` is required. When enabled, the boosted φ allows consolidated events to learn during reactivation.
 
-**Biological interpretation**: Reconsolidation theory proposes that retrieved memories enter a labile state requiring re-stabilization. The phase constraint ensures this applies only to past memories, not memories being actively formed.
+**Biological interpretation**: Reconsolidation theory proposes that retrieved memories enter a labile state requiring re-stabilization. The phase constraint that we added here ensures that this applies only to past memories, not memories being actively formed.
 
 ---
 
@@ -488,7 +488,7 @@ The MONFILS schedule implements the reconsolidation-update paradigm:
 Not explicitly implemented as a rule. The new consolidation/reset and silence rehearsal may create recovery-like effects under some regimes, but there is no dedicated bias toward older events yet.
 [Placeholder: add a concrete recipe if we standardize settings that robustly show SR]
 
-### ⚠️ Reinstatement (Not Yet Implemented)
+### ⚠️ Reinstatement (Not Yet Tested or Implemented)
 US-alone trials can now leverage linking and the US vote, but we do not yet include a dedicated reinstatement protocol that biases retrieval to the original CS→US memory.
 [Placeholder: add a minimal schedule and settings once finalized]
 
@@ -498,7 +498,7 @@ US-alone trials can now leverage linking and the US vote, but we do not yet incl
 
 ### Parameter Sensitivity (Standard Schedule)
 
-The following parameters are critical for reproducing acquisition, extinction, and renewal:
+The following parameters were critical for reproducing acquisition, extinction, and renewal:
 
 | Parameter | Required | Notes |
 |-----------|----------|-------|
@@ -506,7 +506,7 @@ The following parameters are critical for reproducing acquisition, extinction, a
 | `ctx_overlap` | ≤ 0.3 | Context distinctiveness required for renewal |
 | `consolidate_and_reset` | True | Prevents extinction event proliferation |
 | `overlap_mode` | twostage | Most robust with default weights |
-| `temporal_weight` | ≤ 0.05 | High values disrupt cross-temporal retrieval |
+| `temporal_weight` | ≤ 0.05 | High values bias models towards recent memories |
 
 **Robust parameters**: `w_NoUS_to_N` and `g` (mutual inhibition) work across wide ranges.
 
