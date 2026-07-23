@@ -1,4 +1,4 @@
-# Reuse-and-Append Memory (RAM): A mechanistic account of Latent Cause theory
+# The Reuse-and-Append Memory principle
 
 ![RAM Model Overview](paper_figure_1.png)
 
