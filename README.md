@@ -1,6 +1,17 @@
+<div align="center">
+
 # The Reuse-and-Append Memory principle
 
+Code for the paper **"The Reuse-and-Append Memory Principle: Application to Latent Cause Inference"**<br>
+Zied Ben Houidi and Samuel J. Gershman<br>
+*Under review*
+
+</div>
+
 ![RAM Model Overview](paper_figure_1.png)
+
+Paper figures: `plot_realistic_schedules.ipynb` &nbsp;·&nbsp; Paper tables: `paper_tables.ipynb`<br>
+Released under the MIT License (see [`LICENSE`](LICENSE)).
 
 ## Core Principles:
 
