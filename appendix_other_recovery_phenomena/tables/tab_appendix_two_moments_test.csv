@@ -1,0 +1,4 @@
+schedule,response,inhibited fraction,input to Fear at the CS,input to No-Fear at the CS,US vote,No-US vote
+ABB,No-Fear,0.85,0.31,1.05,0.15,0.27
+ABC,Fear,0.35,0.86,0.55,0.1,0.1
+ABA,Fear,0.0,1.56,0.79,0.41,0.22

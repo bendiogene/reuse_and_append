@@ -1,0 +1,201 @@
+config,retrieval_presentations,delay,seed,outcome,margin
+main text,0,0,101,Fear,1.533
+main text,0,0,102,Fear,1.535
+main text,0,0,103,Fear,1.534
+main text,0,0,104,Fear,1.533
+main text,0,0,105,Fear,1.534
+main text,0,0,106,Fear,1.535
+main text,0,0,107,Fear,1.533
+main text,0,0,108,Fear,1.533
+main text,0,0,109,Fear,1.534
+main text,0,0,110,Fear,1.535
+main text,1,0,101,Fear,1.533
+main text,1,0,102,Fear,1.535
+main text,1,0,103,Fear,1.534
+main text,1,0,104,Fear,1.533
+main text,1,0,105,Fear,1.534
+main text,1,0,106,Fear,1.535
+main text,1,0,107,Fear,1.533
+main text,1,0,108,Fear,1.533
+main text,1,0,109,Fear,1.534
+main text,1,0,110,Fear,1.535
+main text,1,10,101,Fear,2.006
+main text,1,10,102,Fear,2.006
+main text,1,10,103,Fear,2.006
+main text,1,10,104,Fear,2.006
+main text,1,10,105,Fear,2.006
+main text,1,10,106,Fear,2.006
+main text,1,10,107,Fear,2.006
+main text,1,10,108,Fear,2.006
+main text,1,10,109,Fear,2.006
+main text,1,10,110,Fear,2.006
+main text,1,50,101,Fear,1.533
+main text,1,50,102,Fear,1.534
+main text,1,50,103,Fear,1.533
+main text,1,50,104,Fear,1.533
+main text,1,50,105,Fear,1.534
+main text,1,50,106,Fear,1.534
+main text,1,50,107,Fear,1.533
+main text,1,50,108,Fear,1.533
+main text,1,50,109,Fear,1.534
+main text,1,50,110,Fear,1.534
+main text,2,0,101,Fear,1.533
+main text,2,0,102,Fear,1.535
+main text,2,0,103,Fear,1.534
+main text,2,0,104,Fear,1.533
+main text,2,0,105,Fear,1.534
+main text,2,0,106,Fear,1.535
+main text,2,0,107,Fear,1.533
+main text,2,0,108,Fear,1.533
+main text,2,0,109,Fear,1.534
+main text,2,0,110,Fear,1.535
+main text,2,10,101,No-Fear,-2.723
+main text,2,10,102,No-Fear,-2.723
+main text,2,10,103,No-Fear,-2.723
+main text,2,10,104,No-Fear,-2.723
+main text,2,10,105,No-Fear,-2.723
+main text,2,10,106,No-Fear,-2.723
+main text,2,10,107,No-Fear,-2.723
+main text,2,10,108,No-Fear,-2.723
+main text,2,10,109,No-Fear,-2.723
+main text,2,10,110,No-Fear,-2.723
+main text,2,50,101,Fear,1.533
+main text,2,50,102,Fear,1.533
+main text,2,50,103,Fear,1.534
+main text,2,50,104,Fear,1.534
+main text,2,50,105,Fear,1.535
+main text,2,50,106,Fear,1.534
+main text,2,50,107,Fear,1.535
+main text,2,50,108,Fear,1.534
+main text,2,50,109,Fear,1.533
+main text,2,50,110,Fear,1.533
+main text,3,0,101,Fear,1.533
+main text,3,0,102,Fear,1.535
+main text,3,0,103,Fear,1.534
+main text,3,0,104,Fear,1.533
+main text,3,0,105,Fear,1.534
+main text,3,0,106,Fear,1.535
+main text,3,0,107,Fear,1.533
+main text,3,0,108,Fear,1.533
+main text,3,0,109,Fear,1.534
+main text,3,0,110,Fear,1.535
+main text,3,10,101,No-Fear,-2.727
+main text,3,10,102,No-Fear,-2.727
+main text,3,10,103,No-Fear,-2.727
+main text,3,10,104,No-Fear,-2.727
+main text,3,10,105,No-Fear,-2.728
+main text,3,10,106,No-Fear,-2.727
+main text,3,10,107,No-Fear,-2.727
+main text,3,10,108,No-Fear,-2.727
+main text,3,10,109,No-Fear,-2.727
+main text,3,10,110,No-Fear,-2.727
+main text,3,50,101,Fear,1.533
+main text,3,50,102,Fear,1.534
+main text,3,50,103,Fear,1.534
+main text,3,50,104,Fear,1.534
+main text,3,50,105,Fear,1.534
+main text,3,50,106,Fear,1.534
+main text,3,50,107,Fear,1.535
+main text,3,50,108,Fear,1.534
+main text,3,50,109,Fear,1.533
+main text,3,50,110,Fear,1.533
+reference,0,0,101,Fear,1.564
+reference,0,0,102,Fear,1.563
+reference,0,0,103,Fear,1.564
+reference,0,0,104,Fear,1.564
+reference,0,0,105,Fear,1.564
+reference,0,0,106,Fear,1.564
+reference,0,0,107,Fear,1.563
+reference,0,0,108,Fear,1.563
+reference,0,0,109,Fear,1.563
+reference,0,0,110,Fear,1.564
+reference,1,0,101,Fear,1.564
+reference,1,0,102,Fear,1.563
+reference,1,0,103,Fear,1.563
+reference,1,0,104,Fear,1.564
+reference,1,0,105,Fear,1.564
+reference,1,0,106,Fear,1.564
+reference,1,0,107,Fear,1.563
+reference,1,0,108,Fear,1.563
+reference,1,0,109,Fear,1.563
+reference,1,0,110,Fear,1.564
+reference,1,10,101,Fear,1.684
+reference,1,10,102,Fear,1.682
+reference,1,10,103,Fear,1.68
+reference,1,10,104,Fear,1.681
+reference,1,10,105,Fear,1.684
+reference,1,10,106,Fear,1.684
+reference,1,10,107,Fear,1.682
+reference,1,10,108,Fear,1.684
+reference,1,10,109,Fear,1.682
+reference,1,10,110,Fear,1.684
+reference,1,50,101,Fear,1.564
+reference,1,50,102,Fear,1.564
+reference,1,50,103,Fear,1.564
+reference,1,50,104,Fear,1.564
+reference,1,50,105,Fear,1.564
+reference,1,50,106,Fear,1.564
+reference,1,50,107,Fear,1.563
+reference,1,50,108,Fear,1.564
+reference,1,50,109,Fear,1.564
+reference,1,50,110,Fear,1.564
+reference,2,0,101,Fear,1.564
+reference,2,0,102,Fear,1.563
+reference,2,0,103,Fear,1.563
+reference,2,0,104,Fear,1.564
+reference,2,0,105,Fear,1.564
+reference,2,0,106,Fear,1.564
+reference,2,0,107,Fear,1.563
+reference,2,0,108,Fear,1.563
+reference,2,0,109,Fear,1.563
+reference,2,0,110,Fear,1.564
+reference,2,10,101,No-Fear,-0.961
+reference,2,10,102,No-Fear,-0.962
+reference,2,10,103,No-Fear,-0.961
+reference,2,10,104,No-Fear,-0.962
+reference,2,10,105,No-Fear,-0.962
+reference,2,10,106,No-Fear,-0.961
+reference,2,10,107,No-Fear,-0.962
+reference,2,10,108,No-Fear,-0.961
+reference,2,10,109,No-Fear,-0.962
+reference,2,10,110,No-Fear,-0.961
+reference,2,50,101,Fear,1.563
+reference,2,50,102,Fear,1.564
+reference,2,50,103,Fear,1.564
+reference,2,50,104,Fear,1.564
+reference,2,50,105,Fear,1.564
+reference,2,50,106,Fear,1.564
+reference,2,50,107,Fear,1.564
+reference,2,50,108,Fear,1.564
+reference,2,50,109,Fear,1.563
+reference,2,50,110,Fear,1.564
+reference,3,0,101,Fear,1.564
+reference,3,0,102,Fear,1.563
+reference,3,0,103,Fear,1.563
+reference,3,0,104,Fear,1.564
+reference,3,0,105,Fear,1.564
+reference,3,0,106,Fear,1.564
+reference,3,0,107,Fear,1.563
+reference,3,0,108,Fear,1.563
+reference,3,0,109,Fear,1.563
+reference,3,0,110,Fear,1.564
+reference,3,10,101,No-Fear,-0.972
+reference,3,10,102,No-Fear,-0.972
+reference,3,10,103,No-Fear,-0.971
+reference,3,10,104,No-Fear,-0.972
+reference,3,10,105,No-Fear,-0.972
+reference,3,10,106,No-Fear,-0.972
+reference,3,10,107,No-Fear,-0.972
+reference,3,10,108,No-Fear,-0.972
+reference,3,10,109,No-Fear,-0.972
+reference,3,10,110,No-Fear,-0.972
+reference,3,50,101,Fear,1.563
+reference,3,50,102,Fear,1.564
+reference,3,50,103,Fear,1.564
+reference,3,50,104,Fear,1.564
+reference,3,50,105,Fear,1.564
+reference,3,50,106,Fear,1.564
+reference,3,50,107,Fear,1.564
+reference,3,50,108,Fear,1.564
+reference,3,50,109,Fear,1.563
+reference,3,50,110,Fear,1.564

@@ -1,0 +1,15 @@
+name,expected,submitted rule,No-US needs a surprise
+Renewal,Fear,FFFFnn (20) / FFFnnn (10),FFFFnn (20) / FFFnnn (10)
+SR short,No-Fear,nnnnnn,nnnnnn
+SR long,Fear,FFFFFF,FFFFFF
+MS short,No-Fear,nFFnnn (22) / nFFFnn (8),nnnnnn
+MS long,Fear,FFFFnn (20) / FFFnnn (10),FFFFnn (20) / FFFnnn (10)
+ABA,Fear,FFFFnn (20) / FFFnnn (10),FFFFnn (20) / FFFnnn (10)
+ABB,No-Fear,nnnnnn,nnnnnn
+ABC,Fear,FFnnnn,FFnnnn
+AAB,Fear,FFnnnn (20) / FFFnnn (10),FFnnnn (20) / FFFnnn (10)
+AAA,No-Fear,nnnnnn,nnnnnn
+reinst_B5,Fear,FFFFFF (20) / FFFFFn (3) / FFFnnn (3) / Fnnnnn (3) / FFFFnn (1),FFFFFF (20) / FFFFFn (3) / FFFnnn (3) / Fnnnnn (3) / FFFFnn (1)
+reinst_A5,No-Fear,nnnnnn,nnnnnn
+reinst_A3,No-Fear,nnnnnn,nnnnnn
+reinst_ctrl,No-Fear,nnnnnn,nnnnnn

@@ -1,0 +1,12 @@
+,,vote lead,vote lead,fear,fear,input_difference,input_difference,six trials,six trials,runs with Fear,runs with Fear
+design,,ABC,AAB,ABC,AAB,ABC,AAB,ABC,AAB,ABC,AAB
+config,beta,,,,,,,,,,
+C equally close to A and B (reference),3.0,+0.0000 to +0.0000,+0.0000 to +0.0000,0.86,0.97,0.31,0.51,FFnnnn,FFFnnn,10 of 10,10 of 10
+C equally close to A and B (reference),6.0,+0.0000 to +0.0000,+0.0000 to +0.0000,1.00,1.05,0.63,0.72,FFnnnn,FFnnnn,10 of 10,10 of 10
+C equally close to A and B (reference),10.0,+0.0000 to +0.0000,+0.0000 to +0.0000,1.10,1.11,0.85,0.87,FFnnnn,FFnnnn,10 of 10,10 of 10
+C closer to A (5 of the 22),3.0,+0.0137 to +0.0137,+0.0000 to +0.0000,1.46,0.97,0.59,0.51,FFFFFn,FFFnnn,10 of 10,10 of 10
+C closer to A (5 of the 22),6.0,+0.0057 to +0.0057,+0.0000 to +0.0000,1.43,1.05,0.55,0.72,FFFFnn,FFnnnn,10 of 10,10 of 10
+C closer to A (5 of the 22),10.0,+0.0008 to +0.0008,+0.0000 to +0.0000,1.38,1.11,0.46,0.87,FFFFnn,FFnnnn,10 of 10,10 of 10
+C closer to B (15 of the 22),3.0,-0.0143 to -0.0143,+0.0000 to +0.0000,0.82,0.97,0.24,0.51,FFnnnn,FFFnnn,10 of 10,10 of 10
+C closer to B (15 of the 22),6.0,-0.0071 to -0.0071,+0.0000 to +0.0000,0.95,1.05,0.54,0.72,FFnnnn,FFnnnn,10 of 10,10 of 10
+C closer to B (15 of the 22),10.0,-0.0013 to -0.0013,+0.0000 to +0.0000,1.07,1.11,0.80,0.87,FFnnnn,FFnnnn,10 of 10,10 of 10

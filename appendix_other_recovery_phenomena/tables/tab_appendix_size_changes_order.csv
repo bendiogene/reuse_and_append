@@ -1,0 +1,61 @@
+change,beta,extinction_trials,"ABC minus AAB, Fear activity",ABA > ABC > AAB (runs),ABC > AAB (runs),AAB > ABC (runs),"Fear in AAB, ABC and ABA (runs)",No-Fear in AAA (runs)
+reference,2.5,50,-0.121 (-0.122 to -0.119),0 of 10,0 of 10,10 of 10,10 of 10,10 of 10
+reference,2.5,200,-0.045 (-0.045 to -0.044),0 of 10,0 of 10,10 of 10,10 of 10,10 of 10
+reference,2.5,400,-0.089,0 of 10,0 of 10,10 of 10,10 of 10,10 of 10
+reference,3.0,50,-0.109 (-0.110 to -0.107),0 of 10,0 of 10,10 of 10,10 of 10,10 of 10
+reference,3.0,200,-0.053 (-0.054 to -0.052),0 of 10,0 of 10,10 of 10,10 of 10,10 of 10
+reference,3.0,400,-0.071 (-0.071 to -0.070),0 of 10,0 of 10,10 of 10,10 of 10,10 of 10
+reference,4.0,50,-0.085 (-0.086 to -0.084),0 of 10,0 of 10,10 of 10,10 of 10,10 of 10
+reference,4.0,200,-0.057 (-0.058 to -0.057),0 of 10,0 of 10,10 of 10,10 of 10,10 of 10
+reference,4.0,400,-0.049 (-0.050 to -0.048),0 of 10,0 of 10,10 of 10,10 of 10,10 of 10
+reference,6.0,50,-0.046 (-0.047 to -0.046),0 of 10,0 of 10,10 of 10,10 of 10,10 of 10
+reference,6.0,200,-0.041,0 of 10,0 of 10,10 of 10,10 of 10,10 of 10
+reference,6.0,400,-0.032 (-0.032 to -0.031),0 of 10,0 of 10,10 of 10,10 of 10,10 of 10
+reference,10.0,50,-0.010,0 of 10,0 of 10,0 of 10,10 of 10,10 of 10
+reference,10.0,200,-0.010,0 of 10,0 of 10,0 of 10,10 of 10,10 of 10
+reference,10.0,400,-0.009 (-0.010 to -0.009),0 of 10,0 of 10,0 of 10,10 of 10,10 of 10
+4. outcome in the memory of the trial,2.5,50,+0.011 (+0.009 to +0.013),6 of 10,6 of 10,0 of 10,10 of 10,10 of 10
+4. outcome in the memory of the trial,2.5,200,+0.048 (+0.047 to +0.048),10 of 10,10 of 10,0 of 10,10 of 10,10 of 10
+4. outcome in the memory of the trial,2.5,400,+0.000,0 of 10,0 of 10,0 of 10,10 of 10,10 of 10
+4. outcome in the memory of the trial,3.0,50,+0.009 (+0.008 to +0.011),1 of 10,1 of 10,0 of 10,10 of 10,10 of 10
+4. outcome in the memory of the trial,3.0,200,+0.041 (+0.040 to +0.041),10 of 10,10 of 10,0 of 10,10 of 10,10 of 10
+4. outcome in the memory of the trial,3.0,400,+0.000,0 of 10,0 of 10,0 of 10,10 of 10,10 of 10
+4. outcome in the memory of the trial,4.0,50,+0.005 (+0.004 to +0.007),0 of 10,0 of 10,0 of 10,10 of 10,10 of 10
+4. outcome in the memory of the trial,4.0,200,+0.023 (+0.023 to +0.024),10 of 10,10 of 10,0 of 10,10 of 10,10 of 10
+4. outcome in the memory of the trial,4.0,400,+0.021 (+0.020 to +0.021),10 of 10,10 of 10,0 of 10,10 of 10,10 of 10
+4. outcome in the memory of the trial,6.0,50,+0.001 (+0.000 to +0.002),0 of 10,0 of 10,0 of 10,10 of 10,10 of 10
+4. outcome in the memory of the trial,6.0,200,+0.005 (+0.005 to +0.006),0 of 10,0 of 10,0 of 10,10 of 10,10 of 10
+4. outcome in the memory of the trial,6.0,400,+0.012 (+0.012 to +0.013),10 of 10,10 of 10,0 of 10,10 of 10,10 of 10
+4. outcome in the memory of the trial,10.0,50,+0.000,0 of 10,0 of 10,0 of 10,10 of 10,10 of 10
+4. outcome in the memory of the trial,10.0,200,+0.000,0 of 10,0 of 10,0 of 10,10 of 10,10 of 10
+4. outcome in the memory of the trial,10.0,400,+0.001 (+0.000 to +0.001),0 of 10,0 of 10,0 of 10,10 of 10,10 of 10
+5. link during trials,2.5,50,-0.114 (-0.115 to -0.112),0 of 10,0 of 10,10 of 10,10 of 10,10 of 10
+5. link during trials,2.5,200,-0.045 (-0.046 to -0.045),0 of 10,0 of 10,10 of 10,10 of 10,10 of 10
+5. link during trials,2.5,400,-0.078,0 of 10,0 of 10,10 of 10,10 of 10,10 of 10
+5. link during trials,3.0,50,-0.103 (-0.106 to -0.102),0 of 10,0 of 10,10 of 10,10 of 10,10 of 10
+5. link during trials,3.0,200,-0.053 (-0.054 to -0.053),0 of 10,0 of 10,10 of 10,10 of 10,10 of 10
+5. link during trials,3.0,400,-0.063,0 of 10,0 of 10,10 of 10,10 of 10,10 of 10
+5. link during trials,4.0,50,-0.083 (-0.085 to -0.083),0 of 10,0 of 10,10 of 10,10 of 10,10 of 10
+5. link during trials,4.0,200,-0.056 (-0.057 to -0.056),0 of 10,0 of 10,10 of 10,10 of 10,10 of 10
+5. link during trials,4.0,400,-0.046,0 of 10,0 of 10,10 of 10,10 of 10,10 of 10
+5. link during trials,6.0,50,-0.047 (-0.048 to -0.047),0 of 10,0 of 10,10 of 10,10 of 10,10 of 10
+5. link during trials,6.0,200,-0.042,0 of 10,0 of 10,10 of 10,10 of 10,10 of 10
+5. link during trials,6.0,400,-0.034,0 of 10,0 of 10,10 of 10,10 of 10,10 of 10
+5. link during trials,10.0,50,-0.011,0 of 10,0 of 10,10 of 10,10 of 10,10 of 10
+5. link during trials,10.0,200,-0.010,0 of 10,0 of 10,0 of 10,10 of 10,10 of 10
+5. link during trials,10.0,400,-0.010,0 of 10,0 of 10,0 of 10,10 of 10,10 of 10
+4 and 5 together,2.5,50,+0.033 (+0.031 to +0.036),10 of 10,10 of 10,0 of 10,10 of 10,10 of 10
+4 and 5 together,2.5,200,+0.059 (+0.058 to +0.059),10 of 10,10 of 10,0 of 10,10 of 10,10 of 10
+4 and 5 together,2.5,400,+0.020,10 of 10,10 of 10,0 of 10,10 of 10,10 of 10
+4 and 5 together,3.0,50,+0.028 (+0.026 to +0.030),10 of 10,10 of 10,0 of 10,10 of 10,10 of 10
+4 and 5 together,3.0,200,+0.052,10 of 10,10 of 10,0 of 10,10 of 10,10 of 10
+4 and 5 together,3.0,400,+0.017,10 of 10,10 of 10,0 of 10,10 of 10,10 of 10
+4 and 5 together,4.0,50,+0.018 (+0.017 to +0.020),10 of 10,10 of 10,0 of 10,10 of 10,10 of 10
+4 and 5 together,4.0,200,+0.035 (+0.034 to +0.036),10 of 10,10 of 10,0 of 10,10 of 10,10 of 10
+4 and 5 together,4.0,400,+0.033,10 of 10,10 of 10,0 of 10,10 of 10,10 of 10
+4 and 5 together,6.0,50,+0.006 (+0.005 to +0.007),0 of 10,0 of 10,0 of 10,10 of 10,10 of 10
+4 and 5 together,6.0,200,+0.010 (+0.010 to +0.011),1 of 10,1 of 10,0 of 10,10 of 10,10 of 10
+4 and 5 together,6.0,400,+0.017,10 of 10,10 of 10,0 of 10,10 of 10,10 of 10
+4 and 5 together,10.0,50,+0.000,0 of 10,0 of 10,0 of 10,10 of 10,10 of 10
+4 and 5 together,10.0,200,+0.001,0 of 10,0 of 10,0 of 10,10 of 10,10 of 10
+4 and 5 together,10.0,400,+0.001,0 of 10,0 of 10,0 of 10,10 of 10,10 of 10

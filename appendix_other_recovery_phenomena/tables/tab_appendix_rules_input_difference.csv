@@ -1,0 +1,17 @@
+name,fixed bump (main text),"proportional bump, main-text links","graded inhibition, no links","graded inhibition, links after fear (reference)"
+Acq,4.45,4.45,4.45,4.45
+Ext,-1.54,-3.2,-0.84,-0.84
+Renewal,0.78,0.88,0.77,0.77
+SR short,-1.24,-1.19,-0.74,-0.74
+SR long,1.21,1.22,0.32,0.32
+MS short,-1.07,-1.03,0.93,-0.5
+MS long,0.77,0.88,0.77,0.77
+ABA,0.78,0.88,0.77,0.77
+ABB,-1.25,-1.2,-0.74,-0.74
+ABC,-1.24,0.38,0.31,0.31
+AAB,1.0,0.63,0.51,0.51
+AAA,1.0,-1.96,-0.43,-0.43
+reinst_B5,-1.1,1.05,0.57,0.88
+reinst_A5,0.91,-1.16,-0.65,-0.72
+reinst_A3,0.91,-1.16,-0.65,-0.73
+reinst_ctrl,-1.13,-1.09,-0.64,-0.64

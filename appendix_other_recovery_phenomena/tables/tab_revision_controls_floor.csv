@@ -1,0 +1,5 @@
+config,phi_min,"main-text tests passed (of 7), min","tests passed (of 16), min","tests passed (of 16), max"
+main text,0.0,7,11,11
+main text,0.05,7,11,11
+reference,0.0,6,15,15
+reference,0.05,7,16,16

@@ -1,0 +1,691 @@
+change,retrieval_presentations,delay,extinction_trials,beta,seed,outcome,test_trials,fear_trials_in_extinction,retrieval_event_at_extinction,link_from_acquisition_event
+4 and 5 together,1,0,50,3.0,101,Fear,FFFFnn,2,True,0.0
+4 and 5 together,1,0,50,3.0,102,Fear,FFFFnn,2,True,0.0
+4 and 5 together,1,0,50,3.0,103,Fear,FFFFnn,2,True,0.0
+4 and 5 together,1,0,50,3.0,104,Fear,FFFFnn,2,True,0.0
+4 and 5 together,1,0,50,3.0,105,Fear,FFFFnn,2,True,0.0
+4 and 5 together,1,0,50,3.0,106,Fear,FFFFnn,2,True,0.0
+4 and 5 together,1,0,50,3.0,107,Fear,FFFFnn,2,True,0.0
+4 and 5 together,1,0,50,3.0,108,Fear,FFFFnn,2,True,0.0
+4 and 5 together,1,0,50,3.0,109,Fear,FFFFnn,2,True,0.0
+4 and 5 together,1,0,50,3.0,110,Fear,FFFFnn,2,True,0.0
+4 and 5 together,1,0,50,6.0,101,Fear,FFFFnn,1,True,0.0
+4 and 5 together,1,0,50,6.0,102,Fear,FFFFnn,1,True,0.0
+4 and 5 together,1,0,50,6.0,103,Fear,FFFFnn,1,True,0.0
+4 and 5 together,1,0,50,6.0,104,Fear,FFFFnn,1,True,0.0
+4 and 5 together,1,0,50,6.0,105,Fear,FFFFnn,1,True,0.0
+4 and 5 together,1,0,50,6.0,106,Fear,FFFFnn,1,True,0.0
+4 and 5 together,1,0,50,6.0,107,Fear,FFFFnn,1,True,0.0
+4 and 5 together,1,0,50,6.0,108,Fear,FFFFnn,1,True,0.0
+4 and 5 together,1,0,50,6.0,109,Fear,FFFFnn,1,True,0.0
+4 and 5 together,1,0,50,6.0,110,Fear,FFFFnn,1,True,0.0
+4 and 5 together,1,0,50,10.0,101,Fear,FFFnnn,1,True,0.0
+4 and 5 together,1,0,50,10.0,102,Fear,FFFnnn,1,True,0.0
+4 and 5 together,1,0,50,10.0,103,Fear,FFFnnn,1,True,0.0
+4 and 5 together,1,0,50,10.0,104,Fear,FFFnnn,1,True,0.0
+4 and 5 together,1,0,50,10.0,105,Fear,FFFnnn,1,True,0.0
+4 and 5 together,1,0,50,10.0,106,Fear,FFFnnn,1,True,0.0
+4 and 5 together,1,0,50,10.0,107,Fear,FFFnnn,1,True,0.0
+4 and 5 together,1,0,50,10.0,108,Fear,FFFnnn,1,True,0.0
+4 and 5 together,1,0,50,10.0,109,Fear,FFFnnn,1,True,0.0
+4 and 5 together,1,0,50,10.0,110,Fear,FFFnnn,1,True,0.0
+4 and 5 together,1,2,50,3.0,101,Fear,FFFFnn,2,True,0.34581501903799505
+4 and 5 together,1,2,50,3.0,102,Fear,FFFFnn,2,True,0.3477906350223904
+4 and 5 together,1,2,50,3.0,103,Fear,FFFFnn,2,True,0.34374417074110003
+4 and 5 together,1,2,50,3.0,104,Fear,FFFFnn,2,True,0.34087134389527457
+4 and 5 together,1,2,50,3.0,105,Fear,FFFFnn,2,True,0.3414221917607119
+4 and 5 together,1,2,50,3.0,106,Fear,FFFFnn,2,True,0.3469301562413096
+4 and 5 together,1,2,50,3.0,107,Fear,FFFFnn,2,True,0.3437806130211817
+4 and 5 together,1,2,50,3.0,108,Fear,FFFFnn,2,True,0.3434141485124075
+4 and 5 together,1,2,50,3.0,109,Fear,FFFFnn,2,True,0.34866303956639844
+4 and 5 together,1,2,50,3.0,110,Fear,FFFFnn,2,True,0.34107200224061485
+4 and 5 together,1,2,50,6.0,101,Fear,FFFFnn,1,True,0.36395722057839824
+4 and 5 together,1,2,50,6.0,102,Fear,FFFFnn,1,True,0.36607323231578237
+4 and 5 together,1,2,50,6.0,103,Fear,FFFFnn,1,True,0.3636514812242335
+4 and 5 together,1,2,50,6.0,104,Fear,FFFFnn,1,True,0.3594081765328391
+4 and 5 together,1,2,50,6.0,105,Fear,FFFFnn,1,True,0.3615408249313006
+4 and 5 together,1,2,50,6.0,106,Fear,FFFFnn,1,True,0.36500118539237014
+4 and 5 together,1,2,50,6.0,107,Fear,FFFFnn,1,True,0.36379484424150077
+4 and 5 together,1,2,50,6.0,108,Fear,FFFFnn,1,True,0.3623655351561993
+4 and 5 together,1,2,50,6.0,109,Fear,FFFFnn,1,True,0.3662682377894755
+4 and 5 together,1,2,50,6.0,110,Fear,FFFFnn,1,True,0.36017796827566984
+4 and 5 together,1,2,50,10.0,101,Fear,FFFnnn,1,True,0.34851718468616977
+4 and 5 together,1,2,50,10.0,102,Fear,FFFnnn,1,True,0.3535513161021257
+4 and 5 together,1,2,50,10.0,103,Fear,FFFnnn,1,True,0.34868233712067925
+4 and 5 together,1,2,50,10.0,104,Fear,FFFnnn,1,True,0.33834676031585165
+4 and 5 together,1,2,50,10.0,105,Fear,FFFnnn,1,True,0.3440390212228066
+4 and 5 together,1,2,50,10.0,106,Fear,FFFnnn,1,True,0.3509313532307814
+4 and 5 together,1,2,50,10.0,107,Fear,FFFnnn,1,True,0.34907877831685075
+4 and 5 together,1,2,50,10.0,108,Fear,FFFnnn,1,True,0.34520513866663144
+4 and 5 together,1,2,50,10.0,109,Fear,FFFnnn,1,True,0.3537685665205121
+4 and 5 together,1,2,50,10.0,110,Fear,FFFnnn,1,True,0.34035758197686805
+4 and 5 together,1,5,50,3.0,101,No-Fear,nnnnnn,2,True,1.0136839334833478
+4 and 5 together,1,5,50,3.0,102,No-Fear,nnnnnn,2,True,1.0166755854551983
+4 and 5 together,1,5,50,3.0,103,No-Fear,nnnnnn,2,True,1.0097500110168607
+4 and 5 together,1,5,50,3.0,104,No-Fear,nnnnnn,2,True,1.0119174983490988
+4 and 5 together,1,5,50,3.0,105,No-Fear,nnnnnn,2,True,1.007927617808496
+4 and 5 together,1,5,50,3.0,106,No-Fear,nnnnnn,2,True,1.0214391394710507
+4 and 5 together,1,5,50,3.0,107,No-Fear,nnnnnn,2,True,1.0082665603622112
+4 and 5 together,1,5,50,3.0,108,No-Fear,nnnnnn,2,True,1.016428084190878
+4 and 5 together,1,5,50,3.0,109,No-Fear,nnnnnn,2,True,1.0156996392219186
+4 and 5 together,1,5,50,3.0,110,No-Fear,nnnnnn,2,True,1.0145303077346157
+4 and 5 together,1,5,50,6.0,101,No-Fear,nnnnnn,2,True,1.0559692535243144
+4 and 5 together,1,5,50,6.0,102,No-Fear,nnnnnn,2,True,1.060638773591195
+4 and 5 together,1,5,50,6.0,103,No-Fear,nnnnnn,2,True,1.054372680176606
+4 and 5 together,1,5,50,6.0,104,No-Fear,nnnnnn,2,True,1.0550278949561498
+4 and 5 together,1,5,50,6.0,105,No-Fear,nnnnnn,2,True,1.052157351201117
+4 and 5 together,1,5,50,6.0,106,No-Fear,nnnnnn,2,True,1.0701347095646376
+4 and 5 together,1,5,50,6.0,107,No-Fear,nnnnnn,2,True,1.0510952999722343
+4 and 5 together,1,5,50,6.0,108,No-Fear,nnnnnn,2,True,1.0636325784830525
+4 and 5 together,1,5,50,6.0,109,No-Fear,nnnnnn,2,True,1.0584900720870014
+4 and 5 together,1,5,50,6.0,110,No-Fear,nnnnnn,2,True,1.0631770319932314
+4 and 5 together,1,5,50,10.0,101,No-Fear,nnnnnn,2,True,1.0448102144889213
+4 and 5 together,1,5,50,10.0,102,No-Fear,nnnnnn,1,True,1.0526355903733449
+4 and 5 together,1,5,50,10.0,103,No-Fear,nnnnnn,2,True,1.0384468250628103
+4 and 5 together,1,5,50,10.0,104,No-Fear,nnnnnn,2,True,1.0426580556074423
+4 and 5 together,1,5,50,10.0,105,No-Fear,nnnnnn,2,True,1.0363223775701838
+4 and 5 together,1,5,50,10.0,106,No-Fear,nnnnnn,1,True,1.063940089135719
+4 and 5 together,1,5,50,10.0,107,No-Fear,nnnnnn,2,True,1.0359198103272504
+4 and 5 together,1,5,50,10.0,108,No-Fear,nnnnnn,2,True,1.0539359639138692
+4 and 5 together,1,5,50,10.0,109,No-Fear,nnnnnn,2,True,1.0483205939831557
+4 and 5 together,1,5,50,10.0,110,No-Fear,nnnnnn,1,True,1.0507814663627164
+4 and 5 together,1,10,8,3.0,101,Fear,FFFFFF,4,True,2.166670946177318
+4 and 5 together,1,10,8,3.0,102,Fear,FFFFFF,4,True,2.1799776370689528
+4 and 5 together,1,10,8,3.0,103,Fear,FFFFFF,4,True,2.1751012126675366
+4 and 5 together,1,10,8,3.0,104,Fear,FFFFFF,4,True,2.166579552825644
+4 and 5 together,1,10,8,3.0,105,Fear,FFFFFF,4,True,2.1667013858780892
+4 and 5 together,1,10,8,3.0,106,Fear,FFFFFF,4,True,2.179360213029665
+4 and 5 together,1,10,8,3.0,107,Fear,FFFFFF,4,True,2.167989793740631
+4 and 5 together,1,10,8,3.0,108,Fear,FFFFFF,4,True,2.175069754533019
+4 and 5 together,1,10,8,3.0,109,Fear,FFFFFF,4,True,2.1773506726609666
+4 and 5 together,1,10,8,3.0,110,Fear,FFFFFF,4,True,2.1718625386832553
+4 and 5 together,1,10,8,6.0,101,Fear,FFFFFF,8,True,4.035849738747761
+4 and 5 together,1,10,8,6.0,102,Fear,FFFFFF,8,True,4.055966512214176
+4 and 5 together,1,10,8,6.0,103,Fear,FFFFFF,8,True,4.047841238174643
+4 and 5 together,1,10,8,6.0,104,Fear,FFFFFF,8,True,4.0359509975864984
+4 and 5 together,1,10,8,6.0,105,Fear,FFFFFF,8,True,4.042190357144717
+4 and 5 together,1,10,8,6.0,106,Fear,FFFFFF,8,True,4.053108661247194
+4 and 5 together,1,10,8,6.0,107,Fear,FFFFFF,8,True,4.036223731337479
+4 and 5 together,1,10,8,6.0,108,Fear,FFFFFF,8,True,4.049452170305919
+4 and 5 together,1,10,8,6.0,109,Fear,FFFFFF,8,True,4.048438908901824
+4 and 5 together,1,10,8,6.0,110,Fear,FFFFFF,8,True,4.046442865606
+4 and 5 together,1,10,8,10.0,101,Fear,FFFFFF,7,True,2.1774183282398702
+4 and 5 together,1,10,8,10.0,102,No-Fear,nnnnnn,1,True,2.2149186873706994
+4 and 5 together,1,10,8,10.0,103,Fear,FFFFFF,7,True,2.2098234523008573
+4 and 5 together,1,10,8,10.0,104,Fear,FFFFFF,7,True,2.1753774723069688
+4 and 5 together,1,10,8,10.0,105,Fear,FFFFFF,7,True,2.185013878343745
+4 and 5 together,1,10,8,10.0,106,Fear,FFFFFF,7,True,2.2124579917097207
+4 and 5 together,1,10,8,10.0,107,Fear,FFFFFF,7,True,2.190706114168918
+4 and 5 together,1,10,8,10.0,108,Fear,FFFFFF,7,True,2.2028159593515877
+4 and 5 together,1,10,8,10.0,109,Fear,FFFFFF,7,True,2.2048590274068913
+4 and 5 together,1,10,8,10.0,110,Fear,FFFFFF,7,True,2.1944883622635887
+4 and 5 together,1,10,12,3.0,101,Fear,FFFnnn,4,True,2.166670946177318
+4 and 5 together,1,10,12,3.0,102,Fear,FFFnnn,4,True,2.1799776370689528
+4 and 5 together,1,10,12,3.0,103,Fear,FFFnnn,4,True,2.1751012126675366
+4 and 5 together,1,10,12,3.0,104,Fear,FFFnnn,4,True,2.166579552825644
+4 and 5 together,1,10,12,3.0,105,Fear,FFFnnn,4,True,2.1667013858780892
+4 and 5 together,1,10,12,3.0,106,Fear,FFFnnn,4,True,2.179360213029665
+4 and 5 together,1,10,12,3.0,107,Fear,FFFnnn,4,True,2.167989793740631
+4 and 5 together,1,10,12,3.0,108,Fear,FFFnnn,4,True,2.175069754533019
+4 and 5 together,1,10,12,3.0,109,Fear,FFFnnn,4,True,2.1773506726609666
+4 and 5 together,1,10,12,3.0,110,Fear,FFFnnn,4,True,2.1718625386832553
+4 and 5 together,1,10,12,6.0,101,Fear,FFFFFF,9,True,2.235555514674292
+4 and 5 together,1,10,12,6.0,102,Fear,FFFFFF,9,True,2.256929406406959
+4 and 5 together,1,10,12,6.0,103,Fear,FFFFFF,9,True,2.2532488035187814
+4 and 5 together,1,10,12,6.0,104,Fear,FFFFFF,9,True,2.2386181451589864
+4 and 5 together,1,10,12,6.0,105,Fear,FFFFFF,9,True,2.241915652352091
+4 and 5 together,1,10,12,6.0,106,Fear,FFFFFF,9,True,2.2584906528080593
+4 and 5 together,1,10,12,6.0,107,Fear,FFFFFF,9,True,2.241230984533084
+4 and 5 together,1,10,12,6.0,108,Fear,FFFFFF,9,True,2.2529571264925723
+4 and 5 together,1,10,12,6.0,109,Fear,FFFFFF,9,True,2.253695163422871
+4 and 5 together,1,10,12,6.0,110,Fear,FFFFFF,9,True,2.2503075158575374
+4 and 5 together,1,10,12,10.0,101,Fear,FFFFFF,7,True,2.1774183282398702
+4 and 5 together,1,10,12,10.0,102,No-Fear,nnnnnn,1,True,2.2149186873706994
+4 and 5 together,1,10,12,10.0,103,Fear,FFFFFF,7,True,2.2098234523008573
+4 and 5 together,1,10,12,10.0,104,Fear,FFFFFF,7,True,2.1753774723069688
+4 and 5 together,1,10,12,10.0,105,Fear,FFFFFF,7,True,2.185013878343745
+4 and 5 together,1,10,12,10.0,106,Fear,FFFFFF,7,True,2.2124579917097207
+4 and 5 together,1,10,12,10.0,107,Fear,FFFFFF,7,True,2.190706114168918
+4 and 5 together,1,10,12,10.0,108,Fear,FFFFFF,7,True,2.2028159593515877
+4 and 5 together,1,10,12,10.0,109,Fear,FFFFFF,7,True,2.2048590274068913
+4 and 5 together,1,10,12,10.0,110,Fear,FFFFFF,7,True,2.1944883622635887
+4 and 5 together,1,10,20,3.0,101,No-Fear,nnnnnn,4,True,2.166670946177318
+4 and 5 together,1,10,20,3.0,102,No-Fear,nnnnnn,4,True,2.1799776370689528
+4 and 5 together,1,10,20,3.0,103,No-Fear,nnnnnn,4,True,2.1751012126675366
+4 and 5 together,1,10,20,3.0,104,No-Fear,nnnnnn,4,True,2.166579552825644
+4 and 5 together,1,10,20,3.0,105,No-Fear,nnnnnn,4,True,2.1667013858780892
+4 and 5 together,1,10,20,3.0,106,No-Fear,nnnnnn,4,True,2.179360213029665
+4 and 5 together,1,10,20,3.0,107,No-Fear,nnnnnn,4,True,2.167989793740631
+4 and 5 together,1,10,20,3.0,108,No-Fear,nnnnnn,4,True,2.175069754533019
+4 and 5 together,1,10,20,3.0,109,No-Fear,nnnnnn,4,True,2.1773506726609666
+4 and 5 together,1,10,20,3.0,110,No-Fear,nnnnnn,4,True,2.1718625386832553
+4 and 5 together,1,10,20,6.0,101,Fear,FFFnnn,9,True,2.235555514674292
+4 and 5 together,1,10,20,6.0,102,Fear,FFFnnn,9,True,2.256929406406959
+4 and 5 together,1,10,20,6.0,103,Fear,FFFnnn,9,True,2.2532488035187814
+4 and 5 together,1,10,20,6.0,104,Fear,FFFnnn,9,True,2.2386181451589864
+4 and 5 together,1,10,20,6.0,105,Fear,FFFnnn,9,True,2.241915652352091
+4 and 5 together,1,10,20,6.0,106,Fear,FFFnnn,9,True,2.2584906528080593
+4 and 5 together,1,10,20,6.0,107,Fear,FFFnnn,9,True,2.241230984533084
+4 and 5 together,1,10,20,6.0,108,Fear,FFFnnn,9,True,2.2529571264925723
+4 and 5 together,1,10,20,6.0,109,Fear,FFFnnn,9,True,2.253695163422871
+4 and 5 together,1,10,20,6.0,110,Fear,FFnnnn,9,True,2.2503075158575374
+4 and 5 together,1,10,20,10.0,101,No-Fear,nnnnnn,7,True,2.1774183282398702
+4 and 5 together,1,10,20,10.0,102,No-Fear,nnnnnn,1,True,2.2149186873706994
+4 and 5 together,1,10,20,10.0,103,No-Fear,nnnnnn,7,True,2.2098234523008573
+4 and 5 together,1,10,20,10.0,104,No-Fear,nnnnnn,7,True,2.1753774723069688
+4 and 5 together,1,10,20,10.0,105,No-Fear,nnnnnn,7,True,2.185013878343745
+4 and 5 together,1,10,20,10.0,106,No-Fear,nnnnnn,7,True,2.2124579917097207
+4 and 5 together,1,10,20,10.0,107,No-Fear,nnnnnn,7,True,2.190706114168918
+4 and 5 together,1,10,20,10.0,108,No-Fear,nnnnnn,7,True,2.2028159593515877
+4 and 5 together,1,10,20,10.0,109,No-Fear,nnnnnn,7,True,2.2048590274068913
+4 and 5 together,1,10,20,10.0,110,No-Fear,nnnnnn,7,True,2.1944883622635887
+4 and 5 together,1,10,30,3.0,101,No-Fear,nnnnnn,4,True,2.166670946177318
+4 and 5 together,1,10,30,3.0,102,No-Fear,nnnnnn,4,True,2.1799776370689528
+4 and 5 together,1,10,30,3.0,103,No-Fear,nnnnnn,4,True,2.1751012126675366
+4 and 5 together,1,10,30,3.0,104,No-Fear,nnnnnn,4,True,2.166579552825644
+4 and 5 together,1,10,30,3.0,105,No-Fear,nnnnnn,4,True,2.1667013858780892
+4 and 5 together,1,10,30,3.0,106,No-Fear,nnnnnn,4,True,2.179360213029665
+4 and 5 together,1,10,30,3.0,107,No-Fear,nnnnnn,4,True,2.167989793740631
+4 and 5 together,1,10,30,3.0,108,No-Fear,nnnnnn,4,True,2.175069754533019
+4 and 5 together,1,10,30,3.0,109,No-Fear,nnnnnn,4,True,2.1773506726609666
+4 and 5 together,1,10,30,3.0,110,No-Fear,nnnnnn,4,True,2.1718625386832553
+4 and 5 together,1,10,30,6.0,101,No-Fear,nnnnnn,9,True,2.235555514674292
+4 and 5 together,1,10,30,6.0,102,No-Fear,nnnnnn,9,True,2.256929406406959
+4 and 5 together,1,10,30,6.0,103,No-Fear,nnnnnn,9,True,2.2532488035187814
+4 and 5 together,1,10,30,6.0,104,No-Fear,nnnnnn,9,True,2.2386181451589864
+4 and 5 together,1,10,30,6.0,105,No-Fear,nnnnnn,9,True,2.241915652352091
+4 and 5 together,1,10,30,6.0,106,No-Fear,nnnnnn,9,True,2.2584906528080593
+4 and 5 together,1,10,30,6.0,107,No-Fear,nnnnnn,9,True,2.241230984533084
+4 and 5 together,1,10,30,6.0,108,No-Fear,nnnnnn,9,True,2.2529571264925723
+4 and 5 together,1,10,30,6.0,109,No-Fear,nnnnnn,9,True,2.253695163422871
+4 and 5 together,1,10,30,6.0,110,No-Fear,nnnnnn,9,True,2.2503075158575374
+4 and 5 together,1,10,30,10.0,101,No-Fear,nnnnnn,7,True,2.1774183282398702
+4 and 5 together,1,10,30,10.0,102,No-Fear,nnnnnn,1,True,2.2149186873706994
+4 and 5 together,1,10,30,10.0,103,No-Fear,nnnnnn,7,True,2.2098234523008573
+4 and 5 together,1,10,30,10.0,104,No-Fear,nnnnnn,7,True,2.1753774723069688
+4 and 5 together,1,10,30,10.0,105,No-Fear,nnnnnn,7,True,2.185013878343745
+4 and 5 together,1,10,30,10.0,106,No-Fear,nnnnnn,7,True,2.2124579917097207
+4 and 5 together,1,10,30,10.0,107,No-Fear,nnnnnn,7,True,2.190706114168918
+4 and 5 together,1,10,30,10.0,108,No-Fear,nnnnnn,7,True,2.2028159593515877
+4 and 5 together,1,10,30,10.0,109,No-Fear,nnnnnn,7,True,2.2048590274068913
+4 and 5 together,1,10,30,10.0,110,No-Fear,nnnnnn,7,True,2.1944883622635887
+4 and 5 together,1,10,50,3.0,101,No-Fear,nnnnnn,4,True,2.166670946177318
+4 and 5 together,1,10,50,3.0,102,No-Fear,nnnnnn,4,True,2.1799776370689528
+4 and 5 together,1,10,50,3.0,103,No-Fear,nnnnnn,4,True,2.1751012126675366
+4 and 5 together,1,10,50,3.0,104,No-Fear,nnnnnn,4,True,2.166579552825644
+4 and 5 together,1,10,50,3.0,105,No-Fear,nnnnnn,4,True,2.1667013858780892
+4 and 5 together,1,10,50,3.0,106,No-Fear,nnnnnn,4,True,2.179360213029665
+4 and 5 together,1,10,50,3.0,107,No-Fear,nnnnnn,4,True,2.167989793740631
+4 and 5 together,1,10,50,3.0,108,No-Fear,nnnnnn,4,True,2.175069754533019
+4 and 5 together,1,10,50,3.0,109,No-Fear,nnnnnn,4,True,2.1773506726609666
+4 and 5 together,1,10,50,3.0,110,No-Fear,nnnnnn,4,True,2.1718625386832553
+4 and 5 together,1,10,50,6.0,101,No-Fear,nnnnnn,9,True,2.235555514674292
+4 and 5 together,1,10,50,6.0,102,No-Fear,nnnnnn,9,True,2.256929406406959
+4 and 5 together,1,10,50,6.0,103,No-Fear,nnnnnn,9,True,2.2532488035187814
+4 and 5 together,1,10,50,6.0,104,No-Fear,nnnnnn,9,True,2.2386181451589864
+4 and 5 together,1,10,50,6.0,105,No-Fear,nnnnnn,9,True,2.241915652352091
+4 and 5 together,1,10,50,6.0,106,No-Fear,nnnnnn,9,True,2.2584906528080593
+4 and 5 together,1,10,50,6.0,107,No-Fear,nnnnnn,9,True,2.241230984533084
+4 and 5 together,1,10,50,6.0,108,No-Fear,nnnnnn,9,True,2.2529571264925723
+4 and 5 together,1,10,50,6.0,109,No-Fear,nnnnnn,9,True,2.253695163422871
+4 and 5 together,1,10,50,6.0,110,No-Fear,nnnnnn,9,True,2.2503075158575374
+4 and 5 together,1,10,50,10.0,101,No-Fear,nnnnnn,7,True,2.1774183282398702
+4 and 5 together,1,10,50,10.0,102,No-Fear,nnnnnn,1,True,2.2149186873706994
+4 and 5 together,1,10,50,10.0,103,No-Fear,nnnnnn,7,True,2.2098234523008573
+4 and 5 together,1,10,50,10.0,104,No-Fear,nnnnnn,7,True,2.1753774723069688
+4 and 5 together,1,10,50,10.0,105,No-Fear,nnnnnn,7,True,2.185013878343745
+4 and 5 together,1,10,50,10.0,106,No-Fear,nnnnnn,7,True,2.2124579917097207
+4 and 5 together,1,10,50,10.0,107,No-Fear,nnnnnn,7,True,2.190706114168918
+4 and 5 together,1,10,50,10.0,108,No-Fear,nnnnnn,7,True,2.2028159593515877
+4 and 5 together,1,10,50,10.0,109,No-Fear,nnnnnn,7,True,2.2048590274068913
+4 and 5 together,1,10,50,10.0,110,No-Fear,nnnnnn,7,True,2.1944883622635887
+4 and 5 together,1,15,50,3.0,101,No-Fear,nnnnnn,8,True,2.166670946177318
+4 and 5 together,1,15,50,3.0,102,No-Fear,nnnnnn,8,True,2.1799776370689528
+4 and 5 together,1,15,50,3.0,103,No-Fear,nnnnnn,8,True,2.1751012126675366
+4 and 5 together,1,15,50,3.0,104,No-Fear,nnnnnn,8,True,2.166579552825644
+4 and 5 together,1,15,50,3.0,105,No-Fear,nnnnnn,8,True,2.1667013858780892
+4 and 5 together,1,15,50,3.0,106,No-Fear,nnnnnn,8,True,2.179360213029665
+4 and 5 together,1,15,50,3.0,107,No-Fear,nnnnnn,8,True,2.167989793740631
+4 and 5 together,1,15,50,3.0,108,No-Fear,nnnnnn,8,True,2.175069754533019
+4 and 5 together,1,15,50,3.0,109,No-Fear,nnnnnn,8,True,2.1773506726609666
+4 and 5 together,1,15,50,3.0,110,No-Fear,nnnnnn,8,True,2.1718625386832553
+4 and 5 together,1,15,50,6.0,101,No-Fear,nnnnnn,2,True,2.235555514674292
+4 and 5 together,1,15,50,6.0,102,No-Fear,nnnnnn,2,True,2.256929406406959
+4 and 5 together,1,15,50,6.0,103,No-Fear,nnnnnn,2,True,2.2532488035187814
+4 and 5 together,1,15,50,6.0,104,No-Fear,nnnnnn,2,True,2.2386181451589864
+4 and 5 together,1,15,50,6.0,105,No-Fear,nnnnnn,2,True,2.241915652352091
+4 and 5 together,1,15,50,6.0,106,No-Fear,nnnnnn,2,True,2.2584906528080593
+4 and 5 together,1,15,50,6.0,107,No-Fear,nnnnnn,11,True,2.241230984533084
+4 and 5 together,1,15,50,6.0,108,No-Fear,nnnnnn,2,True,2.2529571264925723
+4 and 5 together,1,15,50,6.0,109,No-Fear,nnnnnn,2,True,2.253695163422871
+4 and 5 together,1,15,50,6.0,110,No-Fear,nnnnnn,2,True,2.2503075158575374
+4 and 5 together,1,15,50,10.0,101,No-Fear,nnnnnn,9,True,2.1774183282398702
+4 and 5 together,1,15,50,10.0,102,No-Fear,nnnnnn,1,True,2.2149186873706994
+4 and 5 together,1,15,50,10.0,103,No-Fear,nnnnnn,9,True,2.2098234523008573
+4 and 5 together,1,15,50,10.0,104,No-Fear,nnnnnn,9,True,2.1753774723069688
+4 and 5 together,1,15,50,10.0,105,No-Fear,nnnnnn,9,True,2.185013878343745
+4 and 5 together,1,15,50,10.0,106,No-Fear,nnnnnn,9,True,2.2124579917097207
+4 and 5 together,1,15,50,10.0,107,No-Fear,nnnnnn,9,True,2.190706114168918
+4 and 5 together,1,15,50,10.0,108,No-Fear,nnnnnn,9,True,2.2028159593515877
+4 and 5 together,1,15,50,10.0,109,No-Fear,nnnnnn,9,True,2.2048590274068913
+4 and 5 together,1,15,50,10.0,110,No-Fear,nnnnnn,9,True,2.1944883622635887
+4 and 5 together,1,18,50,3.0,101,No-Fear,nnnnnn,10,True,2.166670946177318
+4 and 5 together,1,18,50,3.0,102,No-Fear,nnnnnn,10,True,2.1799776370689528
+4 and 5 together,1,18,50,3.0,103,No-Fear,nnnnnn,10,True,2.1751012126675366
+4 and 5 together,1,18,50,3.0,104,No-Fear,nnnnnn,10,True,2.166579552825644
+4 and 5 together,1,18,50,3.0,105,No-Fear,nnnnnn,10,True,2.1667013858780892
+4 and 5 together,1,18,50,3.0,106,No-Fear,nnnnnn,10,True,2.179360213029665
+4 and 5 together,1,18,50,3.0,107,No-Fear,nnnnnn,10,True,2.167989793740631
+4 and 5 together,1,18,50,3.0,108,No-Fear,nnnnnn,10,True,2.175069754533019
+4 and 5 together,1,18,50,3.0,109,No-Fear,nnnnnn,10,True,2.1773506726609666
+4 and 5 together,1,18,50,3.0,110,No-Fear,nnnnnn,10,True,2.1718625386832553
+4 and 5 together,1,18,50,6.0,101,No-Fear,nnnnnn,2,True,2.235555514674292
+4 and 5 together,1,18,50,6.0,102,No-Fear,nnnnnn,2,True,2.256929406406959
+4 and 5 together,1,18,50,6.0,103,No-Fear,nnnnnn,2,True,2.2532488035187814
+4 and 5 together,1,18,50,6.0,104,No-Fear,nnnnnn,2,True,2.2386181451589864
+4 and 5 together,1,18,50,6.0,105,No-Fear,nnnnnn,2,True,2.241915652352091
+4 and 5 together,1,18,50,6.0,106,No-Fear,nnnnnn,2,True,2.2584906528080593
+4 and 5 together,1,18,50,6.0,107,No-Fear,nnnnnn,2,True,2.241230984533084
+4 and 5 together,1,18,50,6.0,108,No-Fear,nnnnnn,2,True,2.2529571264925723
+4 and 5 together,1,18,50,6.0,109,No-Fear,nnnnnn,2,True,2.253695163422871
+4 and 5 together,1,18,50,6.0,110,No-Fear,nnnnnn,2,True,2.2503075158575374
+4 and 5 together,1,18,50,10.0,101,No-Fear,nnnnnn,10,True,2.1774183282398702
+4 and 5 together,1,18,50,10.0,102,No-Fear,nnnnnn,1,True,2.2149186873706994
+4 and 5 together,1,18,50,10.0,103,No-Fear,nnnnnn,10,True,2.2098234523008573
+4 and 5 together,1,18,50,10.0,104,No-Fear,nnnnnn,10,True,2.1753774723069688
+4 and 5 together,1,18,50,10.0,105,No-Fear,nnnnnn,10,True,2.185013878343745
+4 and 5 together,1,18,50,10.0,106,No-Fear,nnnnnn,10,True,2.2124579917097207
+4 and 5 together,1,18,50,10.0,107,No-Fear,nnnnnn,10,True,2.190706114168918
+4 and 5 together,1,18,50,10.0,108,No-Fear,nnnnnn,10,True,2.2028159593515877
+4 and 5 together,1,18,50,10.0,109,No-Fear,nnnnnn,10,True,2.2048590274068913
+4 and 5 together,1,18,50,10.0,110,No-Fear,nnnnnn,10,True,2.1944883622635887
+4 and 5 together,1,20,50,3.0,101,Fear,FFFFnn,3,False,0.0
+4 and 5 together,1,20,50,3.0,102,Fear,FFFFnn,3,False,0.0
+4 and 5 together,1,20,50,3.0,103,Fear,FFFFnn,3,False,0.0
+4 and 5 together,1,20,50,3.0,104,Fear,FFFFnn,3,False,0.0
+4 and 5 together,1,20,50,3.0,105,Fear,FFFFnn,3,False,0.0
+4 and 5 together,1,20,50,3.0,106,Fear,FFFFnn,3,False,0.0
+4 and 5 together,1,20,50,3.0,107,Fear,FFFFnn,3,False,0.0
+4 and 5 together,1,20,50,3.0,108,Fear,FFFFnn,3,False,0.0
+4 and 5 together,1,20,50,3.0,109,Fear,FFFFnn,3,False,0.0
+4 and 5 together,1,20,50,3.0,110,Fear,FFFFnn,3,False,0.0
+4 and 5 together,1,20,50,6.0,101,Fear,FFFFnn,2,False,0.0
+4 and 5 together,1,20,50,6.0,102,Fear,FFFFnn,2,False,0.0
+4 and 5 together,1,20,50,6.0,103,Fear,FFFFnn,2,False,0.0
+4 and 5 together,1,20,50,6.0,104,Fear,FFFFnn,2,False,0.0
+4 and 5 together,1,20,50,6.0,105,Fear,FFFFnn,2,False,0.0
+4 and 5 together,1,20,50,6.0,106,Fear,FFFFnn,2,False,0.0
+4 and 5 together,1,20,50,6.0,107,Fear,FFFFnn,2,False,0.0
+4 and 5 together,1,20,50,6.0,108,Fear,FFFFnn,2,False,0.0
+4 and 5 together,1,20,50,6.0,109,Fear,FFFFnn,2,False,0.0
+4 and 5 together,1,20,50,6.0,110,Fear,FFFFnn,2,False,0.0
+4 and 5 together,1,20,50,10.0,101,Fear,FFFnnn,2,False,0.0
+4 and 5 together,1,20,50,10.0,102,Fear,FFFnnn,2,False,0.0
+4 and 5 together,1,20,50,10.0,103,Fear,FFFnnn,2,False,0.0
+4 and 5 together,1,20,50,10.0,104,Fear,FFFnnn,2,False,0.0
+4 and 5 together,1,20,50,10.0,105,Fear,FFFnnn,2,False,0.0
+4 and 5 together,1,20,50,10.0,106,Fear,FFFnnn,2,False,0.0
+4 and 5 together,1,20,50,10.0,107,Fear,FFFnnn,2,False,0.0
+4 and 5 together,1,20,50,10.0,108,Fear,FFFnnn,2,False,0.0
+4 and 5 together,1,20,50,10.0,109,Fear,FFFnnn,2,False,0.0
+4 and 5 together,1,20,50,10.0,110,Fear,FFFnnn,2,False,0.0
+4 and 5 together,1,30,50,3.0,101,Fear,FFFFnn,3,False,0.0
+4 and 5 together,1,30,50,3.0,102,Fear,FFFFnn,3,False,0.0
+4 and 5 together,1,30,50,3.0,103,Fear,FFFFnn,3,False,0.0
+4 and 5 together,1,30,50,3.0,104,Fear,FFFFnn,3,False,0.0
+4 and 5 together,1,30,50,3.0,105,Fear,FFFFnn,3,False,0.0
+4 and 5 together,1,30,50,3.0,106,Fear,FFFFnn,3,False,0.0
+4 and 5 together,1,30,50,3.0,107,Fear,FFFFnn,3,False,0.0
+4 and 5 together,1,30,50,3.0,108,Fear,FFFFnn,3,False,0.0
+4 and 5 together,1,30,50,3.0,109,Fear,FFFFnn,3,False,0.0
+4 and 5 together,1,30,50,3.0,110,Fear,FFFFnn,3,False,0.0
+4 and 5 together,1,30,50,6.0,101,Fear,FFFFnn,2,False,0.0
+4 and 5 together,1,30,50,6.0,102,Fear,FFFFnn,2,False,0.0
+4 and 5 together,1,30,50,6.0,103,Fear,FFFFnn,2,False,0.0
+4 and 5 together,1,30,50,6.0,104,Fear,FFFFnn,2,False,0.0
+4 and 5 together,1,30,50,6.0,105,Fear,FFFFnn,2,False,0.0
+4 and 5 together,1,30,50,6.0,106,Fear,FFFFnn,2,False,0.0
+4 and 5 together,1,30,50,6.0,107,Fear,FFFFnn,2,False,0.0
+4 and 5 together,1,30,50,6.0,108,Fear,FFFFnn,2,False,0.0
+4 and 5 together,1,30,50,6.0,109,Fear,FFFFnn,2,False,0.0
+4 and 5 together,1,30,50,6.0,110,Fear,FFFFnn,2,False,0.0
+4 and 5 together,1,30,50,10.0,101,Fear,FFFnnn,2,False,0.0
+4 and 5 together,1,30,50,10.0,102,Fear,FFFnnn,2,False,0.0
+4 and 5 together,1,30,50,10.0,103,Fear,FFFnnn,2,False,0.0
+4 and 5 together,1,30,50,10.0,104,Fear,FFFnnn,2,False,0.0
+4 and 5 together,1,30,50,10.0,105,Fear,FFFnnn,2,False,0.0
+4 and 5 together,1,30,50,10.0,106,Fear,FFFnnn,2,False,0.0
+4 and 5 together,1,30,50,10.0,107,Fear,FFFnnn,2,False,0.0
+4 and 5 together,1,30,50,10.0,108,Fear,FFFnnn,2,False,0.0
+4 and 5 together,1,30,50,10.0,109,Fear,FFFnnn,2,False,0.0
+4 and 5 together,1,30,50,10.0,110,Fear,FFFnnn,2,False,0.0
+4 and 5 together,1,50,50,3.0,101,Fear,FFFFnn,3,False,0.0
+4 and 5 together,1,50,50,3.0,102,Fear,FFFFnn,3,False,0.0
+4 and 5 together,1,50,50,3.0,103,Fear,FFFFnn,3,False,0.0
+4 and 5 together,1,50,50,3.0,104,Fear,FFFFnn,3,False,0.0
+4 and 5 together,1,50,50,3.0,105,Fear,FFFFnn,3,False,0.0
+4 and 5 together,1,50,50,3.0,106,Fear,FFFFnn,3,False,0.0
+4 and 5 together,1,50,50,3.0,107,Fear,FFFFnn,3,False,0.0
+4 and 5 together,1,50,50,3.0,108,Fear,FFFFnn,3,False,0.0
+4 and 5 together,1,50,50,3.0,109,Fear,FFFFnn,3,False,0.0
+4 and 5 together,1,50,50,3.0,110,Fear,FFFFnn,3,False,0.0
+4 and 5 together,1,50,50,6.0,101,Fear,FFFFnn,2,False,0.0
+4 and 5 together,1,50,50,6.0,102,Fear,FFFFnn,2,False,0.0
+4 and 5 together,1,50,50,6.0,103,Fear,FFFFnn,2,False,0.0
+4 and 5 together,1,50,50,6.0,104,Fear,FFFFnn,2,False,0.0
+4 and 5 together,1,50,50,6.0,105,Fear,FFFFnn,2,False,0.0
+4 and 5 together,1,50,50,6.0,106,Fear,FFFFnn,2,False,0.0
+4 and 5 together,1,50,50,6.0,107,Fear,FFFFnn,2,False,0.0
+4 and 5 together,1,50,50,6.0,108,Fear,FFFFnn,2,False,0.0
+4 and 5 together,1,50,50,6.0,109,Fear,FFFFnn,2,False,0.0
+4 and 5 together,1,50,50,6.0,110,Fear,FFFFnn,2,False,0.0
+4 and 5 together,1,50,50,10.0,101,Fear,FFFnnn,2,False,0.0
+4 and 5 together,1,50,50,10.0,102,Fear,FFFnnn,2,False,0.0
+4 and 5 together,1,50,50,10.0,103,Fear,FFFnnn,2,False,0.0
+4 and 5 together,1,50,50,10.0,104,Fear,FFFnnn,2,False,0.0
+4 and 5 together,1,50,50,10.0,105,Fear,FFFnnn,2,False,0.0
+4 and 5 together,1,50,50,10.0,106,Fear,FFFnnn,2,False,0.0
+4 and 5 together,1,50,50,10.0,107,Fear,FFFnnn,2,False,0.0
+4 and 5 together,1,50,50,10.0,108,Fear,FFFnnn,2,False,0.0
+4 and 5 together,1,50,50,10.0,109,Fear,FFFnnn,2,False,0.0
+4 and 5 together,1,50,50,10.0,110,Fear,FFFnnn,2,False,0.0
+4 and 5 together,3,10,50,3.0,101,No-Fear,nnnnnn,0,True,2.1682106712354074
+4 and 5 together,3,10,50,3.0,102,No-Fear,nnnnnn,0,True,2.180882067651349
+4 and 5 together,3,10,50,3.0,103,No-Fear,nnnnnn,0,True,2.176734171959075
+4 and 5 together,3,10,50,3.0,104,No-Fear,nnnnnn,0,True,2.1674343143100336
+4 and 5 together,3,10,50,3.0,105,No-Fear,nnnnnn,0,True,2.1680876512328298
+4 and 5 together,3,10,50,3.0,106,No-Fear,nnnnnn,0,True,2.18039153898243
+4 and 5 together,3,10,50,3.0,107,No-Fear,nnnnnn,0,True,2.169072860237891
+4 and 5 together,3,10,50,3.0,108,No-Fear,nnnnnn,0,True,2.176125970602972
+4 and 5 together,3,10,50,3.0,109,No-Fear,nnnnnn,0,True,2.1790241533763868
+4 and 5 together,3,10,50,3.0,110,No-Fear,nnnnnn,0,True,2.1733925490522683
+4 and 5 together,3,10,50,6.0,101,Fear,FFFFnn,0,True,0.0
+4 and 5 together,3,10,50,6.0,102,Fear,FFFFnn,0,True,0.0
+4 and 5 together,3,10,50,6.0,103,Fear,FFFFnn,0,True,0.0
+4 and 5 together,3,10,50,6.0,104,Fear,FFFFnn,0,True,0.0
+4 and 5 together,3,10,50,6.0,105,Fear,FFFFnn,0,True,0.0
+4 and 5 together,3,10,50,6.0,106,Fear,FFFFnn,0,True,0.0
+4 and 5 together,3,10,50,6.0,107,Fear,FFFFnn,0,True,0.0
+4 and 5 together,3,10,50,6.0,108,Fear,FFFFnn,0,True,0.0
+4 and 5 together,3,10,50,6.0,109,Fear,FFFFnn,0,True,0.0
+4 and 5 together,3,10,50,6.0,110,Fear,FFFFnn,0,True,0.0
+4 and 5 together,3,10,50,10.0,101,Fear,FFFnnn,0,True,0.0
+4 and 5 together,3,10,50,10.0,102,Fear,FFFnnn,0,True,0.0
+4 and 5 together,3,10,50,10.0,103,Fear,FFFnnn,0,True,0.0
+4 and 5 together,3,10,50,10.0,104,Fear,FFFnnn,0,True,0.0
+4 and 5 together,3,10,50,10.0,105,Fear,FFFnnn,0,True,0.0
+4 and 5 together,3,10,50,10.0,106,Fear,FFFnnn,0,True,0.0
+4 and 5 together,3,10,50,10.0,107,Fear,FFFnnn,0,True,0.0
+4 and 5 together,3,10,50,10.0,108,Fear,FFFnnn,0,True,0.0
+4 and 5 together,3,10,50,10.0,109,Fear,FFFnnn,0,True,0.0
+4 and 5 together,3,10,50,10.0,110,Fear,FFFnnn,0,True,0.0
+4 and 5 together,3,50,50,3.0,101,No-Fear,nnnnnn,0,True,2.1682106712354074
+4 and 5 together,3,50,50,3.0,102,No-Fear,nnnnnn,0,True,2.180882067651349
+4 and 5 together,3,50,50,3.0,103,No-Fear,nnnnnn,0,True,2.176734171959075
+4 and 5 together,3,50,50,3.0,104,No-Fear,nnnnnn,0,True,2.1674343143100336
+4 and 5 together,3,50,50,3.0,105,No-Fear,nnnnnn,0,True,2.1680876512328298
+4 and 5 together,3,50,50,3.0,106,No-Fear,nnnnnn,0,True,2.18039153898243
+4 and 5 together,3,50,50,3.0,107,No-Fear,nnnnnn,0,True,2.169072860237891
+4 and 5 together,3,50,50,3.0,108,No-Fear,nnnnnn,0,True,2.176125970602972
+4 and 5 together,3,50,50,3.0,109,No-Fear,nnnnnn,0,True,2.1790241533763868
+4 and 5 together,3,50,50,3.0,110,No-Fear,nnnnnn,0,True,2.1733925490522683
+4 and 5 together,3,50,50,6.0,101,Fear,FFFFnn,0,True,0.0
+4 and 5 together,3,50,50,6.0,102,Fear,FFFFnn,0,True,0.0
+4 and 5 together,3,50,50,6.0,103,Fear,FFFFnn,0,True,0.0
+4 and 5 together,3,50,50,6.0,104,Fear,FFFFnn,0,True,0.0
+4 and 5 together,3,50,50,6.0,105,Fear,FFFFnn,0,True,0.0
+4 and 5 together,3,50,50,6.0,106,Fear,FFFFnn,0,True,0.0
+4 and 5 together,3,50,50,6.0,107,Fear,FFFFnn,0,True,0.0
+4 and 5 together,3,50,50,6.0,108,Fear,FFFFnn,0,True,0.0
+4 and 5 together,3,50,50,6.0,109,Fear,FFFFnn,0,True,0.0
+4 and 5 together,3,50,50,6.0,110,Fear,FFFFnn,0,True,0.0
+4 and 5 together,3,50,50,10.0,101,Fear,FFFnnn,0,True,0.0
+4 and 5 together,3,50,50,10.0,102,Fear,FFFnnn,0,True,0.0
+4 and 5 together,3,50,50,10.0,103,Fear,FFFnnn,0,True,0.0
+4 and 5 together,3,50,50,10.0,104,Fear,FFFnnn,0,True,0.0
+4 and 5 together,3,50,50,10.0,105,Fear,FFFnnn,0,True,0.0
+4 and 5 together,3,50,50,10.0,106,Fear,FFFnnn,0,True,0.0
+4 and 5 together,3,50,50,10.0,107,Fear,FFFnnn,0,True,0.0
+4 and 5 together,3,50,50,10.0,108,Fear,FFFnnn,0,True,0.0
+4 and 5 together,3,50,50,10.0,109,Fear,FFFnnn,0,True,0.0
+4 and 5 together,3,50,50,10.0,110,Fear,FFFnnn,0,True,0.0
+reference,1,10,50,3.0,101,Fear,FFFFnn,7,True,2.1352740012960694
+reference,1,10,50,3.0,102,Fear,FFFnnn,7,True,2.1386752641298736
+reference,1,10,50,3.0,103,Fear,FFFnnn,7,True,2.144854507203832
+reference,1,10,50,3.0,104,Fear,FFFnnn,7,True,2.1432273206638857
+reference,1,10,50,3.0,105,Fear,FFFFnn,7,True,2.1254045726459383
+reference,1,10,50,3.0,106,Fear,FFFFnn,7,True,2.13786852632641
+reference,1,10,50,3.0,107,Fear,FFFnnn,7,True,2.1488591736150937
+reference,1,10,50,3.0,108,Fear,FFFFnn,7,True,2.128378380603301
+reference,1,10,50,3.0,109,Fear,FFFnnn,7,True,2.13903730893241
+reference,1,10,50,3.0,110,Fear,FFFFnn,7,True,2.135072534083925
+reference,1,10,50,6.0,101,Fear,FFFFnn,5,True,2.1733826013885014
+reference,1,10,50,6.0,102,Fear,FFFFnn,5,True,2.1815955001925067
+reference,1,10,50,6.0,103,Fear,FFFFnn,5,True,2.1928045812564116
+reference,1,10,50,6.0,104,Fear,FFFFnn,5,True,2.1897424265505676
+reference,1,10,50,6.0,105,Fear,FFFFnn,5,True,2.151781988166764
+reference,1,10,50,6.0,106,Fear,FFFFnn,5,True,2.174107135186722
+reference,1,10,50,6.0,107,Fear,FFFFnn,5,True,2.1977837451439184
+reference,1,10,50,6.0,108,Fear,FFFFnn,5,True,2.157254375032989
+reference,1,10,50,6.0,109,Fear,FFFFnn,5,True,2.179054901238888
+reference,1,10,50,6.0,110,Fear,FFFFnn,5,True,2.170718604686989
+reference,1,10,50,10.0,101,Fear,FFFnnn,5,True,2.084338788096535
+reference,1,10,50,10.0,102,Fear,FFFnnn,5,True,2.0994851400035097
+reference,1,10,50,10.0,103,Fear,FFFnnn,5,True,2.114718388193737
+reference,1,10,50,10.0,104,Fear,FFFnnn,4,True,2.112427805562197
+reference,1,10,50,10.0,105,Fear,FFFnnn,5,True,2.0419369902712354
+reference,1,10,50,10.0,106,Fear,FFFnnn,5,True,2.09122772606111
+reference,1,10,50,10.0,107,Fear,FFFnnn,5,True,2.1203878844542126
+reference,1,10,50,10.0,108,Fear,FFFnnn,5,True,2.058088236774979
+reference,1,10,50,10.0,109,Fear,FFFnnn,5,True,2.0971021539758703
+reference,1,10,50,10.0,110,Fear,FFFnnn,4,True,2.0827050505612377
+reference,1,50,50,3.0,101,Fear,FFFFnn,5,False,0.0
+reference,1,50,50,3.0,102,Fear,FFFFnn,5,False,0.0
+reference,1,50,50,3.0,103,Fear,FFFFnn,5,False,0.0
+reference,1,50,50,3.0,104,Fear,FFFFnn,5,False,0.0
+reference,1,50,50,3.0,105,Fear,FFFFnn,5,False,0.0
+reference,1,50,50,3.0,106,Fear,FFFFnn,5,False,0.0
+reference,1,50,50,3.0,107,Fear,FFFFnn,5,False,0.0
+reference,1,50,50,3.0,108,Fear,FFFFnn,5,False,0.0
+reference,1,50,50,3.0,109,Fear,FFFFnn,5,False,0.0
+reference,1,50,50,3.0,110,Fear,FFFFnn,5,False,0.0
+reference,1,50,50,6.0,101,Fear,FFFFnn,4,False,0.0
+reference,1,50,50,6.0,102,Fear,FFFFnn,4,False,0.0
+reference,1,50,50,6.0,103,Fear,FFFFnn,4,False,0.0
+reference,1,50,50,6.0,104,Fear,FFFFnn,4,False,0.0
+reference,1,50,50,6.0,105,Fear,FFFFnn,4,False,0.0
+reference,1,50,50,6.0,106,Fear,FFFFnn,4,False,0.0
+reference,1,50,50,6.0,107,Fear,FFFFnn,4,False,0.0
+reference,1,50,50,6.0,108,Fear,FFFFnn,4,False,0.0
+reference,1,50,50,6.0,109,Fear,FFFFnn,4,False,0.0
+reference,1,50,50,6.0,110,Fear,FFFFnn,4,False,0.0
+reference,1,50,50,10.0,101,Fear,FFFnnn,4,False,0.0
+reference,1,50,50,10.0,102,Fear,FFFnnn,4,False,0.0
+reference,1,50,50,10.0,103,Fear,FFFnnn,4,False,0.0
+reference,1,50,50,10.0,104,Fear,FFFnnn,4,False,0.0
+reference,1,50,50,10.0,105,Fear,FFFnnn,4,False,0.0
+reference,1,50,50,10.0,106,Fear,FFFnnn,4,False,0.0
+reference,1,50,50,10.0,107,Fear,FFFnnn,4,False,0.0
+reference,1,50,50,10.0,108,Fear,FFFnnn,4,False,0.0
+reference,1,50,50,10.0,109,Fear,FFFnnn,4,False,0.0
+reference,1,50,50,10.0,110,Fear,FFFnnn,4,False,0.0
+reference,3,10,8,3.0,101,No-Fear,nnnnnn,2,True,0.6178335617123654
+reference,3,10,8,3.0,102,No-Fear,nnnnnn,2,True,0.6135380453620888
+reference,3,10,8,3.0,103,No-Fear,nnnnnn,2,True,0.6115771847812005
+reference,3,10,8,3.0,104,No-Fear,nnnnnn,2,True,0.6150650935338297
+reference,3,10,8,3.0,105,No-Fear,nnnnnn,2,True,0.6120383174657869
+reference,3,10,8,3.0,106,No-Fear,nnnnnn,2,True,0.6175370295344509
+reference,3,10,8,3.0,107,No-Fear,nnnnnn,2,True,0.6134613044639868
+reference,3,10,8,3.0,108,No-Fear,nnnnnn,2,True,0.6193505929397096
+reference,3,10,8,3.0,109,No-Fear,nnnnnn,2,True,0.6142471335990707
+reference,3,10,8,3.0,110,No-Fear,nnnnnn,2,True,0.6178185918895152
+reference,3,10,8,6.0,101,No-Fear,nnnnnn,0,True,0.5962484213563415
+reference,3,10,8,6.0,102,No-Fear,nnnnnn,2,True,0.588235785476731
+reference,3,10,8,6.0,103,No-Fear,nnnnnn,2,True,0.5769438880192671
+reference,3,10,8,6.0,104,No-Fear,nnnnnn,0,True,0.5909234379005028
+reference,3,10,8,6.0,105,No-Fear,nnnnnn,0,True,0.570409307046483
+reference,3,10,8,6.0,106,No-Fear,nnnnnn,2,True,0.5704494478624744
+reference,3,10,8,6.0,107,No-Fear,nnnnnn,0,True,0.5862050903750019
+reference,3,10,8,6.0,108,No-Fear,nnnnnn,1,True,0.5787418697680248
+reference,3,10,8,6.0,109,No-Fear,nnnnnn,1,True,0.5860822748451887
+reference,3,10,8,6.0,110,No-Fear,nnnnnn,0,True,0.5956876503603361
+reference,3,10,8,10.0,101,No-Fear,nnnnnn,0,True,0.6626337504181047
+reference,3,10,8,10.0,102,No-Fear,nnnnnn,0,True,0.6539399452729412
+reference,3,10,8,10.0,103,No-Fear,nnnnnn,0,True,0.6331832925123627
+reference,3,10,8,10.0,104,No-Fear,nnnnnn,0,True,0.6564118317372227
+reference,3,10,8,10.0,105,No-Fear,nnnnnn,0,True,0.6533380491417752
+reference,3,10,8,10.0,106,No-Fear,nnnnnn,0,True,0.654141644175923
+reference,3,10,8,10.0,107,No-Fear,nnnnnn,0,True,0.6476791205303162
+reference,3,10,8,10.0,108,No-Fear,nnnnnn,0,True,0.666656860444805
+reference,3,10,8,10.0,109,No-Fear,nnnnnn,0,True,0.6522602904050206
+reference,3,10,8,10.0,110,No-Fear,nnnnnn,0,True,0.6641321309594795
+reference,3,10,12,3.0,101,No-Fear,nnnnnn,2,True,0.6178335617123654
+reference,3,10,12,3.0,102,No-Fear,nnnnnn,2,True,0.6135380453620888
+reference,3,10,12,3.0,103,No-Fear,nnnnnn,2,True,0.6115771847812005
+reference,3,10,12,3.0,104,No-Fear,nnnnnn,2,True,0.6150650935338297
+reference,3,10,12,3.0,105,No-Fear,nnnnnn,2,True,0.6120383174657869
+reference,3,10,12,3.0,106,No-Fear,nnnnnn,2,True,0.6175370295344509
+reference,3,10,12,3.0,107,No-Fear,nnnnnn,2,True,0.6134613044639868
+reference,3,10,12,3.0,108,No-Fear,nnnnnn,2,True,0.6193505929397096
+reference,3,10,12,3.0,109,No-Fear,nnnnnn,2,True,0.6142471335990707
+reference,3,10,12,3.0,110,No-Fear,nnnnnn,2,True,0.6178185918895152
+reference,3,10,12,6.0,101,No-Fear,nnnnnn,0,True,0.5962484213563415
+reference,3,10,12,6.0,102,No-Fear,nnnnnn,2,True,0.588235785476731
+reference,3,10,12,6.0,103,No-Fear,nnnnnn,2,True,0.5769438880192671
+reference,3,10,12,6.0,104,No-Fear,nnnnnn,0,True,0.5909234379005028
+reference,3,10,12,6.0,105,No-Fear,nnnnnn,0,True,0.570409307046483
+reference,3,10,12,6.0,106,No-Fear,nnnnnn,2,True,0.5704494478624744
+reference,3,10,12,6.0,107,No-Fear,nnnnnn,0,True,0.5862050903750019
+reference,3,10,12,6.0,108,No-Fear,nnnnnn,1,True,0.5787418697680248
+reference,3,10,12,6.0,109,No-Fear,nnnnnn,1,True,0.5860822748451887
+reference,3,10,12,6.0,110,No-Fear,nnnnnn,0,True,0.5956876503603361
+reference,3,10,12,10.0,101,No-Fear,nnnnnn,0,True,0.6626337504181047
+reference,3,10,12,10.0,102,No-Fear,nnnnnn,0,True,0.6539399452729412
+reference,3,10,12,10.0,103,No-Fear,nnnnnn,0,True,0.6331832925123627
+reference,3,10,12,10.0,104,No-Fear,nnnnnn,0,True,0.6564118317372227
+reference,3,10,12,10.0,105,No-Fear,nnnnnn,0,True,0.6533380491417752
+reference,3,10,12,10.0,106,No-Fear,nnnnnn,0,True,0.654141644175923
+reference,3,10,12,10.0,107,No-Fear,nnnnnn,0,True,0.6476791205303162
+reference,3,10,12,10.0,108,No-Fear,nnnnnn,0,True,0.666656860444805
+reference,3,10,12,10.0,109,No-Fear,nnnnnn,0,True,0.6522602904050206
+reference,3,10,12,10.0,110,No-Fear,nnnnnn,0,True,0.6641321309594795
+reference,3,10,20,3.0,101,No-Fear,nnnnnn,2,True,0.6178335617123654
+reference,3,10,20,3.0,102,No-Fear,nnnnnn,2,True,0.6135380453620888
+reference,3,10,20,3.0,103,No-Fear,nnnnnn,2,True,0.6115771847812005
+reference,3,10,20,3.0,104,No-Fear,nnnnnn,2,True,0.6150650935338297
+reference,3,10,20,3.0,105,No-Fear,nnnnnn,2,True,0.6120383174657869
+reference,3,10,20,3.0,106,No-Fear,nnnnnn,2,True,0.6175370295344509
+reference,3,10,20,3.0,107,No-Fear,nnnnnn,2,True,0.6134613044639868
+reference,3,10,20,3.0,108,No-Fear,nnnnnn,2,True,0.6193505929397096
+reference,3,10,20,3.0,109,No-Fear,nnnnnn,2,True,0.6142471335990707
+reference,3,10,20,3.0,110,No-Fear,nnnnnn,2,True,0.6178185918895152
+reference,3,10,20,6.0,101,No-Fear,nnnnnn,0,True,0.5962484213563415
+reference,3,10,20,6.0,102,No-Fear,nnnnnn,2,True,0.588235785476731
+reference,3,10,20,6.0,103,No-Fear,nnnnnn,2,True,0.5769438880192671
+reference,3,10,20,6.0,104,No-Fear,nnnnnn,0,True,0.5909234379005028
+reference,3,10,20,6.0,105,No-Fear,nnnnnn,0,True,0.570409307046483
+reference,3,10,20,6.0,106,No-Fear,nnnnnn,2,True,0.5704494478624744
+reference,3,10,20,6.0,107,No-Fear,nnnnnn,0,True,0.5862050903750019
+reference,3,10,20,6.0,108,No-Fear,nnnnnn,1,True,0.5787418697680248
+reference,3,10,20,6.0,109,No-Fear,nnnnnn,1,True,0.5860822748451887
+reference,3,10,20,6.0,110,No-Fear,nnnnnn,0,True,0.5956876503603361
+reference,3,10,20,10.0,101,No-Fear,nnnnnn,0,True,0.6626337504181047
+reference,3,10,20,10.0,102,No-Fear,nnnnnn,0,True,0.6539399452729412
+reference,3,10,20,10.0,103,No-Fear,nnnnnn,0,True,0.6331832925123627
+reference,3,10,20,10.0,104,No-Fear,nnnnnn,0,True,0.6564118317372227
+reference,3,10,20,10.0,105,No-Fear,nnnnnn,0,True,0.6533380491417752
+reference,3,10,20,10.0,106,No-Fear,nnnnnn,0,True,0.654141644175923
+reference,3,10,20,10.0,107,No-Fear,nnnnnn,0,True,0.6476791205303162
+reference,3,10,20,10.0,108,No-Fear,nnnnnn,0,True,0.666656860444805
+reference,3,10,20,10.0,109,No-Fear,nnnnnn,0,True,0.6522602904050206
+reference,3,10,20,10.0,110,No-Fear,nnnnnn,0,True,0.6641321309594795
+reference,3,10,30,3.0,101,No-Fear,nnnnnn,2,True,0.6178335617123654
+reference,3,10,30,3.0,102,No-Fear,nnnnnn,2,True,0.6135380453620888
+reference,3,10,30,3.0,103,No-Fear,nnnnnn,2,True,0.6115771847812005
+reference,3,10,30,3.0,104,No-Fear,nnnnnn,2,True,0.6150650935338297
+reference,3,10,30,3.0,105,No-Fear,nnnnnn,2,True,0.6120383174657869
+reference,3,10,30,3.0,106,No-Fear,nnnnnn,2,True,0.6175370295344509
+reference,3,10,30,3.0,107,No-Fear,nnnnnn,2,True,0.6134613044639868
+reference,3,10,30,3.0,108,No-Fear,nnnnnn,2,True,0.6193505929397096
+reference,3,10,30,3.0,109,No-Fear,nnnnnn,2,True,0.6142471335990707
+reference,3,10,30,3.0,110,No-Fear,nnnnnn,2,True,0.6178185918895152
+reference,3,10,30,6.0,101,No-Fear,nnnnnn,0,True,0.5962484213563415
+reference,3,10,30,6.0,102,No-Fear,nnnnnn,2,True,0.588235785476731
+reference,3,10,30,6.0,103,No-Fear,nnnnnn,2,True,0.5769438880192671
+reference,3,10,30,6.0,104,No-Fear,nnnnnn,0,True,0.5909234379005028
+reference,3,10,30,6.0,105,No-Fear,nnnnnn,0,True,0.570409307046483
+reference,3,10,30,6.0,106,No-Fear,nnnnnn,2,True,0.5704494478624744
+reference,3,10,30,6.0,107,No-Fear,nnnnnn,0,True,0.5862050903750019
+reference,3,10,30,6.0,108,No-Fear,nnnnnn,1,True,0.5787418697680248
+reference,3,10,30,6.0,109,No-Fear,nnnnnn,1,True,0.5860822748451887
+reference,3,10,30,6.0,110,No-Fear,nnnnnn,0,True,0.5956876503603361
+reference,3,10,30,10.0,101,No-Fear,nnnnnn,0,True,0.6626337504181047
+reference,3,10,30,10.0,102,No-Fear,nnnnnn,0,True,0.6539399452729412
+reference,3,10,30,10.0,103,No-Fear,nnnnnn,0,True,0.6331832925123627
+reference,3,10,30,10.0,104,No-Fear,nnnnnn,0,True,0.6564118317372227
+reference,3,10,30,10.0,105,No-Fear,nnnnnn,0,True,0.6533380491417752
+reference,3,10,30,10.0,106,No-Fear,nnnnnn,0,True,0.654141644175923
+reference,3,10,30,10.0,107,No-Fear,nnnnnn,0,True,0.6476791205303162
+reference,3,10,30,10.0,108,No-Fear,nnnnnn,0,True,0.666656860444805
+reference,3,10,30,10.0,109,No-Fear,nnnnnn,0,True,0.6522602904050206
+reference,3,10,30,10.0,110,No-Fear,nnnnnn,0,True,0.6641321309594795
+reference,3,10,50,3.0,101,No-Fear,nnnnnn,2,True,0.6178335617123654
+reference,3,10,50,3.0,102,No-Fear,nnnnnn,2,True,0.6135380453620888
+reference,3,10,50,3.0,103,No-Fear,nnnnnn,2,True,0.6115771847812005
+reference,3,10,50,3.0,104,No-Fear,nnnnnn,2,True,0.6150650935338297
+reference,3,10,50,3.0,105,No-Fear,nnnnnn,2,True,0.6120383174657869
+reference,3,10,50,3.0,106,No-Fear,nnnnnn,2,True,0.6175370295344509
+reference,3,10,50,3.0,107,No-Fear,nnnnnn,2,True,0.6134613044639868
+reference,3,10,50,3.0,108,No-Fear,nnnnnn,2,True,0.6193505929397096
+reference,3,10,50,3.0,109,No-Fear,nnnnnn,2,True,0.6142471335990707
+reference,3,10,50,3.0,110,No-Fear,nnnnnn,2,True,0.6178185918895152
+reference,3,10,50,6.0,101,No-Fear,nnnnnn,0,True,0.5962484213563415
+reference,3,10,50,6.0,102,No-Fear,nnnnnn,2,True,0.588235785476731
+reference,3,10,50,6.0,103,No-Fear,nnnnnn,2,True,0.5769438880192671
+reference,3,10,50,6.0,104,No-Fear,nnnnnn,0,True,0.5909234379005028
+reference,3,10,50,6.0,105,No-Fear,nnnnnn,0,True,0.570409307046483
+reference,3,10,50,6.0,106,No-Fear,nnnnnn,2,True,0.5704494478624744
+reference,3,10,50,6.0,107,No-Fear,nnnnnn,0,True,0.5862050903750019
+reference,3,10,50,6.0,108,No-Fear,nnnnnn,1,True,0.5787418697680248
+reference,3,10,50,6.0,109,No-Fear,nnnnnn,1,True,0.5860822748451887
+reference,3,10,50,6.0,110,No-Fear,nnnnnn,0,True,0.5956876503603361
+reference,3,10,50,10.0,101,No-Fear,nnnnnn,0,True,0.6626337504181047
+reference,3,10,50,10.0,102,No-Fear,nnnnnn,0,True,0.6539399452729412
+reference,3,10,50,10.0,103,No-Fear,nnnnnn,0,True,0.6331832925123627
+reference,3,10,50,10.0,104,No-Fear,nnnnnn,0,True,0.6564118317372227
+reference,3,10,50,10.0,105,No-Fear,nnnnnn,0,True,0.6533380491417752
+reference,3,10,50,10.0,106,No-Fear,nnnnnn,0,True,0.654141644175923
+reference,3,10,50,10.0,107,No-Fear,nnnnnn,0,True,0.6476791205303162
+reference,3,10,50,10.0,108,No-Fear,nnnnnn,0,True,0.666656860444805
+reference,3,10,50,10.0,109,No-Fear,nnnnnn,0,True,0.6522602904050206
+reference,3,10,50,10.0,110,No-Fear,nnnnnn,0,True,0.6641321309594795
+reference,3,50,50,3.0,101,Fear,FFFFnn,5,False,0.0
+reference,3,50,50,3.0,102,Fear,FFFFnn,5,False,0.0
+reference,3,50,50,3.0,103,Fear,FFFFnn,5,False,0.0
+reference,3,50,50,3.0,104,Fear,FFFFnn,5,False,0.0
+reference,3,50,50,3.0,105,Fear,FFFFnn,5,False,0.0
+reference,3,50,50,3.0,106,Fear,FFFFnn,5,False,0.0
+reference,3,50,50,3.0,107,Fear,FFFFnn,5,False,0.0
+reference,3,50,50,3.0,108,Fear,FFFFnn,5,False,0.0
+reference,3,50,50,3.0,109,Fear,FFFFnn,5,False,0.0
+reference,3,50,50,3.0,110,Fear,FFFFnn,5,False,0.0
+reference,3,50,50,6.0,101,Fear,FFFFnn,4,False,0.0
+reference,3,50,50,6.0,102,Fear,FFFFnn,4,False,0.0
+reference,3,50,50,6.0,103,Fear,FFFFnn,4,False,0.0
+reference,3,50,50,6.0,104,Fear,FFFFnn,4,False,0.0
+reference,3,50,50,6.0,105,Fear,FFFFnn,4,False,0.0
+reference,3,50,50,6.0,106,Fear,FFFFnn,4,False,0.0
+reference,3,50,50,6.0,107,Fear,FFFFnn,4,False,0.0
+reference,3,50,50,6.0,108,Fear,FFFFnn,4,False,0.0
+reference,3,50,50,6.0,109,Fear,FFFFnn,4,False,0.0
+reference,3,50,50,6.0,110,Fear,FFFFnn,4,False,0.0
+reference,3,50,50,10.0,101,Fear,FFFnnn,4,False,0.0
+reference,3,50,50,10.0,102,Fear,FFFnnn,4,False,0.0
+reference,3,50,50,10.0,103,Fear,FFFnnn,4,False,0.0
+reference,3,50,50,10.0,104,Fear,FFFnnn,4,False,0.0
+reference,3,50,50,10.0,105,Fear,FFFnnn,4,False,0.0
+reference,3,50,50,10.0,106,Fear,FFFnnn,4,False,0.0
+reference,3,50,50,10.0,107,Fear,FFFnnn,4,False,0.0
+reference,3,50,50,10.0,108,Fear,FFFnnn,4,False,0.0
+reference,3,50,50,10.0,109,Fear,FFFnnn,4,False,0.0
+reference,3,50,50,10.0,110,Fear,FFFnnn,4,False,0.0

@@ -1,0 +1,17 @@
+config,pairings,gap,runs with Fear,Fear activity,No-Fear activity
+main text,1,0,10 of 10,0.75,0.0
+main text,1,100,10 of 10,0.64,0.0
+main text,2,0,10 of 10,1.33,0.0
+main text,2,100,10 of 10,1.92,0.0
+main text,3,0,10 of 10,1.9,0.0
+main text,3,100,10 of 10,2.15,0.0
+main text,8,0,10 of 10,2.15,0.0
+main text,8,100,10 of 10,2.15,0.0
+reference,1,0,10 of 10,0.75,0.0
+reference,1,100,10 of 10,0.64,0.0
+reference,2,0,10 of 10,1.33,0.0
+reference,2,100,10 of 10,1.92,0.0
+reference,3,0,10 of 10,1.9,0.0
+reference,3,100,10 of 10,2.15,0.0
+reference,8,0,10 of 10,2.15,0.0
+reference,8,100,10 of 10,2.15,0.0

@@ -1,0 +1,421 @@
+change,extinction_trials,beta,seed,outcome,last_extinction_trial,link_from_acquisition_event
+reference,1,3.0,101,Fear,Fear,0.0
+reference,1,3.0,102,Fear,Fear,0.0
+reference,1,3.0,103,Fear,Fear,0.0
+reference,1,3.0,104,Fear,Fear,0.0
+reference,1,3.0,105,Fear,Fear,0.0
+reference,1,3.0,106,Fear,Fear,0.0
+reference,1,3.0,107,Fear,Fear,0.0
+reference,1,3.0,108,Fear,Fear,0.0
+reference,1,3.0,109,Fear,Fear,0.0
+reference,1,3.0,110,Fear,Fear,0.0
+reference,1,6.0,101,Fear,Fear,0.0
+reference,1,6.0,102,Fear,Fear,0.0
+reference,1,6.0,103,Fear,Fear,0.0
+reference,1,6.0,104,Fear,Fear,0.0
+reference,1,6.0,105,Fear,Fear,0.0
+reference,1,6.0,106,Fear,Fear,0.0
+reference,1,6.0,107,Fear,Fear,0.0
+reference,1,6.0,108,Fear,Fear,0.0
+reference,1,6.0,109,Fear,Fear,0.0
+reference,1,6.0,110,Fear,Fear,0.0
+reference,1,10.0,101,Fear,Fear,0.0
+reference,1,10.0,102,Fear,Fear,0.0
+reference,1,10.0,103,Fear,Fear,0.0
+reference,1,10.0,104,Fear,Fear,0.0
+reference,1,10.0,105,Fear,Fear,0.0
+reference,1,10.0,106,Fear,Fear,0.0
+reference,1,10.0,107,Fear,Fear,0.0
+reference,1,10.0,108,Fear,Fear,0.0
+reference,1,10.0,109,Fear,Fear,0.0
+reference,1,10.0,110,Fear,Fear,0.0
+reference,2,3.0,101,Fear,Fear,0.0
+reference,2,3.0,102,Fear,Fear,0.0
+reference,2,3.0,103,Fear,Fear,0.0
+reference,2,3.0,104,Fear,Fear,0.0
+reference,2,3.0,105,Fear,Fear,0.0
+reference,2,3.0,106,Fear,Fear,0.0
+reference,2,3.0,107,Fear,Fear,0.0
+reference,2,3.0,108,Fear,Fear,0.0
+reference,2,3.0,109,Fear,Fear,0.0
+reference,2,3.0,110,Fear,Fear,0.0
+reference,2,6.0,101,Fear,Fear,0.0
+reference,2,6.0,102,Fear,Fear,0.0
+reference,2,6.0,103,Fear,Fear,0.0
+reference,2,6.0,104,Fear,Fear,0.0
+reference,2,6.0,105,Fear,Fear,0.0
+reference,2,6.0,106,Fear,Fear,0.0
+reference,2,6.0,107,Fear,Fear,0.0
+reference,2,6.0,108,Fear,Fear,0.0
+reference,2,6.0,109,Fear,Fear,0.0
+reference,2,6.0,110,Fear,Fear,0.0
+reference,2,10.0,101,Fear,Fear,0.0
+reference,2,10.0,102,Fear,Fear,0.0
+reference,2,10.0,103,Fear,Fear,0.0
+reference,2,10.0,104,Fear,Fear,0.0
+reference,2,10.0,105,Fear,Fear,0.0
+reference,2,10.0,106,Fear,Fear,0.0
+reference,2,10.0,107,Fear,Fear,0.0
+reference,2,10.0,108,Fear,Fear,0.0
+reference,2,10.0,109,Fear,Fear,0.0
+reference,2,10.0,110,Fear,Fear,0.0
+reference,3,3.0,101,Fear,Fear,0.0
+reference,3,3.0,102,Fear,Fear,0.0
+reference,3,3.0,103,Fear,Fear,0.0
+reference,3,3.0,104,Fear,Fear,0.0
+reference,3,3.0,105,Fear,Fear,0.0
+reference,3,3.0,106,Fear,Fear,0.0
+reference,3,3.0,107,Fear,Fear,0.0
+reference,3,3.0,108,Fear,Fear,0.0
+reference,3,3.0,109,Fear,Fear,0.0
+reference,3,3.0,110,Fear,Fear,0.0
+reference,3,6.0,101,Fear,Fear,0.0
+reference,3,6.0,102,Fear,Fear,0.0
+reference,3,6.0,103,Fear,Fear,0.0
+reference,3,6.0,104,Fear,Fear,0.0
+reference,3,6.0,105,Fear,Fear,0.0
+reference,3,6.0,106,Fear,Fear,0.0
+reference,3,6.0,107,Fear,Fear,0.0
+reference,3,6.0,108,Fear,Fear,0.0
+reference,3,6.0,109,Fear,Fear,0.0
+reference,3,6.0,110,Fear,Fear,0.0
+reference,3,10.0,101,Fear,Fear,0.0
+reference,3,10.0,102,Fear,Fear,0.0
+reference,3,10.0,103,Fear,Fear,0.0
+reference,3,10.0,104,Fear,Fear,0.0
+reference,3,10.0,105,Fear,Fear,0.0
+reference,3,10.0,106,Fear,Fear,0.0
+reference,3,10.0,107,Fear,Fear,0.0
+reference,3,10.0,108,Fear,Fear,0.0
+reference,3,10.0,109,Fear,Fear,0.0
+reference,3,10.0,110,Fear,Fear,0.0
+reference,4,3.0,101,Fear,Fear,0.0
+reference,4,3.0,102,Fear,Fear,0.0
+reference,4,3.0,103,Fear,Fear,0.0
+reference,4,3.0,104,Fear,Fear,0.0
+reference,4,3.0,105,Fear,Fear,0.0
+reference,4,3.0,106,Fear,Fear,0.0
+reference,4,3.0,107,Fear,Fear,0.0
+reference,4,3.0,108,Fear,Fear,0.0
+reference,4,3.0,109,Fear,Fear,0.0
+reference,4,3.0,110,Fear,Fear,0.0
+reference,4,6.0,101,Fear,Fear,0.5758511319338427
+reference,4,6.0,102,Fear,Fear,0.5807983576675608
+reference,4,6.0,103,Fear,Fear,0.5765470687737693
+reference,4,6.0,104,Fear,Fear,0.6049500569325209
+reference,4,6.0,105,Fear,Fear,0.5884754465470585
+reference,4,6.0,106,Fear,Fear,0.5697611362996484
+reference,4,6.0,107,Fear,Fear,0.5995212828537562
+reference,4,6.0,108,Fear,Fear,0.5925893748952603
+reference,4,6.0,109,Fear,Fear,0.5911768901788461
+reference,4,6.0,110,Fear,Fear,0.5761929979730785
+reference,4,10.0,101,Fear,Fear,0.6343620928633742
+reference,4,10.0,102,Fear,Fear,0.6382997248930761
+reference,4,10.0,103,Fear,Fear,0.6621337158881644
+reference,4,10.0,104,Fear,Fear,0.6502366856101187
+reference,4,10.0,105,Fear,Fear,0.6517804723526817
+reference,4,10.0,106,Fear,Fear,0.6524591798852571
+reference,4,10.0,107,Fear,Fear,0.6698035860578856
+reference,4,10.0,108,Fear,Fear,0.6691583537033119
+reference,4,10.0,109,Fear,Fear,0.6582623943959399
+reference,4,10.0,110,Fear,Fear,0.658870690855003
+reference,5,3.0,101,Fear,Fear,0.6085478489789333
+reference,5,3.0,102,Fear,Fear,0.6105800569207736
+reference,5,3.0,103,Fear,Fear,0.6195642179138088
+reference,5,3.0,104,Fear,Fear,0.6165040510885046
+reference,5,3.0,105,Fear,Fear,0.6143863034347813
+reference,5,3.0,106,Fear,Fear,0.6146464489207715
+reference,5,3.0,107,Fear,Fear,0.6189551443137811
+reference,5,3.0,108,Fear,Fear,0.619269032298315
+reference,5,3.0,109,Fear,Fear,0.6129914743063165
+reference,5,3.0,110,Fear,Fear,0.6168818038132459
+reference,5,6.0,101,Fear,No-Fear,0.0
+reference,5,6.0,102,Fear,No-Fear,0.0
+reference,5,6.0,103,Fear,No-Fear,0.0
+reference,5,6.0,104,Fear,No-Fear,0.0
+reference,5,6.0,105,Fear,No-Fear,0.0
+reference,5,6.0,106,Fear,No-Fear,0.0
+reference,5,6.0,107,Fear,No-Fear,0.0
+reference,5,6.0,108,Fear,No-Fear,0.0
+reference,5,6.0,109,Fear,No-Fear,0.0
+reference,5,6.0,110,Fear,No-Fear,0.0
+reference,5,10.0,101,Fear,No-Fear,0.0
+reference,5,10.0,102,Fear,No-Fear,0.0
+reference,5,10.0,103,Fear,No-Fear,0.0
+reference,5,10.0,104,Fear,No-Fear,0.0
+reference,5,10.0,105,Fear,No-Fear,0.0
+reference,5,10.0,106,Fear,No-Fear,0.0
+reference,5,10.0,107,Fear,No-Fear,0.0
+reference,5,10.0,108,Fear,No-Fear,0.0
+reference,5,10.0,109,Fear,No-Fear,0.0
+reference,5,10.0,110,Fear,No-Fear,0.0
+reference,6,3.0,101,Fear,No-Fear,0.0
+reference,6,3.0,102,Fear,No-Fear,0.0
+reference,6,3.0,103,Fear,No-Fear,0.0
+reference,6,3.0,104,Fear,No-Fear,0.0
+reference,6,3.0,105,Fear,No-Fear,0.0
+reference,6,3.0,106,Fear,No-Fear,0.0
+reference,6,3.0,107,Fear,No-Fear,0.0
+reference,6,3.0,108,Fear,No-Fear,0.0
+reference,6,3.0,109,Fear,No-Fear,0.0
+reference,6,3.0,110,Fear,No-Fear,0.0
+reference,6,6.0,101,Fear,No-Fear,0.0
+reference,6,6.0,102,Fear,No-Fear,0.0
+reference,6,6.0,103,Fear,No-Fear,0.0
+reference,6,6.0,104,Fear,No-Fear,0.0
+reference,6,6.0,105,Fear,No-Fear,0.0
+reference,6,6.0,106,Fear,No-Fear,0.0
+reference,6,6.0,107,Fear,No-Fear,0.0
+reference,6,6.0,108,Fear,No-Fear,0.0
+reference,6,6.0,109,Fear,No-Fear,0.0
+reference,6,6.0,110,Fear,No-Fear,0.0
+reference,6,10.0,101,Fear,No-Fear,0.0
+reference,6,10.0,102,Fear,No-Fear,0.0
+reference,6,10.0,103,Fear,No-Fear,0.0
+reference,6,10.0,104,Fear,No-Fear,0.0
+reference,6,10.0,105,Fear,No-Fear,0.0
+reference,6,10.0,106,Fear,No-Fear,0.0
+reference,6,10.0,107,Fear,No-Fear,0.0
+reference,6,10.0,108,Fear,No-Fear,0.0
+reference,6,10.0,109,Fear,No-Fear,0.0
+reference,6,10.0,110,Fear,No-Fear,0.0
+reference,8,3.0,101,Fear,No-Fear,0.0
+reference,8,3.0,102,Fear,No-Fear,0.0
+reference,8,3.0,103,Fear,No-Fear,0.0
+reference,8,3.0,104,Fear,No-Fear,0.0
+reference,8,3.0,105,Fear,No-Fear,0.0
+reference,8,3.0,106,Fear,No-Fear,0.0
+reference,8,3.0,107,Fear,No-Fear,0.0
+reference,8,3.0,108,Fear,No-Fear,0.0
+reference,8,3.0,109,Fear,No-Fear,0.0
+reference,8,3.0,110,Fear,No-Fear,0.0
+reference,8,6.0,101,Fear,No-Fear,0.0
+reference,8,6.0,102,Fear,No-Fear,0.0
+reference,8,6.0,103,Fear,No-Fear,0.0
+reference,8,6.0,104,Fear,No-Fear,0.0
+reference,8,6.0,105,Fear,No-Fear,0.0
+reference,8,6.0,106,Fear,No-Fear,0.0
+reference,8,6.0,107,Fear,No-Fear,0.0
+reference,8,6.0,108,Fear,No-Fear,0.0
+reference,8,6.0,109,Fear,No-Fear,0.0
+reference,8,6.0,110,Fear,No-Fear,0.0
+reference,8,10.0,101,Fear,No-Fear,0.0
+reference,8,10.0,102,Fear,No-Fear,0.0
+reference,8,10.0,103,Fear,No-Fear,0.0
+reference,8,10.0,104,Fear,No-Fear,0.0
+reference,8,10.0,105,Fear,No-Fear,0.0
+reference,8,10.0,106,Fear,No-Fear,0.0
+reference,8,10.0,107,Fear,No-Fear,0.0
+reference,8,10.0,108,Fear,No-Fear,0.0
+reference,8,10.0,109,Fear,No-Fear,0.0
+reference,8,10.0,110,Fear,No-Fear,0.0
+4 and 5 together,1,3.0,101,Fear,Fear,0.0
+4 and 5 together,1,3.0,102,Fear,Fear,0.0
+4 and 5 together,1,3.0,103,Fear,Fear,0.0
+4 and 5 together,1,3.0,104,Fear,Fear,0.0
+4 and 5 together,1,3.0,105,Fear,Fear,0.0
+4 and 5 together,1,3.0,106,Fear,Fear,0.0
+4 and 5 together,1,3.0,107,Fear,Fear,0.0
+4 and 5 together,1,3.0,108,Fear,Fear,0.0
+4 and 5 together,1,3.0,109,Fear,Fear,0.0
+4 and 5 together,1,3.0,110,Fear,Fear,0.0
+4 and 5 together,1,6.0,101,Fear,Fear,0.0
+4 and 5 together,1,6.0,102,Fear,Fear,0.0
+4 and 5 together,1,6.0,103,Fear,Fear,0.0
+4 and 5 together,1,6.0,104,Fear,Fear,0.0
+4 and 5 together,1,6.0,105,Fear,Fear,0.0
+4 and 5 together,1,6.0,106,Fear,Fear,0.0
+4 and 5 together,1,6.0,107,Fear,Fear,0.0
+4 and 5 together,1,6.0,108,Fear,Fear,0.0
+4 and 5 together,1,6.0,109,Fear,Fear,0.0
+4 and 5 together,1,6.0,110,Fear,Fear,0.0
+4 and 5 together,1,10.0,101,Fear,Fear,0.0
+4 and 5 together,1,10.0,102,Fear,Fear,0.0
+4 and 5 together,1,10.0,103,Fear,Fear,0.0
+4 and 5 together,1,10.0,104,Fear,Fear,0.0
+4 and 5 together,1,10.0,105,Fear,Fear,0.0
+4 and 5 together,1,10.0,106,Fear,Fear,0.0
+4 and 5 together,1,10.0,107,Fear,Fear,0.0
+4 and 5 together,1,10.0,108,Fear,Fear,0.0
+4 and 5 together,1,10.0,109,Fear,Fear,0.0
+4 and 5 together,1,10.0,110,Fear,Fear,0.0
+4 and 5 together,2,3.0,101,Fear,Fear,0.0
+4 and 5 together,2,3.0,102,Fear,Fear,0.0
+4 and 5 together,2,3.0,103,Fear,Fear,0.0
+4 and 5 together,2,3.0,104,Fear,Fear,0.0
+4 and 5 together,2,3.0,105,Fear,Fear,0.0
+4 and 5 together,2,3.0,106,Fear,Fear,0.0
+4 and 5 together,2,3.0,107,Fear,Fear,0.0
+4 and 5 together,2,3.0,108,Fear,Fear,0.0
+4 and 5 together,2,3.0,109,Fear,Fear,0.0
+4 and 5 together,2,3.0,110,Fear,Fear,0.0
+4 and 5 together,2,6.0,101,No-Fear,Fear,2.234844890405234
+4 and 5 together,2,6.0,102,No-Fear,Fear,2.2599611568280378
+4 and 5 together,2,6.0,103,Fear,Fear,2.245184483543066
+4 and 5 together,2,6.0,104,Fear,Fear,2.2504815211342737
+4 and 5 together,2,6.0,105,Fear,Fear,2.247542396522203
+4 and 5 together,2,6.0,106,Fear,Fear,2.250389269819452
+4 and 5 together,2,6.0,107,Fear,Fear,2.238584008831317
+4 and 5 together,2,6.0,108,Fear,Fear,2.2585284171732423
+4 and 5 together,2,6.0,109,Fear,Fear,2.258354913483179
+4 and 5 together,2,6.0,110,Fear,Fear,2.241754962079708
+4 and 5 together,2,10.0,101,No-Fear,Fear,2.177494710703837
+4 and 5 together,2,10.0,102,No-Fear,Fear,2.2185223154450107
+4 and 5 together,2,10.0,103,No-Fear,Fear,2.215909363709694
+4 and 5 together,2,10.0,104,No-Fear,Fear,2.197455823274218
+4 and 5 together,2,10.0,105,No-Fear,Fear,2.193019724280515
+4 and 5 together,2,10.0,106,No-Fear,Fear,2.2006849656788914
+4 and 5 together,2,10.0,107,No-Fear,Fear,2.178964378785719
+4 and 5 together,2,10.0,108,No-Fear,Fear,2.2121692022500827
+4 and 5 together,2,10.0,109,No-Fear,Fear,2.2101141783204903
+4 and 5 together,2,10.0,110,No-Fear,Fear,2.1798701013522925
+4 and 5 together,3,3.0,101,No-Fear,Fear,2.1656704458569753
+4 and 5 together,3,3.0,102,Fear,Fear,2.180551264776389
+4 and 5 together,3,3.0,103,Fear,Fear,2.170047416604564
+4 and 5 together,3,3.0,104,Fear,Fear,2.172630971363729
+4 and 5 together,3,3.0,105,Fear,Fear,2.1709999431613793
+4 and 5 together,3,3.0,106,Fear,Fear,2.173480525003762
+4 and 5 together,3,3.0,107,Fear,Fear,2.167108003831369
+4 and 5 together,3,3.0,108,No-Fear,Fear,2.178684768125559
+4 and 5 together,3,3.0,109,Fear,Fear,2.177692267968611
+4 and 5 together,3,3.0,110,Fear,Fear,2.167547152506659
+4 and 5 together,3,6.0,101,Fear,No-Fear,0.0
+4 and 5 together,3,6.0,102,Fear,No-Fear,0.0
+4 and 5 together,3,6.0,103,Fear,No-Fear,0.0
+4 and 5 together,3,6.0,104,Fear,No-Fear,0.0
+4 and 5 together,3,6.0,105,Fear,No-Fear,0.0
+4 and 5 together,3,6.0,106,Fear,No-Fear,0.0
+4 and 5 together,3,6.0,107,Fear,No-Fear,0.0
+4 and 5 together,3,6.0,108,Fear,No-Fear,0.0
+4 and 5 together,3,6.0,109,Fear,No-Fear,0.0
+4 and 5 together,3,6.0,110,Fear,No-Fear,0.0
+4 and 5 together,3,10.0,101,Fear,No-Fear,0.0
+4 and 5 together,3,10.0,102,Fear,No-Fear,0.0
+4 and 5 together,3,10.0,103,Fear,No-Fear,0.0
+4 and 5 together,3,10.0,104,Fear,No-Fear,0.0
+4 and 5 together,3,10.0,105,Fear,No-Fear,0.0
+4 and 5 together,3,10.0,106,Fear,No-Fear,0.0
+4 and 5 together,3,10.0,107,Fear,No-Fear,0.0
+4 and 5 together,3,10.0,108,Fear,No-Fear,0.0
+4 and 5 together,3,10.0,109,Fear,No-Fear,0.0
+4 and 5 together,3,10.0,110,Fear,No-Fear,0.0
+4 and 5 together,4,3.0,101,Fear,No-Fear,0.0
+4 and 5 together,4,3.0,102,Fear,No-Fear,0.0
+4 and 5 together,4,3.0,103,Fear,No-Fear,0.0
+4 and 5 together,4,3.0,104,Fear,No-Fear,0.0
+4 and 5 together,4,3.0,105,Fear,No-Fear,0.0
+4 and 5 together,4,3.0,106,Fear,No-Fear,0.0
+4 and 5 together,4,3.0,107,Fear,No-Fear,0.0
+4 and 5 together,4,3.0,108,Fear,No-Fear,0.0
+4 and 5 together,4,3.0,109,Fear,No-Fear,0.0
+4 and 5 together,4,3.0,110,Fear,No-Fear,0.0
+4 and 5 together,4,6.0,101,Fear,No-Fear,0.0
+4 and 5 together,4,6.0,102,Fear,No-Fear,0.0
+4 and 5 together,4,6.0,103,Fear,No-Fear,0.0
+4 and 5 together,4,6.0,104,Fear,No-Fear,0.0
+4 and 5 together,4,6.0,105,Fear,No-Fear,0.0
+4 and 5 together,4,6.0,106,Fear,No-Fear,0.0
+4 and 5 together,4,6.0,107,Fear,No-Fear,0.0
+4 and 5 together,4,6.0,108,Fear,No-Fear,0.0
+4 and 5 together,4,6.0,109,Fear,No-Fear,0.0
+4 and 5 together,4,6.0,110,Fear,No-Fear,0.0
+4 and 5 together,4,10.0,101,Fear,No-Fear,0.0
+4 and 5 together,4,10.0,102,Fear,No-Fear,0.0
+4 and 5 together,4,10.0,103,Fear,No-Fear,0.0
+4 and 5 together,4,10.0,104,Fear,No-Fear,0.0
+4 and 5 together,4,10.0,105,Fear,No-Fear,0.0
+4 and 5 together,4,10.0,106,Fear,No-Fear,0.0
+4 and 5 together,4,10.0,107,Fear,No-Fear,0.0
+4 and 5 together,4,10.0,108,Fear,No-Fear,0.0
+4 and 5 together,4,10.0,109,Fear,No-Fear,0.0
+4 and 5 together,4,10.0,110,Fear,No-Fear,0.0
+4 and 5 together,5,3.0,101,Fear,No-Fear,0.0
+4 and 5 together,5,3.0,102,Fear,No-Fear,0.0
+4 and 5 together,5,3.0,103,Fear,No-Fear,0.0
+4 and 5 together,5,3.0,104,Fear,No-Fear,0.0
+4 and 5 together,5,3.0,105,Fear,No-Fear,0.0
+4 and 5 together,5,3.0,106,Fear,No-Fear,0.0
+4 and 5 together,5,3.0,107,Fear,No-Fear,0.0
+4 and 5 together,5,3.0,108,Fear,No-Fear,0.0
+4 and 5 together,5,3.0,109,Fear,No-Fear,0.0
+4 and 5 together,5,3.0,110,Fear,No-Fear,0.0
+4 and 5 together,5,6.0,101,Fear,No-Fear,0.0
+4 and 5 together,5,6.0,102,Fear,No-Fear,0.0
+4 and 5 together,5,6.0,103,Fear,No-Fear,0.0
+4 and 5 together,5,6.0,104,Fear,No-Fear,0.0
+4 and 5 together,5,6.0,105,Fear,No-Fear,0.0
+4 and 5 together,5,6.0,106,Fear,No-Fear,0.0
+4 and 5 together,5,6.0,107,Fear,No-Fear,0.0
+4 and 5 together,5,6.0,108,Fear,No-Fear,0.0
+4 and 5 together,5,6.0,109,Fear,No-Fear,0.0
+4 and 5 together,5,6.0,110,Fear,No-Fear,0.0
+4 and 5 together,5,10.0,101,Fear,No-Fear,0.0
+4 and 5 together,5,10.0,102,Fear,No-Fear,0.0
+4 and 5 together,5,10.0,103,Fear,No-Fear,0.0
+4 and 5 together,5,10.0,104,Fear,No-Fear,0.0
+4 and 5 together,5,10.0,105,Fear,No-Fear,0.0
+4 and 5 together,5,10.0,106,Fear,No-Fear,0.0
+4 and 5 together,5,10.0,107,Fear,No-Fear,0.0
+4 and 5 together,5,10.0,108,Fear,No-Fear,0.0
+4 and 5 together,5,10.0,109,Fear,No-Fear,0.0
+4 and 5 together,5,10.0,110,Fear,No-Fear,0.0
+4 and 5 together,6,3.0,101,Fear,No-Fear,0.0
+4 and 5 together,6,3.0,102,Fear,No-Fear,0.0
+4 and 5 together,6,3.0,103,Fear,No-Fear,0.0
+4 and 5 together,6,3.0,104,Fear,No-Fear,0.0
+4 and 5 together,6,3.0,105,Fear,No-Fear,0.0
+4 and 5 together,6,3.0,106,Fear,No-Fear,0.0
+4 and 5 together,6,3.0,107,Fear,No-Fear,0.0
+4 and 5 together,6,3.0,108,Fear,No-Fear,0.0
+4 and 5 together,6,3.0,109,Fear,No-Fear,0.0
+4 and 5 together,6,3.0,110,Fear,No-Fear,0.0
+4 and 5 together,6,6.0,101,Fear,No-Fear,0.0
+4 and 5 together,6,6.0,102,Fear,No-Fear,0.0
+4 and 5 together,6,6.0,103,Fear,No-Fear,0.0
+4 and 5 together,6,6.0,104,Fear,No-Fear,0.0
+4 and 5 together,6,6.0,105,Fear,No-Fear,0.0
+4 and 5 together,6,6.0,106,Fear,No-Fear,0.0
+4 and 5 together,6,6.0,107,Fear,No-Fear,0.0
+4 and 5 together,6,6.0,108,Fear,No-Fear,0.0
+4 and 5 together,6,6.0,109,Fear,No-Fear,0.0
+4 and 5 together,6,6.0,110,Fear,No-Fear,0.0
+4 and 5 together,6,10.0,101,Fear,No-Fear,0.0
+4 and 5 together,6,10.0,102,Fear,No-Fear,0.0
+4 and 5 together,6,10.0,103,Fear,No-Fear,0.0
+4 and 5 together,6,10.0,104,Fear,No-Fear,0.0
+4 and 5 together,6,10.0,105,Fear,No-Fear,0.0
+4 and 5 together,6,10.0,106,Fear,No-Fear,0.0
+4 and 5 together,6,10.0,107,Fear,No-Fear,0.0
+4 and 5 together,6,10.0,108,Fear,No-Fear,0.0
+4 and 5 together,6,10.0,109,Fear,No-Fear,0.0
+4 and 5 together,6,10.0,110,Fear,No-Fear,0.0
+4 and 5 together,8,3.0,101,Fear,No-Fear,0.0
+4 and 5 together,8,3.0,102,Fear,No-Fear,0.0
+4 and 5 together,8,3.0,103,Fear,No-Fear,0.0
+4 and 5 together,8,3.0,104,Fear,No-Fear,0.0
+4 and 5 together,8,3.0,105,Fear,No-Fear,0.0
+4 and 5 together,8,3.0,106,Fear,No-Fear,0.0
+4 and 5 together,8,3.0,107,Fear,No-Fear,0.0
+4 and 5 together,8,3.0,108,Fear,No-Fear,0.0
+4 and 5 together,8,3.0,109,Fear,No-Fear,0.0
+4 and 5 together,8,3.0,110,Fear,No-Fear,0.0
+4 and 5 together,8,6.0,101,Fear,No-Fear,0.0
+4 and 5 together,8,6.0,102,Fear,No-Fear,0.0
+4 and 5 together,8,6.0,103,Fear,No-Fear,0.0
+4 and 5 together,8,6.0,104,Fear,No-Fear,0.0
+4 and 5 together,8,6.0,105,Fear,No-Fear,0.0
+4 and 5 together,8,6.0,106,Fear,No-Fear,0.0
+4 and 5 together,8,6.0,107,Fear,No-Fear,0.0
+4 and 5 together,8,6.0,108,Fear,No-Fear,0.0
+4 and 5 together,8,6.0,109,Fear,No-Fear,0.0
+4 and 5 together,8,6.0,110,Fear,No-Fear,0.0
+4 and 5 together,8,10.0,101,Fear,No-Fear,0.0
+4 and 5 together,8,10.0,102,Fear,No-Fear,0.0
+4 and 5 together,8,10.0,103,Fear,No-Fear,0.0
+4 and 5 together,8,10.0,104,Fear,No-Fear,0.0
+4 and 5 together,8,10.0,105,Fear,No-Fear,0.0
+4 and 5 together,8,10.0,106,Fear,No-Fear,0.0
+4 and 5 together,8,10.0,107,Fear,No-Fear,0.0
+4 and 5 together,8,10.0,108,Fear,No-Fear,0.0
+4 and 5 together,8,10.0,109,Fear,No-Fear,0.0
+4 and 5 together,8,10.0,110,Fear,No-Fear,0.0

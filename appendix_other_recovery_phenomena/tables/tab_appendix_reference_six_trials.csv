@@ -1,0 +1,15 @@
+name,expected,3.0,6.0,20.0
+Renewal,Fear,FFFFnn,FFFFnn,FFFnnn
+SR short,No-Fear,nnnnnn,nnnnnn,nnnnnn
+SR long,Fear,FFFFFF,FFFFFF,FFFFFF
+MS short,No-Fear,nnnnnn,nnnnnn,FFFnnn
+MS long,Fear,FFFFnn,FFFFnn,FFFnnn
+ABA,Fear,FFFFnn,FFFFnn,FFFnnn
+ABB,No-Fear,nnnnnn,nnnnnn,nnnnnn
+ABC,Fear,FFnnnn,FFnnnn,FFnnnn
+AAB,Fear,FFFnnn,FFnnnn,FFnnnn
+AAA,No-Fear,nnnnnn,nnnnnn,nnnnnn
+reinst_B5,Fear,FFFFFF,FFFFFF (7) / FFFFFn (3),FFFFFF (6) / FFnnnn (2) / Fnnnnn (1) / FFFFnn (1)
+reinst_A5,No-Fear,nnnnnn,nnnnnn,nnnnnn
+reinst_A3,No-Fear,nnnnnn,nnnnnn,nnnnnn
+reinst_ctrl,No-Fear,nnnnnn,nnnnnn,nnnnnn

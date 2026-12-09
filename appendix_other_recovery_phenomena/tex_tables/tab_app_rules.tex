@@ -1,0 +1,47 @@
+% Marks of this table. They need \usepackage{pifont} in the preamble (xcolor is already loaded).
+\definecolor{trialpass}{HTML}{2C6A46}
+\definecolor{trialfail}{HTML}{A33B35}
+\DeclareRobustCommand{\fearmark}{\makebox[.78em]{$\bullet$}}
+\DeclareRobustCommand{\nofearmark}{\makebox[.78em]{$\circ$}}
+\DeclareRobustCommand{\testpass}{\textcolor{trialpass}{\ding{51}}}
+\DeclareRobustCommand{\testfail}{\textcolor{trialfail}{\ding{55}}}
+% #1: the scored (first) trial, #2: the trials that follow, #3: \testpass or \testfail
+\DeclareRobustCommand{\trialresult}[3]{\makebox[5.05em][l]{#1\hspace{.25em}#2}\hspace{.30em}\makebox[.9em][c]{#3}}
+\begin{table}[H]
+\centering
+\caption{\rev{Outcomes of the 16 tests under the fixed bump of the main text, the proportional bump with the symmetric links of the main text, and under graded inhibition, without links and with asymmetric links (Section~\ref{app:ext:links}). Each configuration is run at its own retrieval sharpness $\beta$. The first seven tests are those of the main text. \fearmark~Fear and \nofearmark~No-Fear mark the outcomes of the first six successive test trials (the first one is scored). Instead, for acquisition and extinction, the retained outcome is that of the last trial of the phase (what the model ended up learning). \testpass~Expected outcome matched; \testfail~expected outcome not matched.}}
+\label{tab:app:rules}
+\small
+\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{0.75}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{} l l c c c c @{}}
+\toprule
+ & & Fixed bump & Proportional bump & \multicolumn{2}{c}{Graded inhibition} \\
+\cmidrule(lr){5-6}
+ & & Main text & Symmetric links & No links & Asymmetric links \\
+Test & Expected & $\beta = 1$ & $\beta = 6$ & $\beta = 3$ & $\beta = 3$ \\
+\midrule
+Acquisition & Fear & \trialresult{\fearmark}{}{\testpass} & \trialresult{\fearmark}{}{\testpass} & \trialresult{\fearmark}{}{\testpass} & \trialresult{\fearmark}{}{\testpass} \\
+Extinction & No-Fear & \trialresult{\nofearmark}{}{\testpass} & \trialresult{\nofearmark}{}{\testpass} & \trialresult{\nofearmark}{}{\testpass} & \trialresult{\nofearmark}{}{\testpass} \\
+Renewal & Fear & \trialresult{\fearmark}{\nofearmark\nofearmark\nofearmark\nofearmark\nofearmark}{\testpass} & \trialresult{\fearmark}{\nofearmark\nofearmark\nofearmark\nofearmark\nofearmark}{\testpass} & \trialresult{\fearmark}{\fearmark\fearmark\fearmark\nofearmark\nofearmark}{\testpass} & \trialresult{\fearmark}{\fearmark\fearmark\fearmark\nofearmark\nofearmark}{\testpass} \\
+SR short & No-Fear & \trialresult{\nofearmark}{\nofearmark\nofearmark\nofearmark\nofearmark\nofearmark}{\testpass} & \trialresult{\nofearmark}{\nofearmark\nofearmark\nofearmark\nofearmark\nofearmark}{\testpass} & \trialresult{\nofearmark}{\nofearmark\nofearmark\nofearmark\nofearmark\nofearmark}{\testpass} & \trialresult{\nofearmark}{\nofearmark\nofearmark\nofearmark\nofearmark\nofearmark}{\testpass} \\
+SR long & Fear & \trialresult{\fearmark}{\nofearmark\nofearmark\nofearmark\nofearmark\nofearmark}{\testpass} & \trialresult{\fearmark}{\nofearmark\nofearmark\nofearmark\nofearmark\nofearmark}{\testpass} & \trialresult{\fearmark}{\fearmark\fearmark\fearmark\fearmark\fearmark}{\testpass} & \trialresult{\fearmark}{\fearmark\fearmark\fearmark\fearmark\fearmark}{\testpass} \\
+Monfils-Schiller short & No-Fear & \trialresult{\nofearmark}{\nofearmark\nofearmark\nofearmark\nofearmark\nofearmark}{\testpass} & \trialresult{\nofearmark}{\nofearmark\nofearmark\nofearmark\nofearmark\nofearmark}{\testpass} & \trialresult{\fearmark}{\fearmark\fearmark\fearmark\nofearmark\nofearmark}{\testfail} & \trialresult{\nofearmark}{\nofearmark\nofearmark\nofearmark\nofearmark\nofearmark}{\testpass} \\
+Monfils-Schiller long & Fear & \trialresult{\fearmark}{\nofearmark\nofearmark\nofearmark\nofearmark\nofearmark}{\testpass} & \trialresult{\fearmark}{\nofearmark\nofearmark\nofearmark\nofearmark\nofearmark}{\testpass} & \trialresult{\fearmark}{\fearmark\fearmark\fearmark\nofearmark\nofearmark}{\testpass} & \trialresult{\fearmark}{\fearmark\fearmark\fearmark\nofearmark\nofearmark}{\testpass} \\
+\midrule
+ABA & Fear & \trialresult{\fearmark}{\nofearmark\nofearmark\nofearmark\nofearmark\nofearmark}{\testpass} & \trialresult{\fearmark}{\nofearmark\nofearmark\nofearmark\nofearmark\nofearmark}{\testpass} & \trialresult{\fearmark}{\fearmark\fearmark\fearmark\nofearmark\nofearmark}{\testpass} & \trialresult{\fearmark}{\fearmark\fearmark\fearmark\nofearmark\nofearmark}{\testpass} \\
+ABB & No-Fear & \trialresult{\nofearmark}{\nofearmark\nofearmark\nofearmark\nofearmark\nofearmark}{\testpass} & \trialresult{\nofearmark}{\nofearmark\nofearmark\nofearmark\nofearmark\nofearmark}{\testpass} & \trialresult{\nofearmark}{\nofearmark\nofearmark\nofearmark\nofearmark\nofearmark}{\testpass} & \trialresult{\nofearmark}{\nofearmark\nofearmark\nofearmark\nofearmark\nofearmark}{\testpass} \\
+ABC & Fear & \trialresult{\nofearmark}{\nofearmark\nofearmark\nofearmark\nofearmark\nofearmark}{\testfail} & \trialresult{\fearmark}{\fearmark\fearmark\fearmark\fearmark\fearmark}{\testpass} & \trialresult{\fearmark}{\fearmark\nofearmark\nofearmark\nofearmark\nofearmark}{\testpass} & \trialresult{\fearmark}{\fearmark\nofearmark\nofearmark\nofearmark\nofearmark}{\testpass} \\
+AAB & Fear & \trialresult{\fearmark}{\fearmark\fearmark\fearmark\fearmark\fearmark}{\testpass} & \trialresult{\fearmark}{\fearmark\fearmark\fearmark\fearmark\fearmark}{\testpass} & \trialresult{\fearmark}{\fearmark\fearmark\nofearmark\nofearmark\nofearmark}{\testpass} & \trialresult{\fearmark}{\fearmark\fearmark\nofearmark\nofearmark\nofearmark}{\testpass} \\
+AAA & No-Fear & \trialresult{\fearmark}{\fearmark\fearmark\fearmark\fearmark\fearmark}{\testfail} & \trialresult{\nofearmark}{\nofearmark\nofearmark\nofearmark\nofearmark\nofearmark}{\testpass} & \trialresult{\nofearmark}{\nofearmark\nofearmark\nofearmark\nofearmark\nofearmark}{\testpass} & \trialresult{\nofearmark}{\nofearmark\nofearmark\nofearmark\nofearmark\nofearmark}{\testpass} \\
+Reinstatement, 5 shocks in B & Fear & \trialresult{\nofearmark}{\fearmark\fearmark\fearmark\fearmark\fearmark}{\testfail} & \trialresult{\fearmark}{\fearmark\fearmark\fearmark\fearmark\fearmark}{\testpass} & \trialresult{\fearmark}{\nofearmark\nofearmark\nofearmark\nofearmark\nofearmark}{\testpass} & \trialresult{\fearmark}{\fearmark\fearmark\fearmark\fearmark\fearmark}{\testpass} \\
+Reinstatement, 5 shocks in A & No-Fear & \trialresult{\fearmark}{\fearmark\fearmark\fearmark\fearmark\fearmark}{\testfail} & \trialresult{\nofearmark}{\nofearmark\nofearmark\nofearmark\nofearmark\nofearmark}{\testpass} & \trialresult{\nofearmark}{\nofearmark\nofearmark\nofearmark\nofearmark\nofearmark}{\testpass} & \trialresult{\nofearmark}{\nofearmark\nofearmark\nofearmark\nofearmark\nofearmark}{\testpass} \\
+Reinstatement, 3 shocks in A & No-Fear & \trialresult{\fearmark}{\fearmark\fearmark\fearmark\fearmark\fearmark}{\testfail} & \trialresult{\nofearmark}{\nofearmark\nofearmark\nofearmark\nofearmark\nofearmark}{\testpass} & \trialresult{\nofearmark}{\nofearmark\nofearmark\nofearmark\nofearmark\nofearmark}{\testpass} & \trialresult{\nofearmark}{\nofearmark\nofearmark\nofearmark\nofearmark\nofearmark}{\testpass} \\
+Reinstatement, no shock & No-Fear & \trialresult{\nofearmark}{\nofearmark\nofearmark\nofearmark\nofearmark\nofearmark}{\testpass} & \trialresult{\nofearmark}{\nofearmark\nofearmark\nofearmark\nofearmark\nofearmark}{\testpass} & \trialresult{\nofearmark}{\nofearmark\nofearmark\nofearmark\nofearmark\nofearmark}{\testpass} & \trialresult{\nofearmark}{\nofearmark\nofearmark\nofearmark\nofearmark\nofearmark}{\testpass} \\
+\midrule
+\textbf{Tests passed (of 16)} & & \textbf{11} & \textbf{16} & \textbf{15} & \textbf{16} \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

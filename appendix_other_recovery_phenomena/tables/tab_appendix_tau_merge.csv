@@ -1,0 +1,9 @@
+tau_merge,tests passed (of 16),runs with all 16,failed tests (runs)
+0.5,13,0 of 10,"AAA (10), ABC (10), reinst_B5 (10)"
+0.6,15,0 of 10,MS short (10)
+0.7,16,10 of 10,none
+0.75,16,10 of 10,none
+0.8,16,10 of 10,none
+0.85,10,0 of 10,"AAA (10), ABB (10), MS short (10), SR short (10), reinst_A5 (10), reinst_ctrl (10)"
+0.9,14,0 of 10,"MS short (10), reinst_A5 (10)"
+0.95,13,0 of 10,"AAB (10), ABC (10), reinst_B5 (10)"

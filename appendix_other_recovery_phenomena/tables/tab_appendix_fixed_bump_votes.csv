@@ -1,0 +1,17 @@
+name,expected,response,lead_min,lead_max
+Acq,Fear,Fear,1.0,1.0
+Ext,No-Fear,No-Fear,-0.1536,-0.1536
+Renewal,Fear,Fear,0.005,0.0067
+SR short,No-Fear,No-Fear,-0.017,-0.0152
+SR long,Fear,Fear,0.3173,0.3182
+MS short,No-Fear,No-Fear,-0.0029,-0.0022
+MS long,Fear,Fear,0.0051,0.0063
+ABA,Fear,Fear,0.0048,0.0062
+ABB,No-Fear,No-Fear,-0.0172,-0.0157
+ABC,Fear,No-Fear,-0.0053,-0.0042
+AAB,Fear,Fear,0.0,0.0
+AAA,No-Fear,Fear,0.0,0.0
+reinst_B5,Fear,No-Fear,-0.0043,-0.003
+reinst_A5,No-Fear,Fear,0.0002,0.0015
+reinst_A3,No-Fear,Fear,0.0002,0.0015
+reinst_ctrl,No-Fear,No-Fear,-0.0172,-0.0157

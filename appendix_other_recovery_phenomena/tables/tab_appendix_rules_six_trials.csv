@@ -1,0 +1,15 @@
+name,expected,fixed bump (main text),"proportional bump, main-text links","graded inhibition, no links","graded inhibition, links after fear (reference)"
+Renewal,Fear,Fnnnnn,Fnnnnn,FFFFnn,FFFFnn
+SR short,No-Fear,nnnnnn,nnnnnn,nnnnnn,nnnnnn
+SR long,Fear,Fnnnnn,Fnnnnn,FFFFFF,FFFFFF
+MS short,No-Fear,nnnnnn,nnnnnn,FFFFnn,nnnnnn
+MS long,Fear,Fnnnnn,Fnnnnn,FFFFnn,FFFFnn
+ABA,Fear,Fnnnnn,Fnnnnn,FFFFnn,FFFFnn
+ABB,No-Fear,nnnnnn,nnnnnn,nnnnnn,nnnnnn
+ABC,Fear,nnnnnn,FFFFFF,FFnnnn,FFnnnn
+AAB,Fear,FFFFFF,FFFFFF,FFFnnn,FFFnnn
+AAA,No-Fear,FFFFFF,nnnnnn,nnnnnn,nnnnnn
+reinst_B5,Fear,nFFFFF,FFFFFF,Fnnnnn,FFFFFF
+reinst_A5,No-Fear,FFFFFF,nnnnnn,nnnnnn,nnnnnn
+reinst_A3,No-Fear,FFFFFF,nnnnnn,nnnnnn,nnnnnn
+reinst_ctrl,No-Fear,nnnnnn,nnnnnn,nnnnnn,nnnnnn

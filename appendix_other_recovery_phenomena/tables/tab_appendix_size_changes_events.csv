@@ -1,0 +1,23 @@
+,,events_at_test,events_at_test,events_at_test,events_at_test,link_from_acquisition_event,link_from_acquisition_event,link_from_acquisition_event,link_from_acquisition_event
+design,,AAA,AAB,ABA,ABC,AAA,AAB,ABA,ABC
+change,beta,,,,,,,,
+reference,2.5,2,3,3,4,0.00,0.00,0.00,0.00
+reference,3.0,2,3,3,4,0.00,0.00,0.00,0.00
+reference,4.0,2,3,3,4,0.00,0.00,0.00,0.00
+reference,6.0,2,3,3,4,0.00,0.00,0.00,0.00
+reference,10.0,2,3,3,4,0.00,0.00,0.00,0.00
+4. outcome in the memory of the trial,2.5,2,3,2,3,0.00,0.00,0.00,0.00
+4. outcome in the memory of the trial,3.0,2,3,2,3,0.00,0.00,0.00,0.00
+4. outcome in the memory of the trial,4.0,2,3,2,3,0.00,0.00,0.00,0.00
+4. outcome in the memory of the trial,6.0,2,3,2,3,0.00,0.00,0.00,0.00
+4. outcome in the memory of the trial,10.0,2,3,2,3,0.00,0.00,0.00,0.00
+5. link during trials,2.5,2,3,3,4,0.22,0.22,0.00,0.00
+5. link during trials,3.0,2,3,3,4,0.23,0.23,0.00,0.00
+5. link during trials,4.0,2,3,3,4,0.25,0.25,0.00,0.00
+5. link during trials,6.0,2,3,3,4,0.28,0.28,0.00,0.00
+5. link during trials,10.0,2,3,3,4,0.29,0.29,0.00,0.00
+4 and 5 together,2.5,2,3,2,3,0.22,0.22,0.00,0.00
+4 and 5 together,3.0,2,3,2,3,0.23,0.23,0.00,0.00
+4 and 5 together,4.0,2,3,2,3,0.25,0.25,0.00,0.00
+4 and 5 together,6.0,2,3,2,3,0.28,0.28,0.00,0.00
+4 and 5 together,10.0,2,3,2,3,0.29,0.29,0.00,0.00

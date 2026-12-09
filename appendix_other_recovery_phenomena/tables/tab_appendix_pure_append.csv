@@ -1,0 +1,13 @@
+config,beta,tests passed (of 16),runs with all 16,failed tests (runs)
+reference,2.5,16,10 of 10,none
+reference,3.0,16,10 of 10,none
+reference,6.0,16,10 of 10,none
+reference,10.0,16,10 of 10,none
+CS pathway off,2.5,9,0 of 10,"AAB (10), ABA (10), ABC (10), MS long (10), Renewal (10), SR long (10), reinst_B5 (10)"
+CS pathway off,3.0,9,0 of 10,"AAB (10), ABA (10), ABC (10), MS long (10), Renewal (10), SR long (10), reinst_B5 (10)"
+CS pathway off,6.0,8 to 9,0 of 10,"AAB (10), ABA (10), ABC (10), MS long (10), MS short (4), Renewal (10), SR long (10), reinst_B5 (10)"
+CS pathway off,10.0,11,0 of 10,"AAB (10), ABC (10), MS short (10), SR long (10), reinst_B5 (10)"
+lability on,2.5,10,0 of 10,"AAB (10), ABA (10), ABC (10), MS long (10), Renewal (10), SR long (10)"
+lability on,3.0,10,0 of 10,"AAB (10), ABA (10), ABC (10), MS long (10), Renewal (10), SR long (10)"
+lability on,6.0,12,0 of 10,"AAB (10), ABC (10), SR long (10), reinst_B5 (10)"
+lability on,10.0,11,0 of 10,"AAB (10), ABC (10), MS short (10), SR long (10), reinst_B5 (10)"

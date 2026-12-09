@@ -1,0 +1,33 @@
+change,retrieval_presentations,beta,tests passed (of 16),runs with all 16,failed tests (runs),first 10 extinction trials
+reference,3,2.5,16,10 of 10,none,FFFFFnnnnn
+reference,3,3.0,16,10 of 10,none,FFFFFnnnnn
+reference,3,6.0,16,10 of 10,none,FFFFnnnnnn
+reference,3,10.0,16,10 of 10,none,FFFFnnnnnn
+reference,1,2.5,15,0 of 10,MS short (10),FFFFFnnnnn
+reference,1,3.0,15,0 of 10,MS short (10),FFFFFnnnnn
+reference,1,6.0,15,0 of 10,MS short (10),FFFFnnnnnn
+reference,1,10.0,15,0 of 10,MS short (10),FFFFnnnnnn
+4. outcome in the memory of the trial,3,2.5,15,0 of 10,MS long (10),FFFnnnnnnn
+4. outcome in the memory of the trial,3,3.0,15,0 of 10,MS long (10),FFFnnnnnnn
+4. outcome in the memory of the trial,3,6.0,15,0 of 10,MS short (10),FFnnnnnnnn
+4. outcome in the memory of the trial,3,10.0,15,0 of 10,MS short (10),FFnnnnnnnn
+4. outcome in the memory of the trial,1,2.5,16,10 of 10,none,FFFnnnnnnn
+4. outcome in the memory of the trial,1,3.0,16,10 of 10,none,FFFnnnnnnn
+4. outcome in the memory of the trial,1,6.0,16,10 of 10,none,FFnnnnnnnn
+4. outcome in the memory of the trial,1,10.0,16,10 of 10,none,FFnnnnnnnn
+5. link during trials,3,2.5,16,10 of 10,none,FFFFFnnnnn
+5. link during trials,3,3.0,16,10 of 10,none,FFFFFnnnnn
+5. link during trials,3,6.0,16,10 of 10,none,FFFFnnnnnn
+5. link during trials,3,10.0,16,10 of 10,none,FFFFnnnnnn
+5. link during trials,1,2.5,15,0 of 10,MS short (10),FFFFFnnnnn
+5. link during trials,1,3.0,15,0 of 10,MS short (10),FFFFFnnnnn
+5. link during trials,1,6.0,15,0 of 10,MS short (10),FFFFnnnnnn
+5. link during trials,1,10.0,15,0 of 10,MS short (10),FFFFnnnnnn
+4 and 5 together,3,2.5,15,0 of 10,MS long (10),FFFnnnnnnn
+4 and 5 together,3,3.0,15,0 of 10,MS long (10),FFFnnnnnnn
+4 and 5 together,3,6.0,15,0 of 10,MS short (10),FFnnnnnnnn
+4 and 5 together,3,10.0,15,0 of 10,MS short (10),FFnnnnnnnn
+4 and 5 together,1,2.5,16,10 of 10,none,FFFnnnnnnn
+4 and 5 together,1,3.0,16,10 of 10,none,FFFnnnnnnn
+4 and 5 together,1,6.0,16,10 of 10,none,FFnnnnnnnn
+4 and 5 together,1,10.0,16,10 of 10,none,FFnnnnnnnn

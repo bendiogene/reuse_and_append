@@ -1,0 +1,22 @@
+beta,"runs with all tests: proportional bump, main-text links",runs with all tests: no links,runs with all tests: reference,"runs with all tests: graded inhibition, main-text links","failed: proportional bump, main-text links",failed: no links,failed: reference,"failed: graded inhibition, main-text links"
+1.0,0,0,0,0,"AAB (10), ABC (10), reinst_A3 (10), reinst_A5 (10), reinst_B5 (10)","MS short (10), reinst_B5 (10)",reinst_B5 (10),"ABC (10), reinst_A3 (10), reinst_A5 (10), reinst_B5 (10)"
+1.5,0,0,0,0,"AAB (10), ABC (10), reinst_A3 (10), reinst_A5 (10), reinst_B5 (10)","MS short (10), reinst_B5 (10)",reinst_B5 (10),"AAA (10), reinst_A3 (10), reinst_A5 (10), reinst_B5 (10)"
+2.0,0,0,0,0,"AAB (10), ABC (10), reinst_A3 (8), reinst_A5 (8), reinst_B5 (10)","MS short (10), reinst_B5 (10)",reinst_B5 (10),"AAA (10), reinst_A3 (8), reinst_A5 (8), reinst_B5 (10)"
+2.1,0,0,6,0,"AAB (10), ABC (10), reinst_A3 (7), reinst_A5 (7), reinst_B5 (10)","MS short (10), reinst_B5 (10)",reinst_B5 (4),"AAA (10), reinst_A3 (7), reinst_A5 (7), reinst_B5 (10)"
+2.2,0,0,4,0,"AAB (10), ABC (10), reinst_A3 (7), reinst_A5 (7), reinst_B5 (10)",MS short (10),reinst_B5 (6),"AAA (10), reinst_A3 (7), reinst_A5 (7), reinst_B5 (10)"
+2.3,0,0,0,0,"AAB (10), ABC (10), reinst_A3 (6), reinst_A5 (6), reinst_B5 (10)",MS short (10),reinst_B5 (10),"AAA (10), reinst_A3 (6), reinst_A5 (6), reinst_B5 (10)"
+2.4,0,0,10,0,"AAB (10), ABC (10), reinst_A3 (6), reinst_A5 (6), reinst_B5 (10)",MS short (10),none,"AAA (10), reinst_A3 (6), reinst_A5 (6), reinst_B5 (10)"
+2.5,0,0,10,0,"AAB (10), ABC (10), reinst_A3 (6), reinst_A5 (6), reinst_B5 (10)",MS short (10),none,"AAA (10), reinst_A3 (6), reinst_A5 (6), reinst_B5 (10)"
+3.0,0,0,10,0,"AAB (10), ABC (10), reinst_A3 (3), reinst_A5 (3), reinst_B5 (10)",MS short (10),none,"AAA (10), reinst_A3 (3), reinst_A5 (3), reinst_B5 (10)"
+3.5,0,0,10,0,"AAB (10), ABC (10), reinst_A3 (2), reinst_A5 (2), reinst_B5 (10)",MS short (10),none,"AAA (10), reinst_A3 (2), reinst_A5 (2), reinst_B5 (10)"
+4.0,9,0,10,0,"reinst_A3 (1), reinst_A5 (1)","MS short (10), reinst_B5 (10)",none,"AAA (10), reinst_A3 (1), reinst_A5 (1)"
+5.0,10,0,10,0,none,"MS short (10), reinst_B5 (10)",none,AAA (10)
+6.0,10,0,10,0,none,"MS short (10), reinst_B5 (10)",none,AAA (10)
+8.0,10,0,10,0,none,"MS short (10), reinst_B5 (10)",none,AAA (10)
+10.0,6,0,10,0,reinst_B5 (4),"MS short (10), reinst_B5 (10)",none,AAA (10)
+12.0,2,0,9,0,reinst_B5 (8),"MS short (10), reinst_B5 (10)",MS short (1),AAA (10)
+15.0,1,0,0,0,"MS short (6), reinst_B5 (8)","MS short (10), reinst_B5 (10)",MS short (10),"AAA (10), MS short (6)"
+20.0,0,0,0,0,"MS short (9), reinst_A3 (1), reinst_A5 (1), reinst_B5 (10)","MS short (10), reinst_B5 (10)",MS short (10),"AAA (10), MS short (9), reinst_A3 (1), reinst_A5 (1)"
+30.0,0,0,0,0,"MS short (10), reinst_A3 (2), reinst_A5 (2), reinst_B5 (10)","MS short (10), reinst_B5 (10)",MS short (10),"AAA (10), MS short (10), reinst_A3 (2), reinst_A5 (2)"
+50.0,0,0,0,0,"ABB (1), MS short (8), SR short (4), reinst_A3 (8), reinst_A5 (7), reinst_B5 (6), reinst_ctrl (1)","MS short (10), reinst_B5 (10)",MS short (10),"AAA (10), ABB (1), MS short (8), SR short (4), reinst_A3 (8), reinst_A5 (7), reinst_ctrl (1)"
+100.0,0,0,0,0,"ABB (4), MS short (8), SR short (5), reinst_A3 (8), reinst_A5 (5), reinst_B5 (5), reinst_ctrl (4)","MS short (10), reinst_B5 (10)",MS short (10),"AAA (10), ABB (4), MS short (8), SR short (5), reinst_A3 (8), reinst_A5 (5), reinst_ctrl (4)"

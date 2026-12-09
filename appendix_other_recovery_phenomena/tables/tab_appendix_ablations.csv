@@ -1,0 +1,11 @@
+config,sharpness range with all tests,failed at beta 3 (runs),"MS short, vote lead","AAA, vote lead","ABA, input difference","ABC, input difference","AAB, input difference",first 10 extinction trials
+reference,2.4 to 10,none,-0.186 to -0.180,+0.000,0.77,0.31,0.51,FFFFFnnnnn
+links in both directions,none,MS short (10),+0.035 to +0.039,+0.000,0.77,0.31,0.51,FFFFFnnnnn
+links formed in any silence,none,"ABA (10), MS long (10), Renewal (10), reinst_B5 (10)",-0.368 to -0.364,-0.511 to -0.509,-0.56,0.08,0.24,FFFFFnnnnn
+"graded inhibition, main-text links",none,"AAA (10), reinst_A3 (3), reinst_A5 (3), reinst_B5 (10)",-0.012 to -0.009,+0.000,0.64,0.16,0.54,FFFFFnnnnn
+no links,none,MS short (10),+0.188,+0.000,0.77,0.31,0.51,FFFFFnnnnn
+link learning rate 1,2.1 to 30,none,-0.437 to -0.433,+0.000,0.77,0.31,0.51,FFFFFnnnnn
+link learning rate 4,2 to 8,none,-0.346 to -0.329,+0.000,0.77,0.31,0.51,FFFFFnnnnn
+link learning rate 30,1.5 to 15,none,-0.647 to -0.626,+0.000,0.77,0.31,0.51,FFFFFnnnnn
+time code of 3000 steps,3 to 20,none,-0.198 to -0.190,-0.007,0.72,0.16,0.4,FFFFFnnnnn
+"proportional bump, main-text links",5 to 8,"AAB (10), ABC (10), reinst_A3 (3), reinst_A5 (3), reinst_B5 (10)",-0.010 to -0.007,+0.000,0.84,-0.33,-0.51,Fnnnnnnnnn

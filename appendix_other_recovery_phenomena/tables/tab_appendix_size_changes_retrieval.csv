@@ -1,0 +1,11 @@
+,,,runs with No-Fear at the test,runs with No-Fear at the test,runs with No-Fear at the test,six test trials,six test trials,six test trials,Fear trials in extinction,Fear trials in extinction,Fear trials in extinction
+beta,,,3.0,6.0,10.0,3.0,6.0,10.0,3.0,6.0,10.0
+change,retrieval_presentations,delay,,,,,,,,,
+reference,1,10,0 of 10,0 of 10,0 of 10,FFFFnn (5) / FFFnnn (5),FFFFnn,FFFnnn,7,5,4 to 5
+reference,1,50,0 of 10,0 of 10,0 of 10,FFFFnn,FFFFnn,FFFnnn,5,4,4
+reference,3,10,10 of 10,10 of 10,10 of 10,nnnnnn,nnnnnn,nnnnnn,2,0 to 2,0
+reference,3,50,0 of 10,0 of 10,0 of 10,FFFFnn,FFFFnn,FFFnnn,5,4,4
+4 and 5 together,1,10,10 of 10,10 of 10,10 of 10,nnnnnn,nnnnnn,nnnnnn,4,9,1 to 7
+4 and 5 together,1,50,0 of 10,0 of 10,0 of 10,FFFFnn,FFFFnn,FFFnnn,3,2,2
+4 and 5 together,3,10,10 of 10,0 of 10,0 of 10,nnnnnn,FFFFnn,FFFnnn,0,0,0
+4 and 5 together,3,50,10 of 10,0 of 10,0 of 10,nnnnnn,FFFFnn,FFFnnn,0,0,0

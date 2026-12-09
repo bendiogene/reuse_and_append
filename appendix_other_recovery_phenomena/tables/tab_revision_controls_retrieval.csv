@@ -1,0 +1,21 @@
+config,retrieval_presentations,delay,runs with Fear at the test,"margin, min","margin, max"
+main text,0,0,10 of 10,1.533,1.535
+main text,1,0,10 of 10,1.533,1.535
+main text,1,10,10 of 10,2.006,2.006
+main text,1,50,10 of 10,1.533,1.534
+main text,2,0,10 of 10,1.533,1.535
+main text,2,10,0 of 10,-2.723,-2.723
+main text,2,50,10 of 10,1.533,1.535
+main text,3,0,10 of 10,1.533,1.535
+main text,3,10,0 of 10,-2.728,-2.727
+main text,3,50,10 of 10,1.533,1.535
+reference,0,0,10 of 10,1.563,1.564
+reference,1,0,10 of 10,1.563,1.564
+reference,1,10,10 of 10,1.68,1.684
+reference,1,50,10 of 10,1.563,1.564
+reference,2,0,10 of 10,1.563,1.564
+reference,2,10,0 of 10,-0.962,-0.961
+reference,2,50,10 of 10,1.563,1.564
+reference,3,0,10 of 10,1.563,1.564
+reference,3,10,0 of 10,-0.972,-0.971
+reference,3,50,10 of 10,1.563,1.564

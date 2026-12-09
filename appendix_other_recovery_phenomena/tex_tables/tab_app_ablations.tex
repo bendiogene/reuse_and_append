@@ -1,0 +1,24 @@
+\begin{table}[H]
+\centering
+\caption{\rev{Stability across retrieval sharpness under graded inhibition. First row: the asymmetric links of Section~\ref{app:ext:links}. Rows below: asymmetric links with one change per row; the symmetric links of the main text combine the two changes listed above them. Range of $\beta$: values at which all 16 tests pass in all 10 runs (21 values from 1 to 100). Tests failed at $\beta = 3$: in all 10 runs unless a number of runs is given; MS: Monfils-Schiller; Reinst.: reinstatement, with the context and number of shocks. Bold: the two configurations that pass all 16 tests with the link learning rate of the main text, namely the reference configuration and the same with a time code of 3000 steps, in which the two votes no longer tie in AAA (Section~\ref{app:ext:renewal}).}}
+\label{tab:app:ablations}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{} l l l @{}}
+\toprule
+Links & Range of $\beta$ with all 16 tests & Tests failed at $\beta = 3$ \\
+\midrule
+\textbf{Asymmetric links} & \textbf{2.4 to 10} & \textbf{none} \\
+\midrule
+\multicolumn{3}{@{} l}{\textit{Asymmetric links, with one change:}} \\
+\quad links in both directions & none & MS short \\
+\quad links formed in any silence & none & ABA, MS long, Renewal, Reinst. B5 \\
+\quad both changes: the symmetric links of the main text & none & AAA, Reinst. A3 (3), Reinst. A5 (3), Reinst. B5 \\
+\quad no links & none & MS short \\
+\quad link learning rate of 1 instead of 0.30 & 2.1 to 30 & none \\
+\quad link learning rate of 4 instead of 0.30 & 2 to 8 & none \\
+\quad link learning rate of 30 instead of 0.30 & 1.5 to 15 & none \\
+\quad \textbf{time code of 3000 steps instead of 40} & \textbf{3 to 20} & \textbf{none} \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

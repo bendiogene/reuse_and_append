@@ -1,0 +1,21 @@
+,,Fear activity,Fear activity,Fear activity,Fear activity,inhibited fraction,inhibited fraction,inhibited fraction,inhibited fraction,six test trials,six test trials,six test trials,six test trials
+extinction_trials,,50,100,200,400,50,100,200,400,50,100,200,400
+case,beta,,,,,,,,,,,,
+AAB,3.0,0.97,0.94,0.89,0.88,0.26,0.28,0.33,0.34,FFFnnn,FFnnnn,FFnnnn,FFnnnn
+AAB,6.0,1.05,1.04,1.04,1.03,0.12,0.13,0.13,0.14,FFnnnn,FFnnnn,FFnnnn,FFnnnn
+AAB,10.0,1.11,1.11,1.11,1.11,0.04,0.04,0.04,0.04,FFnnnn,FFnnnn,FFnnnn,FFnnnn
+"ABC, C holds 5 of the 22",3.0,1.46,1.46,1.46,1.46,0.00,0.00,0.00,0.00,FFFFFn,FFFFFn,FFFFnn,FFFFnn
+"ABC, C holds 5 of the 22",6.0,1.43,1.43,1.43,1.43,0.00,0.00,0.00,0.00,FFFFnn,FFFFnn,FFFFnn,FFFFnn
+"ABC, C holds 5 of the 22",10.0,1.38,1.38,1.38,1.38,0.00,0.00,0.00,0.00,FFFFnn,FFFFnn,FFFFnn,FFFFnn
+"ABC, C holds 10 of the 22",3.0,0.86,0.85,0.84,0.81,0.35,0.35,0.37,0.40,FFnnnn,FFnnnn,FFnnnn,FFnnnn
+"ABC, C holds 10 of the 22",6.0,1.00,1.00,1.00,1.00,0.17,0.17,0.17,0.17,FFnnnn,FFnnnn,FFnnnn,FFnnnn
+"ABC, C holds 10 of the 22",10.0,1.10,1.10,1.10,1.10,0.05,0.05,0.05,0.05,FFnnnn,FFnnnn,FFnnnn,FFnnnn
+"ABC, C holds 15 of the 22",3.0,0.82,0.81,0.80,0.77,0.38,0.39,0.40,0.43,FFnnnn,FFnnnn,FFnnnn,FFnnnn
+"ABC, C holds 15 of the 22",6.0,0.95,0.95,0.95,0.95,0.22,0.22,0.22,0.22,FFnnnn,FFnnnn,FFnnnn,FFnnnn
+"ABC, C holds 15 of the 22",10.0,1.07,1.07,1.07,1.07,0.08,0.08,0.08,0.08,FFnnnn,FFnnnn,FFnnnn,FFnnnn
+ABA,3.0,1.56,1.56,1.56,1.56,0.00,0.00,0.00,0.00,FFFFnn,FFFFnn,FFFFnn,FFFnnn
+ABA,6.0,1.63,1.63,1.63,1.63,0.00,0.00,0.00,0.00,FFFFnn,FFFFnn,FFFFnn,FFFFnn
+ABA,10.0,1.71,1.71,1.71,1.71,0.00,0.00,0.00,0.00,FFFnnn,FFFnnn,FFFnnn,FFFnnn
+AAA,3.0,0.00,0.00,0.00,0.00,0.73,0.80,0.93,0.96,nnnnnn,nnnnnn,nnnnnn,nnnnnn
+AAA,6.0,0.00,0.00,0.00,0.00,0.82,0.84,0.87,0.94,nnnnnn,nnnnnn,nnnnnn,nnnnnn
+AAA,10.0,0.00,0.00,0.00,0.00,0.90,0.90,0.91,0.92,nnnnnn,nnnnnn,nnnnnn,nnnnnn

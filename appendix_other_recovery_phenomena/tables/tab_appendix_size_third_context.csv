@@ -1,0 +1,13 @@
+,vote lead,vote lead,vote lead,Fear activity,Fear activity,Fear activity,inhibited fraction,inhibited fraction,inhibited fraction,six test trials,six test trials,six test trials,runs with Fear,runs with Fear,runs with Fear
+beta,3.0,6.0,10.0,3.0,6.0,10.0,3.0,6.0,10.0,3.0,6.0,10.0,3.0,6.0,10.0
+case,,,,,,,,,,,,,,,
+"ABC, C holds 0 of the 22",+0.0266 to +0.0266,+0.0102 to +0.0102,+0.0013 to +0.0013,1.50,1.51,1.51,0.00,0.00,0.00,FFFFFn,FFFFnn,FFFFnn,10 of 10,10 of 10,10 of 10
+"ABC, C holds 5 of the 22",+0.0137 to +0.0137,+0.0057 to +0.0057,+0.0008 to +0.0008,1.46,1.43,1.38,0.00,0.00,0.00,FFFFFn,FFFFnn,FFFFnn,10 of 10,10 of 10,10 of 10
+"ABC, C holds 9 of the 22",+0.0028 to +0.0028,+0.0012 to +0.0012,+0.0002 to +0.0002,1.43,1.38,1.31,0.00,0.00,0.00,FFFFFn,FFFFnn,FFFFnn,10 of 10,10 of 10,10 of 10
+"ABC, C holds 10 of the 22",tie,tie,tie,0.86,1.00,1.10,0.35,0.17,0.05,FFnnnn,FFnnnn,FFnnnn,10 of 10,10 of 10,10 of 10
+"ABC, C holds 11 of the 22",-0.0028 to -0.0028,-0.0013 to -0.0013,-0.0002 to -0.0002,0.85,0.99,1.10,0.35,0.18,0.05,FFnnnn,FFnnnn,FFnnnn,10 of 10,10 of 10,10 of 10
+"ABC, C holds 15 of the 22",-0.0143 to -0.0143,-0.0071 to -0.0071,-0.0013 to -0.0013,0.82,0.95,1.07,0.38,0.22,0.08,FFnnnn,FFnnnn,FFnnnn,10 of 10,10 of 10,10 of 10
+"ABC, C holds 22 of the 22",-0.0351 to -0.0351,-0.0194 to -0.0194,-0.0042 to -0.0042,0.76,0.86,1.00,0.44,0.30,0.15,FFnnnn,FFnnnn,FFnnnn,10 of 10,10 of 10,10 of 10
+"ABC, C drawn without regard to B",+0.0163 to +0.0241,+0.0067 to +0.0094,+0.0009 to +0.0012,1.48 (1.47 to 1.49),1.47 (1.45 to 1.49),1.45 (1.41 to 1.48),0.00,0.00,0.00,FFFFFn,FFFFnn,FFFFnn,10 of 10,10 of 10,10 of 10
+ABA,+0.1882 to +0.1882,+0.3389 to +0.3389,+0.4828 to +0.4828,1.56,1.63,1.71,0.00,0.00,0.00,FFFFnn,FFFFnn,FFFnnn,10 of 10,10 of 10,10 of 10
+ABB,-0.1250 to -0.1250,-0.1224 to -0.1224,-0.0656 to -0.0656,0.00,0.00,0.00,0.85,0.92,0.94,nnnnnn,nnnnnn,nnnnnn,0 of 10,0 of 10,0 of 10

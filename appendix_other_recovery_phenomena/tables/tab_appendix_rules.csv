@@ -1,0 +1,5 @@
+config,beta,tests passed (of 16),runs with all 16,failed tests (runs),first 10 extinction trials
+fixed bump (main text),1.0,11,0 of 10,"AAA (10), ABC (10), reinst_A3 (10), reinst_A5 (10), reinst_B5 (10)",Fnnnnnnnnn
+"proportional bump, main-text links",6.0,16,10 of 10,none,Fnnnnnnnnn
+"graded inhibition, no links",3.0,15,0 of 10,MS short (10),FFFFFnnnnn
+"graded inhibition, links after fear (reference)",3.0,16,10 of 10,none,FFFFFnnnnn

@@ -1,0 +1,13 @@
+,,,runs with No-Fear at the test,runs with No-Fear at the test,runs with No-Fear at the test,six test trials,six test trials,six test trials,Fear trials in extinction,Fear trials in extinction,Fear trials in extinction
+beta,,,3.0,6.0,10.0,3.0,6.0,10.0,3.0,6.0,10.0
+change,retrieval_presentations,extinction_trials,,,,,,,,,
+reference,3,8,10 of 10,10 of 10,10 of 10,nnnnnn,nnnnnn,nnnnnn,2,0 to 2,0
+reference,3,12,10 of 10,10 of 10,10 of 10,nnnnnn,nnnnnn,nnnnnn,2,0 to 2,0
+reference,3,20,10 of 10,10 of 10,10 of 10,nnnnnn,nnnnnn,nnnnnn,2,0 to 2,0
+reference,3,30,10 of 10,10 of 10,10 of 10,nnnnnn,nnnnnn,nnnnnn,2,0 to 2,0
+reference,3,50,10 of 10,10 of 10,10 of 10,nnnnnn,nnnnnn,nnnnnn,2,0 to 2,0
+4 and 5 together,1,8,0 of 10,0 of 10,1 of 10,FFFFFF,FFFFFF,FFFFFF (9) / nnnnnn (1),4,8,1 to 7
+4 and 5 together,1,12,0 of 10,0 of 10,1 of 10,FFFnnn,FFFFFF,FFFFFF (9) / nnnnnn (1),4,9,1 to 7
+4 and 5 together,1,20,10 of 10,0 of 10,10 of 10,nnnnnn,FFFnnn (9) / FFnnnn (1),nnnnnn,4,9,1 to 7
+4 and 5 together,1,30,10 of 10,10 of 10,10 of 10,nnnnnn,nnnnnn,nnnnnn,4,9,1 to 7
+4 and 5 together,1,50,10 of 10,10 of 10,10 of 10,nnnnnn,nnnnnn,nnnnnn,4,9,1 to 7

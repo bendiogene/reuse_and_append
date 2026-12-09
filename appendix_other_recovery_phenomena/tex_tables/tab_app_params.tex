@@ -1,0 +1,19 @@
+\begin{table}[H]
+\centering
+\caption{\rev{Settings of this appendix that differ from the main text (Table~\ref{tab:config}). Symmetric and asymmetric links are defined in Section~\ref{app:ext:links}.}}
+\label{tab:app:params}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{} l l l l l @{}}
+\toprule
+ & & & \multicolumn{2}{c}{Graded inhibition} \\
+\cmidrule(lr){4-5}
+ & Main text & Proportional bump & no links & asymmetric links \\
+\midrule
+Retrieval sharpness $\beta$ & 1 & 6 & 3 & 3 \\
+No-US bump $\delta_N$ & 2.0 & $g \cdot v_{\text{NoUS}}$, $g = 6$ & $I_F + E_F$ (input to Fear at the CS) & $I_F + E_F$ (input to Fear at the CS) \\
+Decay of non-US events $w_{\text{decay\_rate}}$ & 0.003 & 0.003 & 0.0006 & 0.0006 \\
+Links between events & symmetric & symmetric & none & asymmetric \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

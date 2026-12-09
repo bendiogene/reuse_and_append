@@ -1,0 +1,16 @@
+linking,beta,tests passed (of 16),failed tests (runs),"MS short, vote lead","MS short, input difference","ABA, input difference"
+a. no links,3.0,15,MS short (10),+0.188 to +0.188,0.93,0.77
+a. no links,6.0,14,"MS short (10), reinst_B5 (10)",+0.339 to +0.339,1.03,0.93
+a. no links,10.0,14,"MS short (10), reinst_B5 (10)",+0.483 to +0.483,1.13,1.08
+"b. links, no condition",3.0,12 to 14,"AAA (10), reinst_A3 (3), reinst_A5 (3), reinst_B5 (10)",-0.012 to -0.009,-0.32,0.64
+"b. links, no condition",6.0,15,AAA (10),-0.017 to -0.012,-0.32,0.68
+"b. links, no condition",10.0,15,AAA (10),-0.017 to -0.007,-0.32,0.7
+c. old to new only,3.0,12,"ABA (10), MS long (10), Renewal (10), reinst_B5 (10)",-0.368 to -0.364,-0.61,-0.56
+c. old to new only,6.0,12,"ABA (10), MS long (10), Renewal (10), reinst_B5 (10)",-0.318 to -0.312,-0.61,-0.56
+c. old to new only,10.0,12,"ABA (10), MS long (10), Renewal (10), reinst_B5 (10)",-0.278 to -0.269,-0.65,-0.59
+d. silence entered in Fear only,3.0,15,MS short (10),+0.035 to +0.039,0.76,0.77
+d. silence entered in Fear only,6.0,13 to 15,"MS short (10), reinst_A3 (9), reinst_A5 (9)",+0.065 to +0.074,0.78,0.93
+d. silence entered in Fear only,10.0,13 to 15,"MS short (10), reinst_A3 (3), reinst_A5 (3)",+0.099 to +0.115,0.79,1.08
+e. both conditions,3.0,16,none,-0.186 to -0.180,-0.5,0.77
+e. both conditions,6.0,16,none,-0.109 to -0.098,-0.51,0.93
+e. both conditions,10.0,16,none,-0.048 to -0.025,-0.57,1.08

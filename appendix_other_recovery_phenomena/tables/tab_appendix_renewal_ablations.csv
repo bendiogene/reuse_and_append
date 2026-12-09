@@ -1,0 +1,12 @@
+,,fear,fear,fear,input_difference,input_difference,input_difference,six_trials,six_trials,six_trials
+design,,ABA,ABC,AAB,ABA,ABC,AAB,ABA,ABC,AAB
+config,beta,,,,,,,,,
+reference,3.0,1.56,0.86,0.97,0.77,0.31,0.51,FFFFnn,FFnnnn,FFFnnn
+reference,6.0,1.63,1.00,1.05,0.93,0.63,0.72,FFFFnn,FFnnnn,FFnnnn
+reference,10.0,1.71,1.10,1.11,1.08,0.85,0.87,FFFnnn,FFnnnn,FFnnnn
+time code of 3000 steps,3.0,1.54,0.78,0.92,0.72,0.16,0.40,FFFFnn,FFnnnn,FFFnnn
+time code of 3000 steps,6.0,1.57,0.88,0.97,0.81,0.39,0.56,FFFFnn,FFnnnn,FFnnnn
+time code of 3000 steps,10.0,1.59,1.01,1.05,0.86,0.66,0.74,FFFnnn,FFnnnn,FFnnnn
+"graded inhibition, main-text links",3.0,1.49,0.81,1.07,0.64,0.16,0.54,FFFFnn,FFFnnn,FFFFFF
+"graded inhibition, main-text links",6.0,1.50,0.97,1.20,0.68 (0.67 to 0.68),0.52,0.85,FFFFnn,FFFnnn,FFFFnn
+"graded inhibition, main-text links",10.0,1.51,1.09,1.19,0.70 (0.70 to 0.71),0.81,0.94,FFFnnn,FFnnnn,FFFnnn
